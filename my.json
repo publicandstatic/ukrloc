@@ -932,7 +932,7 @@
     "name": "Dispatch",
     "release_date": "22 Oct, 2025",
     "release_iso": "2025-10-22",
-    "recommendations_total": 177417,
+    "recommendations_total": 178084,
     "locations": [
       "library"
     ],
@@ -1268,7 +1268,7 @@
     "name": "Inscryption",
     "release_date": "19 Oct, 2021",
     "release_iso": "2021-10-19",
-    "recommendations_total": 136762,
+    "recommendations_total": 136836,
     "locations": [
       "wishlist"
     ],
@@ -1380,7 +1380,7 @@
     "name": "Subnautica 2",
     "release_date": "14 May, 2026",
     "release_iso": "2026-05-14",
-    "recommendations_total": 130326,
+    "recommendations_total": 131390,
     "locations": [
       "wishlist"
     ],
@@ -5856,6 +5856,22 @@
     "request_topic": null
   },
   {
+    "appid": 553420,
+    "name": "TUNIC",
+    "release_date": "16 Mar, 2022",
+    "release_iso": "2022-03-16",
+    "recommendations_total": 17100,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 291650,
     "name": "Pillars of Eternity",
     "release_date": "26 Mar, 2015",
@@ -5868,22 +5884,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3133826966",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 553420,
-    "name": "TUNIC",
-    "release_date": "16 Mar, 2022",
-    "release_iso": "2022-03-16",
-    "recommendations_total": 17078,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -6048,6 +6048,22 @@
     "request_topic": "Add Ukrainian localization 🇺🇦"
   },
   {
+    "appid": 1601570,
+    "name": "The Alters",
+    "release_date": "13 Jun, 2025",
+    "release_iso": "2025-06-13",
+    "recommendations_total": 16046,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 233130,
     "name": "Shadow Warrior",
     "release_date": "26 Sep, 2013",
@@ -6060,22 +6076,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1098147858",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 1601570,
-    "name": "The Alters",
-    "release_date": "13 Jun, 2025",
-    "release_iso": "2025-06-13",
-    "recommendations_total": 15981,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -9924,7 +9924,7 @@
     "name": "FlipWitch - Forbidden Sex Hex",
     "release_date": "17 Nov, 2023",
     "release_iso": "2023-11-17",
-    "recommendations_total": 5633,
+    "recommendations_total": 5638,
     "locations": [
       "family"
     ],
@@ -11344,6 +11344,22 @@
     "request_topic": null
   },
   {
+    "appid": 32330,
+    "name": "LEGO® Indiana Jones™: The Original Adventures",
+    "release_date": "8 Jul, 2009",
+    "release_iso": "2009-07-08",
+    "recommendations_total": 3035,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847315428",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 4720,
     "name": "Condemned: Criminal Origins",
     "release_date": "11 Apr, 2006",
@@ -11392,6 +11408,22 @@
     "request_topic": null
   },
   {
+    "appid": 3308870,
+    "name": "and Roger",
+    "release_date": "23 Jul, 2025",
+    "release_iso": "2025-07-23",
+    "recommendations_total": 2934,
+    "locations": [
+      "wishlist"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 24880,
     "name": "The Saboteur™",
     "release_date": "7 Mar, 2024",
@@ -11404,22 +11436,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3175698239",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3308870,
-    "name": "and Roger",
-    "release_date": "23 Jul, 2025",
-    "release_iso": "2025-07-23",
-    "recommendations_total": 2921,
-    "locations": [
-      "wishlist"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -13712,6 +13728,22 @@
     "request_topic": null
   },
   {
+    "appid": 2523740,
+    "name": "DreamWorks Shrek 2 Remastered",
+    "release_date": "10 Nov, 2026",
+    "release_iso": "2026-11-10",
+    "recommendations_total": 968,
+    "locations": [
+      "wishlist"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837466946",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 3270,
     "name": "Painkiller Overdose",
     "release_date": "30 Oct, 2007",
@@ -13724,22 +13756,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3505409254",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2523740,
-    "name": "DreamWorks Shrek 2 Remastered",
-    "release_date": "10 Nov, 2026",
-    "release_iso": "2026-11-10",
-    "recommendations_total": 948,
-    "locations": [
-      "wishlist"
-    ],
-    "has_official": false,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837466946",
     "request_url": null,
     "request_topic": null
   },
@@ -14468,7 +14484,7 @@
     "name": "A Love Letter in Snowfall",
     "release_date": "23 Jul, 2026",
     "release_iso": "2026-07-23",
-    "recommendations_total": 580,
+    "recommendations_total": 582,
     "locations": [
       "wishlist"
     ],
