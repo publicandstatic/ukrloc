@@ -4,8 +4,8 @@
     "appid": 10,
     "name": "Counter-Strike",
     "discovered_at": "2025-10-17 22:36:44",
-    "recommendations_total": 171249,
-    "recommendations_updated_at": "2026-12-01T20:20:02Z",
+    "recommendations_total": 171295,
+    "recommendations_updated_at": "2026-12-04T20:46:19Z",
     "localizations": {
       "supported": [
         "English",
@@ -30,8 +30,8 @@
     "appid": 50,
     "name": "Half-Life: Opposing Force",
     "discovered_at": "2025-10-17 22:37:05",
-    "recommendations_total": 25879,
-    "recommendations_updated_at": "2026-12-01T20:20:12Z",
+    "recommendations_total": 25892,
+    "recommendations_updated_at": "2026-12-04T20:46:29Z",
     "localizations": {
       "supported": [
         "English",
@@ -52,8 +52,8 @@
     "appid": 70,
     "name": "Half-Life",
     "discovered_at": "2025-10-17 22:37:15",
-    "recommendations_total": 119036,
-    "recommendations_updated_at": "2026-12-01T22:04:09Z",
+    "recommendations_total": 119079,
+    "recommendations_updated_at": "2026-12-04T22:20:49Z",
     "localizations": {
       "supported": [
         "English",
@@ -78,8 +78,8 @@
     "appid": 100,
     "name": "Counter-Strike: Condition Zero",
     "discovered_at": "2025-10-17 22:37:30",
-    "recommendations_total": 21629,
-    "recommendations_updated_at": "2026-12-01T22:04:16Z",
+    "recommendations_total": 21633,
+    "recommendations_updated_at": "2026-12-04T22:20:56Z",
     "localizations": {
       "supported": [
         "English",
@@ -104,8 +104,8 @@
     "appid": 130,
     "name": "Half-Life: Blue Shift",
     "discovered_at": "2025-10-17 22:37:37",
-    "recommendations_total": 18961,
-    "recommendations_updated_at": "2026-12-01T22:04:19Z",
+    "recommendations_total": 18972,
+    "recommendations_updated_at": "2026-12-04T22:20:59Z",
     "localizations": {
       "supported": [
         "English",
@@ -125,8 +125,8 @@
     "appid": 240,
     "name": "Counter-Strike: Source",
     "discovered_at": "2025-10-17 22:37:58",
-    "recommendations_total": 136523,
-    "recommendations_updated_at": "2026-12-01T22:04:20Z",
+    "recommendations_total": 136537,
+    "recommendations_updated_at": "2026-12-04T22:21:00Z",
     "localizations": {
       "supported": [
         "English",
@@ -155,8 +155,8 @@
     "appid": 280,
     "name": "Half-Life: Source",
     "discovered_at": "2025-10-17 22:38:10",
-    "recommendations_total": 14710,
-    "recommendations_updated_at": "2026-12-01T22:04:23Z",
+    "recommendations_total": 14718,
+    "recommendations_updated_at": "2026-12-04T22:21:04Z",
     "localizations": {
       "supported": [
         "English",
@@ -257,8 +257,8 @@
     "appid": 2280,
     "name": "DOOM + DOOM II",
     "discovered_at": "2025-10-17 22:45:34",
-    "recommendations_total": 25888,
-    "recommendations_updated_at": "2026-12-01T22:04:32Z",
+    "recommendations_total": 25904,
+    "recommendations_updated_at": "2026-12-04T22:21:13Z",
     "localizations": {
       "supported": [
         "English",
@@ -646,8 +646,8 @@
     "appid": 6030,
     "name": "STAR WARS™ Jedi Knight II - Jedi Outcast™",
     "discovered_at": "2025-10-17 23:21:19",
-    "recommendations_total": 4071,
-    "recommendations_updated_at": "2026-12-01T22:04:48Z",
+    "recommendations_total": 4070,
+    "recommendations_updated_at": "2026-12-04T22:21:30Z",
     "localizations": {
       "supported": [
         "English",
@@ -669,8 +669,8 @@
     "appid": 6120,
     "name": "Shank",
     "discovered_at": "2025-10-17 23:21:49",
-    "recommendations_total": 3055,
-    "recommendations_updated_at": "2026-12-01T22:04:53Z",
+    "recommendations_total": 3056,
+    "recommendations_updated_at": "2026-12-04T22:21:34Z",
     "localizations": {
       "supported": [
         "English"
@@ -1175,8 +1175,8 @@
     "appid": 12200,
     "name": "Bully: Scholarship Edition",
     "discovered_at": "2025-10-17 23:42:34",
-    "recommendations_total": 38313,
-    "recommendations_updated_at": "2026-12-01T22:05:17Z",
+    "recommendations_total": 38342,
+    "recommendations_updated_at": "2026-12-04T22:21:58Z",
     "localizations": {
       "supported": [
         "Italian",
@@ -1198,8 +1198,8 @@
     "appid": 12210,
     "name": "Grand Theft Auto IV: The Complete Edition",
     "discovered_at": "2025-10-17 23:42:48",
-    "recommendations_total": 188295,
-    "recommendations_updated_at": "2026-12-01T22:05:20Z",
+    "recommendations_total": 188646,
+    "recommendations_updated_at": "2026-12-04T22:22:01Z",
     "localizations": {
       "supported": [
         "English",
@@ -1492,8 +1492,8 @@
     "appid": 17410,
     "name": "Mirror's Edge™",
     "discovered_at": "2025-10-17 23:57:09",
-    "recommendations_total": 31437,
-    "recommendations_updated_at": "2026-12-01T22:05:25Z",
+    "recommendations_total": 31454,
+    "recommendations_updated_at": "2026-12-04T22:22:06Z",
     "localizations": {
       "supported": [
         "English",
@@ -1543,8 +1543,8 @@
     "appid": 19680,
     "name": "Alice: Madness Returns",
     "discovered_at": "2025-10-18 00:01:44",
-    "recommendations_total": 28629,
-    "recommendations_updated_at": "2026-12-01T22:05:27Z",
+    "recommendations_total": 28664,
+    "recommendations_updated_at": "2026-12-04T22:22:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -2006,8 +2006,8 @@
     "appid": 33230,
     "name": "Assassin's Creed 2",
     "discovered_at": "2025-10-18 00:36:45",
-    "recommendations_total": 58781,
-    "recommendations_updated_at": "2026-12-01T22:05:35Z",
+    "recommendations_total": 58806,
+    "recommendations_updated_at": "2026-12-04T22:22:16Z",
     "localizations": {
       "supported": [
         "English",
@@ -2130,8 +2130,8 @@
     "appid": 35140,
     "name": "Batman: Arkham Asylum Game of the Year Edition",
     "discovered_at": "2025-10-18 00:46:13",
-    "recommendations_total": 63588,
-    "recommendations_updated_at": "2026-12-01T22:05:46Z",
+    "recommendations_total": 63676,
+    "recommendations_updated_at": "2026-12-04T22:22:27Z",
     "localizations": {
       "supported": [
         "English",
@@ -2393,8 +2393,8 @@
     "appid": 40990,
     "name": "Mafia",
     "discovered_at": "2025-10-18 01:01:51",
-    "recommendations_total": 8975,
-    "recommendations_updated_at": "2026-12-01T22:05:54Z",
+    "recommendations_total": 8980,
+    "recommendations_updated_at": "2026-12-04T22:22:35Z",
     "localizations": {
       "supported": [
         "English",
@@ -2509,7 +2509,7 @@
     "name": "Syberia",
     "discovered_at": "2025-10-18 01:13:02",
     "recommendations_total": 3961,
-    "recommendations_updated_at": "2026-12-01T22:06:00Z",
+    "recommendations_updated_at": "2026-12-04T22:22:41Z",
     "localizations": {
       "supported": [
         "English",
@@ -2535,7 +2535,7 @@
     "name": "Syberia II",
     "discovered_at": "2025-10-18 01:13:10",
     "recommendations_total": 1722,
-    "recommendations_updated_at": "2026-12-01T22:06:04Z",
+    "recommendations_updated_at": "2026-12-04T22:22:44Z",
     "localizations": {
       "supported": [
         "English",
@@ -2606,8 +2606,8 @@
     "appid": 48000,
     "name": "LIMBO",
     "discovered_at": "2025-10-18 01:16:55",
-    "recommendations_total": 41154,
-    "recommendations_updated_at": "2026-12-01T22:06:05Z",
+    "recommendations_total": 41164,
+    "recommendations_updated_at": "2026-12-04T22:22:46Z",
     "localizations": {
       "supported": [
         "English",
@@ -2638,8 +2638,8 @@
     "appid": 48190,
     "name": "Assassin’s Creed® Brotherhood",
     "discovered_at": "2025-10-18 01:17:48",
-    "recommendations_total": 25483,
-    "recommendations_updated_at": "2026-12-01T22:06:08Z",
+    "recommendations_total": 25490,
+    "recommendations_updated_at": "2026-12-04T22:22:49Z",
     "localizations": {
       "supported": [
         "Danish",
@@ -2778,8 +2778,8 @@
     "appid": 50130,
     "name": "Mafia II (Classic)",
     "discovered_at": "2025-10-18 01:20:33",
-    "recommendations_total": 36713,
-    "recommendations_updated_at": "2026-12-01T22:06:10Z",
+    "recommendations_total": 36731,
+    "recommendations_updated_at": "2026-12-04T22:22:51Z",
     "localizations": {
       "supported": [
         "English",
@@ -2804,8 +2804,8 @@
     "appid": 55150,
     "name": "Warhammer 40,000: Space Marine - Anniversary Edition",
     "discovered_at": "2025-10-18 01:24:05",
-    "recommendations_total": 18733,
-    "recommendations_updated_at": "2026-12-01T22:06:18Z",
+    "recommendations_total": 18737,
+    "recommendations_updated_at": "2026-12-04T22:22:59Z",
     "localizations": {
       "supported": [
         "English",
@@ -2831,8 +2831,8 @@
     "appid": 57300,
     "name": "Amnesia: The Dark Descent",
     "discovered_at": "2025-10-18 01:26:44",
-    "recommendations_total": 20645,
-    "recommendations_updated_at": "2026-12-01T22:06:20Z",
+    "recommendations_total": 20652,
+    "recommendations_updated_at": "2026-12-04T22:23:00Z",
     "localizations": {
       "supported": [
         "English",
@@ -2857,7 +2857,7 @@
     "name": "Sniper Elite V2",
     "discovered_at": "2025-10-18 01:30:52",
     "recommendations_total": 6313,
-    "recommendations_updated_at": "2026-12-01T22:06:23Z",
+    "recommendations_updated_at": "2026-12-04T22:23:04Z",
     "localizations": {
       "supported": [
         "English",
@@ -2960,8 +2960,8 @@
     "appid": 67370,
     "name": "The Darkness II",
     "discovered_at": "2025-10-18 01:36:02",
-    "recommendations_total": 8346,
-    "recommendations_updated_at": "2026-12-01T22:06:29Z",
+    "recommendations_total": 8352,
+    "recommendations_updated_at": "2026-12-04T22:23:10Z",
     "localizations": {
       "supported": [
         "English",
@@ -3027,8 +3027,8 @@
     "appid": 102840,
     "name": "Shank 2",
     "discovered_at": "2025-10-18 02:33:25",
-    "recommendations_total": 2599,
-    "recommendations_updated_at": "2026-12-01T22:06:39Z",
+    "recommendations_total": 2601,
+    "recommendations_updated_at": "2026-12-04T22:23:20Z",
     "localizations": {
       "supported": [
         "English"
@@ -3176,8 +3176,8 @@
     "appid": 108710,
     "name": "Alan Wake",
     "discovered_at": "2025-10-18 02:36:34",
-    "recommendations_total": 47031,
-    "recommendations_updated_at": "2026-12-01T22:06:42Z",
+    "recommendations_total": 47048,
+    "recommendations_updated_at": "2026-12-04T22:23:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -3272,8 +3272,8 @@
     "appid": 200260,
     "name": "Batman: Arkham City - Game of the Year Edition",
     "discovered_at": "2025-10-18 02:41:38",
-    "recommendations_total": 56999,
-    "recommendations_updated_at": "2026-12-01T22:06:44Z",
+    "recommendations_total": 57036,
+    "recommendations_updated_at": "2026-12-04T22:23:24Z",
     "localizations": {
       "supported": [
         "English",
@@ -3297,8 +3297,8 @@
     "appid": 201870,
     "name": "Assassin's Creed® Revelations",
     "discovered_at": "2025-10-18 02:45:34",
-    "recommendations_total": 19583,
-    "recommendations_updated_at": "2026-12-01T22:06:47Z",
+    "recommendations_total": 19594,
+    "recommendations_updated_at": "2026-12-04T22:23:28Z",
     "localizations": {
       "supported": [
         "Danish",
@@ -3330,8 +3330,8 @@
     "appid": 202750,
     "name": "Alan Wake's American Nightmare",
     "discovered_at": "2025-10-18 02:48:10",
-    "recommendations_total": 8604,
-    "recommendations_updated_at": "2026-12-01T22:06:52Z",
+    "recommendations_total": 8610,
+    "recommendations_updated_at": "2026-12-04T22:23:32Z",
     "localizations": {
       "supported": [
         "English",
@@ -3381,8 +3381,8 @@
     "appid": 203160,
     "name": "Tomb Raider Game of the Year",
     "discovered_at": "2025-10-18 02:48:57",
-    "recommendations_total": 176520,
-    "recommendations_updated_at": "2026-12-01T22:06:53Z",
+    "recommendations_total": 176574,
+    "recommendations_updated_at": "2026-12-04T22:23:34Z",
     "localizations": {
       "supported": [
         "English",
@@ -3438,8 +3438,8 @@
     "appid": 204100,
     "name": "Max Payne 3",
     "discovered_at": "2025-10-18 02:51:06",
-    "recommendations_total": 56063,
-    "recommendations_updated_at": "2026-12-01T22:07:01Z",
+    "recommendations_total": 56114,
+    "recommendations_updated_at": "2026-12-04T22:23:42Z",
     "localizations": {
       "supported": [
         "English",
@@ -3512,8 +3512,8 @@
     "appid": 204880,
     "name": "Sins of a Solar Empire®: Rebellion",
     "discovered_at": "2025-10-18 02:53:52",
-    "recommendations_total": 10268,
-    "recommendations_updated_at": "2026-12-01T22:07:03Z",
+    "recommendations_total": 10267,
+    "recommendations_updated_at": "2026-12-04T22:23:44Z",
     "localizations": {
       "supported": [
         "English",
@@ -3615,8 +3615,8 @@
     "appid": 209000,
     "name": "Batman™: Arkham Origins",
     "discovered_at": "2025-10-18 03:06:11",
-    "recommendations_total": 46370,
-    "recommendations_updated_at": "2026-12-01T22:07:12Z",
+    "recommendations_total": 46413,
+    "recommendations_updated_at": "2026-12-04T22:23:53Z",
     "localizations": {
       "supported": [
         "English",
@@ -3670,7 +3670,7 @@
     "name": "Sanctum 2",
     "discovered_at": "2025-10-18 03:12:03",
     "recommendations_total": 7463,
-    "recommendations_updated_at": "2026-12-01T22:07:20Z",
+    "recommendations_updated_at": "2026-12-04T22:24:01Z",
     "localizations": {
       "supported": [
         "English",
@@ -3857,8 +3857,8 @@
     "appid": 213670,
     "name": "South Park™: The Stick of Truth™",
     "discovered_at": "2025-10-18 03:19:06",
-    "recommendations_total": 61848,
-    "recommendations_updated_at": "2026-12-01T22:07:25Z",
+    "recommendations_total": 61905,
+    "recommendations_updated_at": "2026-12-04T22:24:06Z",
     "localizations": {
       "supported": [
         "English",
@@ -3928,8 +3928,8 @@
     "appid": 214490,
     "name": "Alien: Isolation",
     "discovered_at": "2025-10-18 03:20:11",
-    "recommendations_total": 49241,
-    "recommendations_updated_at": "2026-12-01T22:07:30Z",
+    "recommendations_total": 49257,
+    "recommendations_updated_at": "2026-12-04T22:24:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -4005,8 +4005,8 @@
     "appid": 218620,
     "name": "PAYDAY 2",
     "discovered_at": "2025-10-18 03:30:25",
-    "recommendations_total": 447322,
-    "recommendations_updated_at": "2026-12-01T22:07:37Z",
+    "recommendations_total": 447358,
+    "recommendations_updated_at": "2026-12-04T22:24:17Z",
     "localizations": {
       "supported": [
         "English",
@@ -4020,7 +4020,8 @@
         "Simplified Chinese",
         "Spanish - Latin America",
         "Korean",
-        "Polish"
+        "Polish",
+        "Portuguese - Brazil"
       ],
       "interface": [],
       "subtitles": [],
@@ -4035,8 +4036,8 @@
     "appid": 219150,
     "name": "Hotline Miami",
     "discovered_at": "2025-10-18 03:31:54",
-    "recommendations_total": 111601,
-    "recommendations_updated_at": "2026-12-01T22:07:41Z",
+    "recommendations_total": 111676,
+    "recommendations_updated_at": "2026-12-04T22:24:22Z",
     "localizations": {
       "supported": [
         "English",
@@ -4224,8 +4225,8 @@
     "appid": 222480,
     "name": "Resident Evil Revelations",
     "discovered_at": "2025-10-18 03:38:01",
-    "recommendations_total": 12011,
-    "recommendations_updated_at": "2026-12-01T22:07:46Z",
+    "recommendations_total": 12019,
+    "recommendations_updated_at": "2026-12-04T22:24:27Z",
     "localizations": {
       "supported": [
         "English",
@@ -4373,7 +4374,7 @@
     "name": "Sven Co-op",
     "discovered_at": "2025-10-18 03:47:40",
     "recommendations_total": 272,
-    "recommendations_updated_at": "2026-12-01T22:07:59Z",
+    "recommendations_updated_at": "2026-12-04T22:24:40Z",
     "localizations": {
       "supported": [
         "English"
@@ -4471,8 +4472,8 @@
     "appid": 228200,
     "name": "Company of Heroes",
     "discovered_at": "2025-10-18 03:51:49",
-    "recommendations_total": 12859,
-    "recommendations_updated_at": "2026-12-01T22:08:09Z",
+    "recommendations_total": 12862,
+    "recommendations_updated_at": "2026-12-04T22:24:49Z",
     "localizations": {
       "supported": [
         "English",
@@ -4557,8 +4558,8 @@
     "appid": 230230,
     "name": "Divinity: Original Sin (Classic)",
     "discovered_at": "2025-10-18 03:55:24",
-    "recommendations_total": 8208,
-    "recommendations_updated_at": "2026-12-01T22:08:12Z",
+    "recommendations_total": 8209,
+    "recommendations_updated_at": "2026-12-04T22:24:54Z",
     "localizations": {
       "supported": [
         "English",
@@ -4664,8 +4665,8 @@
     "appid": 232770,
     "name": "POSTAL",
     "discovered_at": "2025-10-18 04:00:03",
-    "recommendations_total": 2529,
-    "recommendations_updated_at": "2026-12-01T22:08:17Z",
+    "recommendations_total": 2530,
+    "recommendations_updated_at": "2026-12-04T22:24:59Z",
     "localizations": {
       "supported": [
         "English"
@@ -4788,8 +4789,8 @@
     "appid": 234140,
     "name": "Mad Max",
     "discovered_at": "2025-10-18 04:03:34",
-    "recommendations_total": 58420,
-    "recommendations_updated_at": "2026-12-01T22:08:20Z",
+    "recommendations_total": 58453,
+    "recommendations_updated_at": "2026-12-04T22:25:00Z",
     "localizations": {
       "supported": [
         "English",
@@ -4840,8 +4841,8 @@
     "appid": 236090,
     "name": "Dust: An Elysian Tail",
     "discovered_at": "2025-10-18 04:07:27",
-    "recommendations_total": 14302,
-    "recommendations_updated_at": "2026-12-01T22:08:26Z",
+    "recommendations_total": 14305,
+    "recommendations_updated_at": "2026-12-04T22:25:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -4970,8 +4971,8 @@
     "appid": 239140,
     "name": "Dying Light",
     "discovered_at": "2025-10-18 04:13:11",
-    "recommendations_total": 383247,
-    "recommendations_updated_at": "2026-12-01T22:08:40Z",
+    "recommendations_total": 383327,
+    "recommendations_updated_at": "2026-12-04T22:25:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -5005,8 +5006,8 @@
     "appid": 239160,
     "name": "Thief",
     "discovered_at": "2025-10-18 04:13:21",
-    "recommendations_total": 17490,
-    "recommendations_updated_at": "2026-12-01T22:08:44Z",
+    "recommendations_total": 17496,
+    "recommendations_updated_at": "2026-12-04T22:25:24Z",
     "localizations": {
       "supported": [
         "English",
@@ -5031,8 +5032,8 @@
     "appid": 239200,
     "name": "Amnesia: A Machine for Pigs",
     "discovered_at": "2025-10-18 04:13:29",
-    "recommendations_total": 7341,
-    "recommendations_updated_at": "2026-12-01T22:08:45Z",
+    "recommendations_total": 7346,
+    "recommendations_updated_at": "2026-12-04T22:25:28Z",
     "localizations": {
       "supported": [
         "English",
@@ -5272,8 +5273,8 @@
     "appid": 242760,
     "name": "The Forest",
     "discovered_at": "2025-10-18 04:20:14",
-    "recommendations_total": 586554,
-    "recommendations_updated_at": "2026-12-01T22:08:50Z",
+    "recommendations_total": 586644,
+    "recommendations_updated_at": "2026-12-04T22:25:32Z",
     "localizations": {
       "supported": [
         "English",
@@ -5568,8 +5569,8 @@
     "appid": 250900,
     "name": "The Binding of Isaac: Rebirth",
     "discovered_at": "2025-10-18 04:36:00",
-    "recommendations_total": 431443,
-    "recommendations_updated_at": "2026-12-01T22:09:00Z",
+    "recommendations_total": 431824,
+    "recommendations_updated_at": "2026-12-04T22:25:42Z",
     "localizations": {
       "supported": [
         "English"
@@ -5587,8 +5588,8 @@
     "appid": 251570,
     "name": "7 Days to Die",
     "discovered_at": "2025-10-18 04:37:40",
-    "recommendations_total": 282408,
-    "recommendations_updated_at": "2026-12-01T22:09:08Z",
+    "recommendations_total": 282453,
+    "recommendations_updated_at": "2026-12-04T22:25:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -5676,8 +5677,8 @@
     "appid": 252410,
     "name": "SteamWorld Dig",
     "discovered_at": "2025-10-18 04:40:04",
-    "recommendations_total": 6544,
-    "recommendations_updated_at": "2026-12-01T22:09:12Z",
+    "recommendations_total": 6547,
+    "recommendations_updated_at": "2026-12-04T22:25:53Z",
     "localizations": {
       "supported": [
         "English",
@@ -5771,8 +5772,8 @@
     "appid": 255710,
     "name": "Cities: Skylines",
     "discovered_at": "2025-10-18 04:47:39",
-    "recommendations_total": 229149,
-    "recommendations_updated_at": "2026-12-01T22:09:22Z",
+    "recommendations_total": 229208,
+    "recommendations_updated_at": "2026-12-04T22:26:03Z",
     "localizations": {
       "supported": [
         "English",
@@ -6019,8 +6020,8 @@
     "appid": 261570,
     "name": "Ori and the Blind Forest",
     "discovered_at": "2025-10-18 05:02:54",
-    "recommendations_total": 51358,
-    "recommendations_updated_at": "2026-12-01T22:09:32Z",
+    "recommendations_total": 51381,
+    "recommendations_updated_at": "2026-12-04T22:26:13Z",
     "localizations": {
       "supported": [
         "English",
@@ -6156,8 +6157,8 @@
     "appid": 268910,
     "name": "Cuphead",
     "discovered_at": "2025-10-18 05:20:17",
-    "recommendations_total": 202117,
-    "recommendations_updated_at": "2026-12-01T22:09:41Z",
+    "recommendations_total": 202282,
+    "recommendations_updated_at": "2026-12-04T22:26:22Z",
     "localizations": {
       "supported": [
         "English",
@@ -6215,8 +6216,8 @@
     "appid": 271590,
     "name": "Grand Theft Auto V Legacy",
     "discovered_at": "2025-10-18 05:26:28",
-    "recommendations_total": 1907180,
-    "recommendations_updated_at": "2026-12-01T22:09:46Z",
+    "recommendations_total": 1907558,
+    "recommendations_updated_at": "2026-12-04T22:26:27Z",
     "localizations": {
       "supported": [
         "English",
@@ -6246,8 +6247,8 @@
     "appid": 274170,
     "name": "Hotline Miami 2: Wrong Number",
     "discovered_at": "2025-10-18 05:31:47",
-    "recommendations_total": 70731,
-    "recommendations_updated_at": "2026-12-01T22:09:56Z",
+    "recommendations_total": 70771,
+    "recommendations_updated_at": "2026-12-04T22:26:36Z",
     "localizations": {
       "supported": [
         "English",
@@ -6384,8 +6385,8 @@
     "appid": 282070,
     "name": "This War of Mine",
     "discovered_at": "2025-10-18 05:48:44",
-    "recommendations_total": 89725,
-    "recommendations_updated_at": "2026-12-01T22:10:07Z",
+    "recommendations_total": 89735,
+    "recommendations_updated_at": "2026-12-04T22:26:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -6414,8 +6415,8 @@
     "appid": 282440,
     "name": "Quake Live",
     "discovered_at": "2025-10-18 05:49:33",
-    "recommendations_total": 4415,
-    "recommendations_updated_at": "2026-12-01T22:10:10Z",
+    "recommendations_total": 4416,
+    "recommendations_updated_at": "2026-12-04T22:26:51Z",
     "localizations": {
       "supported": [
         "English"
@@ -6677,8 +6678,8 @@
     "appid": 297130,
     "name": "Titan Souls",
     "discovered_at": "2025-10-18 06:28:38",
-    "recommendations_total": 8139,
-    "recommendations_updated_at": "2026-12-01T22:10:39Z",
+    "recommendations_total": 8141,
+    "recommendations_updated_at": "2026-12-04T22:27:20Z",
     "localizations": {
       "supported": [
         "English",
@@ -6860,8 +6861,8 @@
     "appid": 304430,
     "name": "INSIDE",
     "discovered_at": "2025-10-18 06:49:15",
-    "recommendations_total": 70607,
-    "recommendations_updated_at": "2026-12-01T22:10:49Z",
+    "recommendations_total": 70629,
+    "recommendations_updated_at": "2026-12-04T22:27:28Z",
     "localizations": {
       "supported": [
         "English",
@@ -7210,8 +7211,8 @@
     "appid": 319630,
     "name": "Life is Strange - Episode 1",
     "discovered_at": "2025-10-18 07:32:17",
-    "recommendations_total": 126122,
-    "recommendations_updated_at": "2026-12-01T22:11:09Z",
+    "recommendations_total": 126172,
+    "recommendations_updated_at": "2026-12-04T22:27:50Z",
     "localizations": {
       "supported": [
         "English",
@@ -7265,8 +7266,8 @@
     "appid": 322330,
     "name": "Don't Starve Together",
     "discovered_at": "2025-10-18 07:40:45",
-    "recommendations_total": 383231,
-    "recommendations_updated_at": "2026-12-01T22:11:17Z",
+    "recommendations_total": 383341,
+    "recommendations_updated_at": "2026-12-04T22:27:56Z",
     "localizations": {
       "supported": [
         "English",
@@ -7358,8 +7359,8 @@
     "appid": 323580,
     "name": "Jotun: Valhalla Edition",
     "discovered_at": "2025-10-18 07:44:19",
-    "recommendations_total": 2229,
-    "recommendations_updated_at": "2026-12-01T22:11:19Z",
+    "recommendations_total": 2230,
+    "recommendations_updated_at": "2026-12-04T22:28:00Z",
     "localizations": {
       "supported": [
         "English",
@@ -7656,8 +7657,8 @@
     "appid": 343710,
     "name": "Kholat",
     "discovered_at": "2025-10-18 08:51:05",
-    "recommendations_total": 2044,
-    "recommendations_updated_at": "2026-12-01T22:11:38Z",
+    "recommendations_total": 2045,
+    "recommendations_updated_at": "2026-12-04T22:28:19Z",
     "localizations": {
       "supported": [
         "English",
@@ -7825,8 +7826,8 @@
     "appid": 355790,
     "name": "Styx: Shards of Darkness",
     "discovered_at": "2025-10-18 09:34:33",
-    "recommendations_total": 5221,
-    "recommendations_updated_at": "2026-12-01T22:11:46Z",
+    "recommendations_total": 5220,
+    "recommendations_updated_at": "2026-12-04T22:28:25Z",
     "localizations": {
       "supported": [
         "English",
@@ -7874,7 +7875,7 @@
     "name": "Q.U.B.E. 2",
     "discovered_at": "2025-10-18 09:45:18",
     "recommendations_total": 1019,
-    "recommendations_updated_at": "2026-12-01T22:11:51Z",
+    "recommendations_updated_at": "2026-12-04T22:28:30Z",
     "localizations": {
       "supported": [
         "English",
@@ -7900,8 +7901,8 @@
     "appid": 359550,
     "name": "Tom Clancy's Rainbow Six Siege",
     "discovered_at": "2025-10-18 09:47:10",
-    "recommendations_total": 1261062,
-    "recommendations_updated_at": "2026-12-01T22:11:52Z",
+    "recommendations_total": 1261361,
+    "recommendations_updated_at": "2026-12-04T22:28:33Z",
     "localizations": {
       "supported": [
         "English",
@@ -8093,8 +8094,8 @@
     "appid": 367520,
     "name": "Hollow Knight",
     "discovered_at": "2025-10-18 10:15:36",
-    "recommendations_total": 511295,
-    "recommendations_updated_at": "2026-12-01T22:12:15Z",
+    "recommendations_total": 511594,
+    "recommendations_updated_at": "2026-12-04T22:28:54Z",
     "localizations": {
       "supported": [
         "English",
@@ -8151,8 +8152,8 @@
     "appid": 368360,
     "name": "60 Seconds!",
     "discovered_at": "2025-10-18 10:18:06",
-    "recommendations_total": 10502,
-    "recommendations_updated_at": "2026-12-01T22:12:21Z",
+    "recommendations_total": 10505,
+    "recommendations_updated_at": "2026-12-04T22:29:02Z",
     "localizations": {
       "supported": [
         "English",
@@ -8276,8 +8277,8 @@
     "appid": 373420,
     "name": "Divinity: Original Sin - Enhanced Edition",
     "discovered_at": "2025-10-18 10:36:03",
-    "recommendations_total": 28050,
-    "recommendations_updated_at": "2026-12-01T22:12:31Z",
+    "recommendations_total": 28059,
+    "recommendations_updated_at": "2026-12-04T22:29:10Z",
     "localizations": {
       "supported": [
         "English",
@@ -8609,8 +8610,8 @@
     "appid": 387290,
     "name": "Ori and the Blind Forest: Definitive Edition",
     "discovered_at": "2025-10-18 11:24:41",
-    "recommendations_total": 63857,
-    "recommendations_updated_at": "2026-12-01T22:12:53Z",
+    "recommendations_total": 63899,
+    "recommendations_updated_at": "2026-12-04T22:29:32Z",
     "localizations": {
       "supported": [
         "English",
@@ -8688,7 +8689,7 @@
     "name": "Oxenfree",
     "discovered_at": "2025-10-18 11:30:10",
     "recommendations_total": 9510,
-    "recommendations_updated_at": "2026-12-01T22:01:24Z",
+    "recommendations_updated_at": "2026-12-04T22:18:04Z",
     "localizations": {
       "supported": [
         "English",
@@ -8731,8 +8732,8 @@
     "appid": 391220,
     "name": "Rise of the Tomb Raider™",
     "discovered_at": "2025-10-18 11:39:43",
-    "recommendations_total": 129978,
-    "recommendations_updated_at": "2026-12-01T22:13:01Z",
+    "recommendations_total": 130058,
+    "recommendations_updated_at": "2026-12-04T22:29:42Z",
     "localizations": {
       "supported": [
         "English",
@@ -8783,8 +8784,8 @@
     "appid": 391720,
     "name": "Layers of Fear (2016)",
     "discovered_at": "2025-10-18 11:41:53",
-    "recommendations_total": 13307,
-    "recommendations_updated_at": "2026-12-01T22:13:06Z",
+    "recommendations_total": 13314,
+    "recommendations_updated_at": "2026-12-04T22:29:47Z",
     "localizations": {
       "supported": [
         "English",
@@ -8813,8 +8814,8 @@
     "appid": 394360,
     "name": "Hearts of Iron IV",
     "discovered_at": "2025-10-18 11:49:38",
-    "recommendations_total": 333038,
-    "recommendations_updated_at": "2026-12-01T22:13:09Z",
+    "recommendations_total": 333167,
+    "recommendations_updated_at": "2026-12-04T22:29:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -8860,8 +8861,8 @@
     "appid": 395170,
     "name": "DISTRAINT: Deluxe Edition",
     "discovered_at": "2025-10-18 11:52:15",
-    "recommendations_total": 7767,
-    "recommendations_updated_at": "2026-12-01T22:13:14Z",
+    "recommendations_total": 7776,
+    "recommendations_updated_at": "2026-12-04T22:29:53Z",
     "localizations": {
       "supported": [
         "English",
@@ -8975,8 +8976,8 @@
     "appid": 405640,
     "name": "Pony Island",
     "discovered_at": "2025-10-18 12:30:42",
-    "recommendations_total": 14920,
-    "recommendations_updated_at": "2026-12-01T22:13:25Z",
+    "recommendations_total": 14924,
+    "recommendations_updated_at": "2026-12-04T22:30:06Z",
     "localizations": {
       "supported": [
         "English",
@@ -9259,8 +9260,8 @@
     "appid": 414340,
     "name": "Hellblade: Senua's Sacrifice",
     "discovered_at": "2025-10-18 12:59:22",
-    "recommendations_total": 67119,
-    "recommendations_updated_at": "2026-12-01T22:13:30Z",
+    "recommendations_total": 67124,
+    "recommendations_updated_at": "2026-12-04T22:30:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -9541,8 +9542,8 @@
     "appid": 424840,
     "name": "Little Nightmares",
     "discovered_at": "2025-10-18 13:30:27",
-    "recommendations_total": 52524,
-    "recommendations_updated_at": "2026-12-01T22:13:48Z",
+    "recommendations_total": 52541,
+    "recommendations_updated_at": "2026-12-04T22:30:27Z",
     "localizations": {
       "supported": [
         "English",
@@ -9626,8 +9627,8 @@
     "appid": 428660,
     "name": "Deliver Us The Moon",
     "discovered_at": "2025-10-18 13:42:36",
-    "recommendations_total": 7600,
-    "recommendations_updated_at": "2026-12-01T22:13:49Z",
+    "recommendations_total": 7602,
+    "recommendations_updated_at": "2026-12-04T22:30:30Z",
     "localizations": {
       "supported": [
         "English",
@@ -9768,8 +9769,8 @@
     "appid": 434170,
     "name": "The Jackbox Party Pack 3",
     "discovered_at": "2025-10-18 14:01:05",
-    "recommendations_total": 5181,
-    "recommendations_updated_at": "2026-12-01T22:13:57Z",
+    "recommendations_total": 5183,
+    "recommendations_updated_at": "2026-12-04T22:30:36Z",
     "localizations": {
       "supported": [
         "English"
@@ -9787,8 +9788,8 @@
     "appid": 435150,
     "name": "Divinity: Original Sin 2 - Definitive Edition",
     "discovered_at": "2025-10-18 14:06:37",
-    "recommendations_total": 182433,
-    "recommendations_updated_at": "2026-12-01T22:14:02Z",
+    "recommendations_total": 182494,
+    "recommendations_updated_at": "2026-12-04T22:30:41Z",
     "localizations": {
       "supported": [
         "English",
@@ -9909,7 +9910,7 @@
     "name": "Drawful 2",
     "discovered_at": "2025-10-18 14:29:18",
     "recommendations_total": 826,
-    "recommendations_updated_at": "2026-12-01T22:14:18Z",
+    "recommendations_updated_at": "2026-12-04T22:30:59Z",
     "localizations": {
       "supported": [
         "English",
@@ -10276,7 +10277,7 @@
     "name": "Minion Masters",
     "discovered_at": "2025-10-18 16:40:22",
     "recommendations_total": 1572,
-    "recommendations_updated_at": "2026-12-01T22:14:40Z",
+    "recommendations_updated_at": "2026-12-04T22:31:20Z",
     "localizations": {
       "supported": [
         "English",
@@ -10302,8 +10303,8 @@
     "appid": 489630,
     "name": "Warhammer 40,000: Gladius - Relics of War",
     "discovered_at": "2025-10-18 16:41:01",
-    "recommendations_total": 8221,
-    "recommendations_updated_at": "2026-12-01T22:14:42Z",
+    "recommendations_total": 8225,
+    "recommendations_updated_at": "2026-12-04T22:31:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -10356,7 +10357,7 @@
     "name": "Dungeons 3",
     "discovered_at": "2025-10-18 16:55:46",
     "recommendations_total": 12678,
-    "recommendations_updated_at": "2026-12-01T22:14:50Z",
+    "recommendations_updated_at": "2026-12-04T22:31:29Z",
     "localizations": {
       "supported": [
         "English",
@@ -10511,8 +10512,8 @@
     "appid": 503560,
     "name": "911 Operator",
     "discovered_at": "2025-10-18 17:31:39",
-    "recommendations_total": 14423,
-    "recommendations_updated_at": "2026-12-01T22:14:55Z",
+    "recommendations_total": 14424,
+    "recommendations_updated_at": "2026-12-04T22:31:34Z",
     "localizations": {
       "supported": [
         "English",
@@ -10723,8 +10724,8 @@
     "appid": 524220,
     "name": "NieR:Automata™",
     "discovered_at": "2025-10-18 18:46:43",
-    "recommendations_total": 116975,
-    "recommendations_updated_at": "2026-12-01T22:15:20Z",
+    "recommendations_total": 117038,
+    "recommendations_updated_at": "2026-12-04T22:32:01Z",
     "localizations": {
       "supported": [
         "English",
@@ -10807,8 +10808,8 @@
     "appid": 534380,
     "name": "Dying Light 2 Stay Human: Reloaded Edition",
     "discovered_at": "2025-10-18 19:25:03",
-    "recommendations_total": 167707,
-    "recommendations_updated_at": "2026-12-01T22:15:28Z",
+    "recommendations_total": 167749,
+    "recommendations_updated_at": "2026-12-04T22:32:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -10873,7 +10874,7 @@
     "name": "Snake Pass",
     "discovered_at": "2025-10-18 19:58:58",
     "recommendations_total": 1187,
-    "recommendations_updated_at": "2026-12-01T22:15:38Z",
+    "recommendations_updated_at": "2026-12-04T22:32:17Z",
     "localizations": {
       "supported": [
         "English",
@@ -10895,8 +10896,8 @@
     "appid": 552520,
     "name": "Far Cry® 5",
     "discovered_at": "2025-10-18 20:29:23",
-    "recommendations_total": 175443,
-    "recommendations_updated_at": "2026-12-01T22:15:45Z",
+    "recommendations_total": 175524,
+    "recommendations_updated_at": "2026-12-04T22:32:25Z",
     "localizations": {
       "supported": [
         "English",
@@ -10983,8 +10984,8 @@
     "appid": 557340,
     "name": "My Friend Pedro",
     "discovered_at": "2025-10-18 20:49:44",
-    "recommendations_total": 24681,
-    "recommendations_updated_at": "2026-12-01T22:15:54Z",
+    "recommendations_total": 24683,
+    "recommendations_updated_at": "2026-12-04T22:32:35Z",
     "localizations": {
       "supported": [
         "English",
@@ -11156,8 +11157,8 @@
     "appid": 582160,
     "name": "Assassin's Creed® Origins",
     "discovered_at": "2025-10-18 22:14:40",
-    "recommendations_total": 121298,
-    "recommendations_updated_at": "2026-12-01T22:16:12Z",
+    "recommendations_total": 121332,
+    "recommendations_updated_at": "2026-12-04T22:32:51Z",
     "localizations": {
       "supported": [
         "English",
@@ -11229,7 +11230,7 @@
     "name": "Estranged: The Departure",
     "discovered_at": "2025-10-18 22:17:39",
     "recommendations_total": 342,
-    "recommendations_updated_at": "2026-12-01T22:16:17Z",
+    "recommendations_updated_at": "2026-12-04T22:32:56Z",
     "localizations": {
       "supported": [
         "English",
@@ -11579,8 +11580,8 @@
     "appid": 606150,
     "name": "Moonlighter",
     "discovered_at": "2025-10-18 23:38:47",
-    "recommendations_total": 17444,
-    "recommendations_updated_at": "2026-12-01T22:16:28Z",
+    "recommendations_total": 17448,
+    "recommendations_updated_at": "2026-12-04T22:33:07Z",
     "localizations": {
       "supported": [
         "English",
@@ -11698,8 +11699,8 @@
     "appid": 610180,
     "name": "The Jackbox Party Pack 4",
     "discovered_at": "2025-10-18 23:51:17",
-    "recommendations_total": 2496,
-    "recommendations_updated_at": "2026-12-01T22:16:33Z",
+    "recommendations_total": 2499,
+    "recommendations_updated_at": "2026-12-04T22:33:12Z",
     "localizations": {
       "supported": [
         "English"
@@ -12068,8 +12069,8 @@
     "appid": 641990,
     "name": "The Escapists 2",
     "discovered_at": "2025-10-19 01:30:54",
-    "recommendations_total": 26802,
-    "recommendations_updated_at": "2026-12-01T22:17:06Z",
+    "recommendations_total": 26842,
+    "recommendations_updated_at": "2026-12-04T22:33:45Z",
     "localizations": {
       "supported": [
         "English",
@@ -12120,8 +12121,8 @@
     "appid": 645630,
     "name": "Car Mechanic Simulator 2018",
     "discovered_at": "2025-10-19 01:41:16",
-    "recommendations_total": 48477,
-    "recommendations_updated_at": "2026-12-01T22:17:09Z",
+    "recommendations_total": 48482,
+    "recommendations_updated_at": "2026-12-04T22:33:49Z",
     "localizations": {
       "supported": [
         "English",
@@ -12271,8 +12272,8 @@
     "appid": 674940,
     "name": "Stick Fight: The Game",
     "discovered_at": "2025-10-19 03:22:07",
-    "recommendations_total": 100090,
-    "recommendations_updated_at": "2026-12-01T22:17:24Z",
+    "recommendations_total": 100094,
+    "recommendations_updated_at": "2026-12-04T22:34:03Z",
     "localizations": {
       "supported": [
         "English"
@@ -12290,8 +12291,8 @@
     "appid": 677160,
     "name": "We Were Here Too",
     "discovered_at": "2025-10-19 03:30:50",
-    "recommendations_total": 9155,
-    "recommendations_updated_at": "2026-12-01T22:17:25Z",
+    "recommendations_total": 9156,
+    "recommendations_updated_at": "2026-12-04T22:34:04Z",
     "localizations": {
       "supported": [
         "English",
@@ -12389,8 +12390,8 @@
     "appid": 686200,
     "name": "Door Kickers: Action Squad",
     "discovered_at": "2025-10-19 04:02:47",
-    "recommendations_total": 8844,
-    "recommendations_updated_at": "2026-12-01T22:17:33Z",
+    "recommendations_total": 8851,
+    "recommendations_updated_at": "2026-12-04T22:34:12Z",
     "localizations": {
       "supported": [
         "English",
@@ -13038,8 +13039,8 @@
     "appid": 753640,
     "name": "Outer Wilds",
     "discovered_at": "2025-10-19 07:43:17",
-    "recommendations_total": 92019,
-    "recommendations_updated_at": "2026-12-01T22:01:28Z",
+    "recommendations_total": 92131,
+    "recommendations_updated_at": "2026-12-04T22:18:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -13237,8 +13238,8 @@
     "appid": 782330,
     "name": "DOOM Eternal",
     "discovered_at": "2025-10-19 09:23:41",
-    "recommendations_total": 190805,
-    "recommendations_updated_at": "2026-12-01T22:18:12Z",
+    "recommendations_total": 190851,
+    "recommendations_updated_at": "2026-12-04T22:34:49Z",
     "localizations": {
       "supported": [
         "English",
@@ -13816,8 +13817,8 @@
     "appid": 855740,
     "name": "Bum Simulator",
     "discovered_at": "2025-10-19 13:21:20",
-    "recommendations_total": 4703,
-    "recommendations_updated_at": "2026-12-01T22:18:39Z",
+    "recommendations_total": 4705,
+    "recommendations_updated_at": "2026-12-04T22:35:18Z",
     "localizations": {
       "supported": [
         "English",
@@ -13968,8 +13969,8 @@
     "appid": 870780,
     "name": "CONTROL Ultimate Edition",
     "discovered_at": "2025-10-19 14:12:52",
-    "recommendations_total": 53555,
-    "recommendations_updated_at": "2026-12-01T22:18:52Z",
+    "recommendations_total": 53610,
+    "recommendations_updated_at": "2026-12-04T22:35:31Z",
     "localizations": {
       "supported": [
         "English",
@@ -14028,8 +14029,8 @@
     "appid": 883710,
     "name": "Resident Evil 2",
     "discovered_at": "2025-10-19 14:55:46",
-    "recommendations_total": 161929,
-    "recommendations_updated_at": "2026-12-01T22:18:53Z",
+    "recommendations_total": 162029,
+    "recommendations_updated_at": "2026-12-04T22:35:32Z",
     "localizations": {
       "supported": [
         "English",
@@ -14529,8 +14530,8 @@
     "appid": 939850,
     "name": "The Dark Pictures Anthology: Man of Medan",
     "discovered_at": "2025-10-19 17:59:16",
-    "recommendations_total": 9374,
-    "recommendations_updated_at": "2026-12-01T22:19:06Z",
+    "recommendations_total": 9375,
+    "recommendations_updated_at": "2026-12-04T22:35:45Z",
     "localizations": {
       "supported": [
         "English",
@@ -14588,8 +14589,8 @@
     "appid": 945360,
     "name": "Among Us",
     "discovered_at": "2025-10-19 18:17:06",
-    "recommendations_total": 665926,
-    "recommendations_updated_at": "2026-12-01T22:19:08Z",
+    "recommendations_total": 666098,
+    "recommendations_updated_at": "2026-12-04T22:35:47Z",
     "localizations": {
       "supported": [
         "English",
@@ -14650,8 +14651,8 @@
     "appid": 952060,
     "name": "Resident Evil 3",
     "discovered_at": "2025-10-19 18:40:55",
-    "recommendations_total": 92860,
-    "recommendations_updated_at": "2026-12-01T22:19:11Z",
+    "recommendations_total": 92921,
+    "recommendations_updated_at": "2026-12-04T22:35:50Z",
     "localizations": {
       "supported": [
         "English",
@@ -14977,8 +14978,8 @@
     "appid": 990080,
     "name": "Hogwarts Legacy",
     "discovered_at": "2025-10-19 20:52:51",
-    "recommendations_total": 280042,
-    "recommendations_updated_at": "2026-12-01T22:19:32Z",
+    "recommendations_total": 280336,
+    "recommendations_updated_at": "2026-12-04T22:36:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -16636,8 +16637,8 @@
     "appid": 1178830,
     "name": "Bright Memory: Infinite",
     "discovered_at": "2025-10-20 08:43:15",
-    "recommendations_total": 36349,
-    "recommendations_updated_at": "2026-12-01T22:20:15Z",
+    "recommendations_total": 36352,
+    "recommendations_updated_at": "2026-12-04T22:36:53Z",
     "localizations": {
       "supported": [
         "English",
@@ -16743,8 +16744,8 @@
     "appid": 40,
     "name": "Deathmatch Classic",
     "discovered_at": "2025-10-20 09:15:05",
-    "recommendations_total": 2453,
-    "recommendations_updated_at": "2026-12-01T20:20:10Z",
+    "recommendations_total": 2454,
+    "recommendations_updated_at": "2026-12-04T20:46:25Z",
     "localizations": {
       "supported": [
         "English",
@@ -19553,8 +19554,8 @@
     "appid": 1671210,
     "name": "DELTARUNE",
     "discovered_at": "2025-10-26 00:03:40",
-    "recommendations_total": 133337,
-    "recommendations_updated_at": "2026-12-01T22:01:49Z",
+    "recommendations_total": 133457,
+    "recommendations_updated_at": "2026-12-04T22:18:32Z",
     "localizations": {
       "supported": [
         "English",
@@ -20769,8 +20770,8 @@
     "appid": 1931770,
     "name": "Chants of Sennaar",
     "discovered_at": "2025-10-26 17:03:59",
-    "recommendations_total": 31981,
-    "recommendations_updated_at": "2026-12-01T22:02:01Z",
+    "recommendations_total": 32075,
+    "recommendations_updated_at": "2026-12-04T22:18:43Z",
     "localizations": {
       "supported": [
         "English",
@@ -22382,8 +22383,8 @@
     "appid": 2420110,
     "name": "Horizon Forbidden West™ Complete Edition",
     "discovered_at": "2025-10-27 22:47:42",
-    "recommendations_total": 21010,
-    "recommendations_updated_at": "2026-12-01T22:02:13Z",
+    "recommendations_total": 21040,
+    "recommendations_updated_at": "2026-12-04T22:18:54Z",
     "localizations": {
       "supported": [
         "English",
@@ -22425,8 +22426,8 @@
     "appid": 2420660,
     "name": "Neva",
     "discovered_at": "2025-10-27 22:49:48",
-    "recommendations_total": 9719,
-    "recommendations_updated_at": "2026-12-01T22:02:15Z",
+    "recommendations_total": 9740,
+    "recommendations_updated_at": "2026-12-04T22:18:56Z",
     "localizations": {
       "supported": [
         "English",
@@ -22628,8 +22629,8 @@
     "appid": 2616140,
     "name": "Sunset Motel",
     "discovered_at": "2025-10-28 10:27:29",
-    "recommendations_total": 746,
-    "recommendations_updated_at": "2026-11-20T01:02:04Z",
+    "recommendations_total": 749,
+    "recommendations_updated_at": "2026-12-03T23:17:21Z",
     "localizations": {
       "supported": [
         "English",
@@ -22761,8 +22762,8 @@
     "appid": 2670630,
     "name": "Supermarket Simulator",
     "discovered_at": "2025-10-28 13:38:08",
-    "recommendations_total": 80155,
-    "recommendations_updated_at": "2026-11-20T01:02:09Z",
+    "recommendations_total": 80375,
+    "recommendations_updated_at": "2026-12-04T00:16:35Z",
     "localizations": {
       "supported": [
         "English",
@@ -22829,7 +22830,7 @@
     "name": "Palia",
     "discovered_at": "2025-10-28 15:49:17",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-20T01:02:10Z",
+    "recommendations_updated_at": "2026-12-04T00:58:12Z",
     "localizations": {
       "supported": [
         "English",
@@ -22857,7 +22858,7 @@
     "name": "Mimic Search",
     "discovered_at": "2025-10-28 16:07:04",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-20T01:02:14Z",
+    "recommendations_updated_at": "2026-12-04T01:05:07Z",
     "localizations": {
       "supported": [
         "English"
@@ -22907,8 +22908,8 @@
     "appid": 2725260,
     "name": "ENDER MAGNOLIA: Bloom in the Mist",
     "discovered_at": "2025-10-28 16:48:38",
-    "recommendations_total": 17485,
-    "recommendations_updated_at": "2026-11-20T01:02:15Z",
+    "recommendations_total": 17575,
+    "recommendations_updated_at": "2026-12-04T01:21:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -23066,7 +23067,7 @@
     "name": "Rental",
     "discovered_at": "2025-10-28 20:54:20",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-19T02:02:29Z",
+    "recommendations_updated_at": "2026-12-04T02:57:02Z",
     "localizations": {
       "supported": [
         "English",
@@ -23088,8 +23089,8 @@
     "appid": 2806640,
     "name": "The Talos Principle: Reawakened",
     "discovered_at": "2025-10-28 21:29:11",
-    "recommendations_total": 1205,
-    "recommendations_updated_at": "2026-11-19T02:02:31Z",
+    "recommendations_total": 1212,
+    "recommendations_updated_at": "2026-12-04T03:08:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -23250,8 +23251,8 @@
     "appid": 2840770,
     "name": "Avatar: Frontiers of Pandora™",
     "discovered_at": "2025-10-28 23:30:42",
-    "recommendations_total": 15484,
-    "recommendations_updated_at": "2026-11-19T02:02:42Z",
+    "recommendations_total": 15729,
+    "recommendations_updated_at": "2026-12-04T03:48:28Z",
     "localizations": {
       "supported": [
         "English",
@@ -23281,8 +23282,8 @@
     "appid": 2842040,
     "name": "Star Wars Outlaws",
     "discovered_at": "2025-10-28 23:35:12",
-    "recommendations_total": 13168,
-    "recommendations_updated_at": "2026-11-28T13:38:21Z",
+    "recommendations_total": 13268,
+    "recommendations_updated_at": "2026-12-04T03:50:06Z",
     "localizations": {
       "supported": [
         "English",
@@ -23311,8 +23312,8 @@
     "appid": 2863640,
     "name": "The Midnight Walk",
     "discovered_at": "2025-10-29 00:53:35",
-    "recommendations_total": 2850,
-    "recommendations_updated_at": "2026-11-19T02:02:47Z",
+    "recommendations_total": 2874,
+    "recommendations_updated_at": "2026-12-04T04:15:32Z",
     "localizations": {
       "supported": [
         "English",
@@ -23365,8 +23366,8 @@
     "appid": 2933130,
     "name": "The Lord of the Rings: Return to Moria™",
     "discovered_at": "2025-10-29 04:59:48",
-    "recommendations_total": 10402,
-    "recommendations_updated_at": "2026-11-19T02:02:52Z",
+    "recommendations_total": 10450,
+    "recommendations_updated_at": "2026-12-04T05:32:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -23393,7 +23394,7 @@
     "name": "[Nightmare Files] Clap Clap",
     "discovered_at": "2025-10-29 05:00:19",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-19T02:02:55Z",
+    "recommendations_updated_at": "2026-12-04T05:32:20Z",
     "localizations": {
       "supported": [
         "English"
@@ -23469,7 +23470,7 @@
     "name": "REPOSE",
     "discovered_at": "2025-10-29 09:02:41",
     "recommendations_total": 153,
-    "recommendations_updated_at": "2026-11-19T02:03:01Z",
+    "recommendations_updated_at": "2026-12-04T06:49:34Z",
     "localizations": {
       "supported": [
         "English",
@@ -23567,7 +23568,7 @@
     "name": "Cakey's Twisted Bakery",
     "discovered_at": "2025-10-29 10:36:20",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-19T02:03:08Z",
+    "recommendations_updated_at": "2026-12-04T07:18:00Z",
     "localizations": {
       "supported": [
         "English"
@@ -23585,8 +23586,8 @@
     "appid": 3035570,
     "name": "Assassin's Creed Mirage",
     "discovered_at": "2025-10-29 11:02:02",
-    "recommendations_total": 12216,
-    "recommendations_updated_at": "2026-11-28T13:38:25Z",
+    "recommendations_total": 12235,
+    "recommendations_updated_at": "2026-12-04T07:26:43Z",
     "localizations": {
       "supported": [
         "English",
@@ -23644,8 +23645,8 @@
     "appid": 3047750,
     "name": "Herdling",
     "discovered_at": "2025-10-29 11:45:07",
-    "recommendations_total": 920,
-    "recommendations_updated_at": "2026-11-19T02:03:16Z",
+    "recommendations_total": 937,
+    "recommendations_updated_at": "2026-12-04T07:40:59Z",
     "localizations": {
       "supported": [
         "English",
@@ -23729,8 +23730,8 @@
     "appid": 3070070,
     "name": "TCG Card Shop Simulator",
     "discovered_at": "2025-10-29 12:59:09",
-    "recommendations_total": 48692,
-    "recommendations_updated_at": "2026-11-19T02:03:22Z",
+    "recommendations_total": 50829,
+    "recommendations_updated_at": "2026-12-04T08:06:22Z",
     "localizations": {
       "supported": [
         "English",
@@ -23781,8 +23782,8 @@
     "appid": 3138780,
     "name": "Do No Harm",
     "discovered_at": "2025-10-29 17:04:17",
-    "recommendations_total": 914,
-    "recommendations_updated_at": "2026-11-19T02:03:27Z",
+    "recommendations_total": 916,
+    "recommendations_updated_at": "2026-12-04T09:23:35Z",
     "localizations": {
       "supported": [
         "English",
@@ -24121,8 +24122,8 @@
     "appid": 3431040,
     "name": "That's not my Neighbor",
     "discovered_at": "2025-10-30 09:45:12",
-    "recommendations_total": 4769,
-    "recommendations_updated_at": "2026-11-21T01:01:13Z",
+    "recommendations_total": 4821,
+    "recommendations_updated_at": "2026-12-04T13:52:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -24153,8 +24154,8 @@
     "appid": 3483740,
     "name": "Cast n Chill",
     "discovered_at": "2025-10-30 12:41:18",
-    "recommendations_total": 8712,
-    "recommendations_updated_at": "2026-11-21T01:01:16Z",
+    "recommendations_total": 8759,
+    "recommendations_updated_at": "2026-12-04T14:27:40Z",
     "localizations": {
       "supported": [
         "English",
@@ -24183,8 +24184,8 @@
     "appid": 3556750,
     "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
     "discovered_at": "2025-10-30 16:34:53",
-    "recommendations_total": 12703,
-    "recommendations_updated_at": "2026-11-21T01:01:18Z",
+    "recommendations_total": 12965,
+    "recommendations_updated_at": "2026-12-04T15:15:28Z",
     "localizations": {
       "supported": [
         "English",
@@ -24738,8 +24739,8 @@
     "appid": 1115690,
     "name": "Yes, Your Grace",
     "discovered_at": "2025-11-16 07:53:05",
-    "recommendations_total": 12792,
-    "recommendations_updated_at": "2026-12-01T22:20:01Z",
+    "recommendations_total": 12797,
+    "recommendations_updated_at": "2026-12-04T22:36:40Z",
     "localizations": {
       "supported": [
         "English",
@@ -25043,8 +25044,8 @@
     "appid": 3215050,
     "name": "Surviving Mars: Relaunched",
     "discovered_at": "2025-11-23 11:39:25",
-    "recommendations_total": 2372,
-    "recommendations_updated_at": "2026-11-21T01:01:42Z",
+    "recommendations_total": 2391,
+    "recommendations_updated_at": "2026-12-04T10:48:58Z",
     "localizations": {
       "supported": [
         "English",
@@ -25239,7 +25240,7 @@
     "name": "Kingdom: Classic",
     "discovered_at": "2025-12-13 02:52:22",
     "recommendations_total": 5983,
-    "recommendations_updated_at": "2026-12-01T22:12:20Z",
+    "recommendations_updated_at": "2026-12-04T22:28:59Z",
     "localizations": {
       "supported": [
         "English",
@@ -25353,8 +25354,8 @@
     "appid": 1194630,
     "name": "The Dark Pictures Anthology: Little Hope",
     "discovered_at": "2025-12-15 06:51:35",
-    "recommendations_total": 7339,
-    "recommendations_updated_at": "2026-12-01T22:20:20Z",
+    "recommendations_total": 7341,
+    "recommendations_updated_at": "2026-12-04T22:36:59Z",
     "localizations": {
       "supported": [
         "English",
@@ -25690,8 +25691,8 @@
     "appid": 208650,
     "name": "Batman™: Arkham Knight",
     "discovered_at": "2026-01-13 06:48:10",
-    "recommendations_total": 113260,
-    "recommendations_updated_at": "2026-12-01T22:07:11Z",
+    "recommendations_total": 113342,
+    "recommendations_updated_at": "2026-12-04T22:23:52Z",
     "localizations": {
       "supported": [
         "English",
@@ -26400,8 +26401,8 @@
     "appid": 383150,
     "name": "Dead Island Definitive Edition",
     "discovered_at": "2026-01-22 03:03:12",
-    "recommendations_total": 24356,
-    "recommendations_updated_at": "2026-12-01T22:12:44Z",
+    "recommendations_total": 24367,
+    "recommendations_updated_at": "2026-12-04T22:29:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -26427,7 +26428,7 @@
     "name": "Rustler (Grand Theft Horse)",
     "discovered_at": "2026-01-22 13:31:16",
     "recommendations_total": 1241,
-    "recommendations_updated_at": "2026-12-01T22:18:33Z",
+    "recommendations_updated_at": "2026-12-04T22:35:12Z",
     "localizations": {
       "supported": [
         "English",
@@ -26458,7 +26459,7 @@
     "name": "Forgotten Hill The Third Axis",
     "discovered_at": "2026-01-28 23:42:22",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-20T01:04:48Z",
+    "recommendations_updated_at": "2026-12-03T23:20:14Z",
     "localizations": {
       "supported": [
         "English",
@@ -26759,8 +26760,8 @@
     "appid": 22230,
     "name": "Rock of Ages",
     "discovered_at": "2026-02-10 14:19:37",
-    "recommendations_total": 3405,
-    "recommendations_updated_at": "2026-12-01T22:05:30Z",
+    "recommendations_total": 3406,
+    "recommendations_updated_at": "2026-12-04T22:22:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -26803,8 +26804,8 @@
     "appid": 2958130,
     "name": "Jurassic World Evolution 3",
     "discovered_at": "2026-02-11 22:52:15",
-    "recommendations_total": 12078,
-    "recommendations_updated_at": "2026-11-21T01:02:36Z",
+    "recommendations_total": 12233,
+    "recommendations_updated_at": "2026-12-04T06:01:44Z",
     "localizations": {
       "supported": [
         "English",
@@ -27039,8 +27040,8 @@
     "appid": 2701700,
     "name": "Maestro",
     "discovered_at": "2026-02-19 09:58:08",
-    "recommendations_total": 586,
-    "recommendations_updated_at": "2026-11-20T01:05:27Z",
+    "recommendations_total": 589,
+    "recommendations_updated_at": "2026-12-04T00:50:12Z",
     "localizations": {
       "supported": [
         "English",
@@ -27257,8 +27258,8 @@
     "appid": 3228180,
     "name": "Click Mage",
     "discovered_at": "2026-03-03 04:31:58",
-    "recommendations_total": 2598,
-    "recommendations_updated_at": "2026-11-21T01:02:46Z",
+    "recommendations_total": 2634,
+    "recommendations_updated_at": "2026-12-04T11:03:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -27617,8 +27618,8 @@
     "appid": 238010,
     "name": "Deus Ex: Human Revolution - Director's Cut",
     "discovered_at": "2026-03-10 17:37:15",
-    "recommendations_total": 25667,
-    "recommendations_updated_at": "2026-12-01T22:08:34Z",
+    "recommendations_total": 25684,
+    "recommendations_updated_at": "2026-12-04T22:25:15Z",
     "localizations": {
       "supported": [
         "English",
@@ -27848,8 +27849,8 @@
     "appid": 537800,
     "name": "Bomber Crew",
     "discovered_at": "2026-03-16 01:32:04",
-    "recommendations_total": 10482,
-    "recommendations_updated_at": "2026-12-01T22:15:35Z",
+    "recommendations_total": 10486,
+    "recommendations_updated_at": "2026-12-04T22:32:16Z",
     "localizations": {
       "supported": [
         "English",
@@ -28398,8 +28399,8 @@
     "appid": 3280350,
     "name": "DEATH STRANDING 2: ON THE BEACH",
     "discovered_at": "2026-03-31 13:41:20",
-    "recommendations_total": 18719,
-    "recommendations_updated_at": "2026-12-01T22:03:08Z",
+    "recommendations_total": 18802,
+    "recommendations_updated_at": "2026-12-04T22:19:49Z",
     "localizations": {
       "supported": [
         "English",
@@ -28434,8 +28435,8 @@
     "appid": 2956680,
     "name": "LORT",
     "discovered_at": "2026-04-02 22:57:51",
-    "recommendations_total": 4166,
-    "recommendations_updated_at": "2026-11-21T01:03:21Z",
+    "recommendations_total": 4422,
+    "recommendations_updated_at": "2026-12-04T05:59:53Z",
     "localizations": {
       "supported": [
         "English",
@@ -28512,8 +28513,8 @@
     "appid": 2624870,
     "name": "Life is Strange: Reunion",
     "discovered_at": "2026-04-03 00:08:01",
-    "recommendations_total": 5125,
-    "recommendations_updated_at": "2026-12-01T22:02:33Z",
+    "recommendations_total": 5142,
+    "recommendations_updated_at": "2026-12-04T22:19:13Z",
     "localizations": {
       "supported": [
         "English",
@@ -28718,8 +28719,8 @@
     "appid": 1466060,
     "name": "Tainted Grail: The Fall of Avalon",
     "discovered_at": "2026-04-08 18:06:57",
-    "recommendations_total": 35033,
-    "recommendations_updated_at": "2026-12-01T22:01:43Z",
+    "recommendations_total": 35047,
+    "recommendations_updated_at": "2026-12-04T22:18:24Z",
     "localizations": {
       "supported": [
         "English",
@@ -28926,8 +28927,8 @@
     "appid": 307780,
     "name": "Mortal Kombat X",
     "discovered_at": "2026-04-21 01:04:14",
-    "recommendations_total": 39805,
-    "recommendations_updated_at": "2026-12-01T22:10:55Z",
+    "recommendations_total": 39832,
+    "recommendations_updated_at": "2026-12-04T22:27:36Z",
     "localizations": {
       "supported": [
         "English",
@@ -29119,7 +29120,7 @@
     "name": "Skeleton Hell",
     "discovered_at": "2026-04-28 13:29:20",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-21T01:03:42Z",
+    "recommendations_updated_at": "2026-12-04T08:19:07Z",
     "localizations": {
       "supported": [
         "English"
@@ -29255,8 +29256,8 @@
     "appid": 3097300,
     "name": "Creature Kitchen",
     "discovered_at": "2026-05-29 22:43:57",
-    "recommendations_total": 10019,
-    "recommendations_updated_at": "2026-11-21T01:03:45Z",
+    "recommendations_total": 11183,
+    "recommendations_updated_at": "2026-12-04T08:37:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -29611,8 +29612,8 @@
     "appid": 225540,
     "name": "Just Cause™ 3",
     "discovered_at": "2026-06-06 12:54:12",
-    "recommendations_total": 104855,
-    "recommendations_updated_at": "2026-12-01T22:07:56Z",
+    "recommendations_total": 104899,
+    "recommendations_updated_at": "2026-12-04T22:24:37Z",
     "localizations": {
       "supported": [
         "English",
@@ -29755,8 +29756,8 @@
     "appid": 3314790,
     "name": "CloverPit",
     "discovered_at": "2026-06-16 18:47:39",
-    "recommendations_total": 25467,
-    "recommendations_updated_at": "2026-11-21T01:04:06Z",
+    "recommendations_total": 25633,
+    "recommendations_updated_at": "2026-12-04T12:26:18Z",
     "localizations": {
       "supported": [
         "English",
@@ -30041,8 +30042,8 @@
     "appid": 2582320,
     "name": "Mixtape",
     "discovered_at": "2026-06-28 21:42:20",
-    "recommendations_total": 8239,
-    "recommendations_updated_at": "2026-12-01T22:02:29Z",
+    "recommendations_total": 8248,
+    "recommendations_updated_at": "2026-12-04T22:19:10Z",
     "localizations": {
       "supported": [
         "English",
@@ -30093,8 +30094,8 @@
     "appid": 2863680,
     "name": "ZERO PARADES: Director's Cut",
     "discovered_at": "2026-06-29 11:01:23",
-    "recommendations_total": 3352,
-    "recommendations_updated_at": "2026-11-21T01:04:20Z",
+    "recommendations_total": 3673,
+    "recommendations_updated_at": "2026-12-04T04:15:36Z",
     "localizations": {
       "supported": [
         "English",
@@ -30281,8 +30282,8 @@
     "appid": 20,
     "name": "Team Fortress Classic",
     "discovered_at": "2026-07-12 20:07:14",
-    "recommendations_total": 7101,
-    "recommendations_updated_at": "2026-12-01T20:20:06Z",
+    "recommendations_total": 7105,
+    "recommendations_updated_at": "2026-12-04T20:46:21Z",
     "localizations": {
       "supported": [
         "English",
@@ -30585,7 +30586,7 @@
     "name": "Katawa Shoujo",
     "discovered_at": "2026-07-16 07:17:34",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-21T01:04:46Z",
+    "recommendations_updated_at": "2026-12-04T08:04:42Z",
     "localizations": {
       "supported": [
         "English",
@@ -30613,8 +30614,8 @@
     "appid": 2747330,
     "name": "Species: Unknown",
     "discovered_at": "2026-07-17 01:43:40",
-    "recommendations_total": 11003,
-    "recommendations_updated_at": "2026-11-21T01:04:48Z",
+    "recommendations_total": 11200,
+    "recommendations_updated_at": "2026-12-04T01:53:49Z",
     "localizations": {
       "supported": [
         "English",
@@ -30939,7 +30940,7 @@
     "name": "PockeDate! - Pocket Dating Simulator",
     "discovered_at": "2026-07-19 12:39:14",
     "recommendations_total": 0,
-    "recommendations_updated_at": "2026-11-20T01:08:50Z",
+    "recommendations_updated_at": "2026-12-04T11:54:02Z",
     "localizations": {
       "supported": [
         "English",
@@ -36111,8 +36112,8 @@
     "appid": 3914860,
     "name": "Moss: The Forgotten Relic",
     "discovered_at": "2026-07-25 02:29:27",
-    "recommendations_total": 457,
-    "recommendations_updated_at": "2026-11-20T01:14:34Z",
+    "recommendations_total": 510,
+    "recommendations_updated_at": "2026-12-04T20:41:47Z",
     "localizations": {
       "supported": [
         "English",
@@ -36139,8 +36140,8 @@
     "appid": 2661300,
     "name": "Grounded 2",
     "discovered_at": "2026-07-26 18:14:11",
-    "recommendations_total": 23037,
-    "recommendations_updated_at": "2026-12-01T22:02:39Z",
+    "recommendations_total": 23092,
+    "recommendations_updated_at": "2026-12-04T22:19:20Z",
     "localizations": {
       "supported": [
         "English",
@@ -36371,8 +36372,8 @@
     "appid": 253230,
     "name": "A Hat in Time",
     "discovered_at": "2026-08-02 11:27:20",
-    "recommendations_total": 43071,
-    "recommendations_updated_at": "2026-12-01T22:09:17Z",
+    "recommendations_total": 43080,
+    "recommendations_updated_at": "2026-12-04T22:25:58Z",
     "localizations": {
       "supported": [
         "English",
@@ -36711,8 +36712,8 @@
     "appid": 3751950,
     "name": "Assassin's Creed Black Flag Resynced",
     "discovered_at": "2026-08-11 05:39:50",
-    "recommendations_total": 30070,
-    "recommendations_updated_at": "2026-12-01T22:03:21Z",
+    "recommendations_total": 30109,
+    "recommendations_updated_at": "2026-12-04T22:20:01Z",
     "localizations": {
       "supported": [
         "French",
@@ -36882,8 +36883,8 @@
     "appid": 674750,
     "name": "Yet Another Zombie Defense HD",
     "discovered_at": "2026-08-13 00:35:44",
-    "recommendations_total": 2566,
-    "recommendations_updated_at": "2026-12-01T22:17:20Z",
+    "recommendations_total": 2567,
+    "recommendations_updated_at": "2026-12-04T22:34:00Z",
     "localizations": {
       "supported": [
         "English",
@@ -37403,8 +37404,8 @@
     "appid": 3400650,
     "name": "Creepy Shift: House For Sale",
     "discovered_at": "2026-08-26 02:55:31",
-    "recommendations_total": 306,
-    "recommendations_updated_at": "2026-11-21T01:05:34Z",
+    "recommendations_total": 307,
+    "recommendations_updated_at": "2026-12-04T13:32:17Z",
     "localizations": {
       "supported": [
         "English",
@@ -37804,8 +37805,8 @@
     "appid": 4012810,
     "name": "STEINS;GATE RE:BOOT",
     "discovered_at": "2026-09-05 06:33:41",
-    "recommendations_total": 708,
-    "recommendations_updated_at": "2026-11-20T01:16:11Z",
+    "recommendations_total": 819,
+    "recommendations_updated_at": "2026-12-04T22:35:24Z",
     "localizations": {
       "supported": [
         "English",
@@ -37819,7 +37820,7 @@
       "checked_at": "2026-11-20T01:16:11Z"
     },
     "type": "game",
-    "release_date": "19 Aug, 2026"
+    "release_date": "19 Apr, 2026"
   },
   {
     "id": 1256,
@@ -37880,8 +37881,8 @@
     "appid": 3450310,
     "name": "Europa Universalis V",
     "discovered_at": "2026-09-05 22:53:25",
-    "recommendations_total": 29041,
-    "recommendations_updated_at": "2026-11-21T01:05:50Z",
+    "recommendations_total": 29294,
+    "recommendations_updated_at": "2026-12-04T14:08:26Z",
     "localizations": {
       "supported": [
         "English",
@@ -38459,8 +38460,8 @@
     "appid": 2638890,
     "name": "Onimusha: Way of the Sword",
     "discovered_at": "2026-09-23 15:46:06",
-    "recommendations_total": 18763,
-    "recommendations_updated_at": "2026-12-01T22:02:34Z",
+    "recommendations_total": 18804,
+    "recommendations_updated_at": "2026-12-04T22:19:15Z",
     "localizations": {
       "supported": [
         "English",
@@ -38730,8 +38731,8 @@
     "appid": 2977260,
     "name": "The Guild 1 Remake: Europa 1410",
     "discovered_at": "2026-09-28 21:38:06",
-    "recommendations_total": 856,
-    "recommendations_updated_at": "2026-11-21T01:06:27Z",
+    "recommendations_total": 907,
+    "recommendations_updated_at": "2026-12-04T06:22:17Z",
     "localizations": {
       "supported": [
         "English",
@@ -38750,8 +38751,8 @@
     "appid": 2745870,
     "name": "Warfare Legacy Collection",
     "discovered_at": "2026-09-29 09:30:34",
-    "recommendations_total": 1167,
-    "recommendations_updated_at": "2026-11-21T01:06:30Z",
+    "recommendations_total": 1178,
+    "recommendations_updated_at": "2026-12-04T01:51:44Z",
     "localizations": {
       "supported": [
         "English",
@@ -39923,8 +39924,8 @@
     "appid": 1118240,
     "name": "Lake",
     "discovered_at": "2026-11-07 10:58:38",
-    "recommendations_total": 4580,
-    "recommendations_updated_at": "2026-12-01T22:20:04Z",
+    "recommendations_total": 4582,
+    "recommendations_updated_at": "2026-12-04T22:36:42Z",
     "localizations": {
       "supported": [
         "English",
@@ -40090,8 +40091,8 @@
     "appid": 110800,
     "name": "L.A. Noire",
     "discovered_at": "2026-11-08 04:07:14",
-    "recommendations_total": 31517,
-    "recommendations_updated_at": "2026-12-01T22:04:04Z",
+    "recommendations_total": 31524,
+    "recommendations_updated_at": "2026-12-04T22:20:44Z",
     "localizations": {
       "supported": [
         "English",
@@ -40162,8 +40163,8 @@
     "appid": 4231820,
     "name": "Castlevania: Belmont's Curse",
     "discovered_at": "2026-11-09 13:35:00",
-    "recommendations_total": 10404,
-    "recommendations_updated_at": "2026-12-01T22:03:44Z",
+    "recommendations_total": 10445,
+    "recommendations_updated_at": "2026-12-04T22:20:25Z",
     "localizations": {
       "supported": [
         "English",
@@ -40248,8 +40249,8 @@
     "appid": 4078430,
     "name": "STAR WARS: Galactic Racer™",
     "discovered_at": "2026-11-10 00:33:45",
-    "recommendations_total": 9009,
-    "recommendations_updated_at": "2026-12-01T22:03:32Z",
+    "recommendations_total": 9084,
+    "recommendations_updated_at": "2026-12-04T22:20:12Z",
     "localizations": {
       "supported": [
         "English",
@@ -40313,8 +40314,8 @@
     "appid": 3981100,
     "name": "Leaf it Alone",
     "discovered_at": "2026-11-10 06:54:33",
-    "recommendations_total": 9008,
-    "recommendations_updated_at": "2026-11-27T01:00:28Z",
+    "recommendations_total": 9228,
+    "recommendations_updated_at": "2026-12-04T21:53:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -40372,8 +40373,8 @@
     "appid": 2989180,
     "name": "Darwin's Paradox!",
     "discovered_at": "2026-11-13 12:44:46",
-    "recommendations_total": 1000,
-    "recommendations_updated_at": "2026-11-30T00:02:42Z",
+    "recommendations_total": 1003,
+    "recommendations_updated_at": "2026-12-04T06:35:24Z",
     "localizations": {
       "supported": [
         "English",
@@ -40398,8 +40399,8 @@
     "appid": 2871520,
     "name": "Deep Dish Dungeon",
     "discovered_at": "2026-11-13 21:54:33",
-    "recommendations_total": 1249,
-    "recommendations_updated_at": "2026-11-30T00:02:46Z",
+    "recommendations_total": 1284,
+    "recommendations_updated_at": "2026-12-04T04:25:37Z",
     "localizations": {
       "supported": [
         "English",
@@ -40704,8 +40705,8 @@
     "appid": 2305840,
     "name": "Cat Quest III",
     "discovered_at": "2026-11-18 00:57:10",
-    "recommendations_total": 3171,
-    "recommendations_updated_at": "2026-11-25T04:39:53Z",
+    "recommendations_total": 3181,
+    "recommendations_updated_at": "2026-12-04T01:06:50Z",
     "localizations": {
       "supported": [
         "English",
@@ -40724,7 +40725,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-18T01:00:41Z"
+      "checked_at": "2026-12-04T01:06:50Z"
     },
     "type": "game",
     "release_date": "8 Aug, 2024"
@@ -41670,7 +41671,7 @@
     "name": "theHunter Classic",
     "discovered_at": "2026-11-25 15:14:49",
     "recommendations_total": 549,
-    "recommendations_updated_at": "2026-12-01T22:09:19Z",
+    "recommendations_updated_at": "2026-12-04T22:26:00Z",
     "localizations": {
       "supported": [
         "English",
@@ -41761,8 +41762,8 @@
     "appid": 203750,
     "name": "Binary Domain",
     "discovered_at": "2026-11-25 16:45:36",
-    "recommendations_total": 3647,
-    "recommendations_updated_at": "2026-12-01T22:06:56Z",
+    "recommendations_total": 3652,
+    "recommendations_updated_at": "2026-12-04T22:23:37Z",
     "localizations": {
       "supported": [
         "English",
@@ -41963,8 +41964,8 @@
     "appid": 3219030,
     "name": "Planet Zoo 2",
     "discovered_at": "2026-11-25 21:45:09",
-    "recommendations_total": 7153,
-    "recommendations_updated_at": "2026-11-26T01:00:41Z",
+    "recommendations_total": 7617,
+    "recommendations_updated_at": "2026-12-04T10:53:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -42035,8 +42036,8 @@
     "appid": 3259780,
     "name": "FINAL FANTASY RESONANCE",
     "discovered_at": "2026-11-26 04:07:18",
-    "recommendations_total": 8037,
-    "recommendations_updated_at": "2026-11-27T01:00:10Z",
+    "recommendations_total": 8702,
+    "recommendations_updated_at": "2026-12-04T11:32:01Z",
     "localizations": {
       "supported": [
         "English",
@@ -42362,8 +42363,8 @@
     "appid": 2523740,
     "name": "DreamWorks Shrek 2 Remastered",
     "discovered_at": "2026-11-29 23:05:30",
-    "recommendations_total": 980,
-    "recommendations_updated_at": "2026-12-01T13:27:27Z",
+    "recommendations_total": 993,
+    "recommendations_updated_at": "2026-12-04T13:36:57Z",
     "localizations": {
       "supported": [
         "English"
@@ -42458,7 +42459,7 @@
     "name": "The Bureau: XCOM Declassified",
     "discovered_at": "2026-12-01 10:05:28",
     "recommendations_total": 4875,
-    "recommendations_updated_at": "2026-12-03T01:00:29Z",
+    "recommendations_updated_at": "2026-12-04T22:23:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -42676,5 +42677,77 @@
     },
     "type": "game",
     "release_date": "9 Nov, 2026"
+  },
+  {
+    "id": 1437,
+    "appid": 3393110,
+    "name": "AION 2",
+    "discovered_at": "2026-12-04 03:16:38",
+    "recommendations_total": 17314,
+    "recommendations_updated_at": "2026-12-01T16:09:51Z",
+    "localizations": {
+      "supported": [
+        "English",
+        "French",
+        "German",
+        "Spanish - Spain",
+        "Japanese",
+        "Portuguese - Brazil",
+        "Russian",
+        "Korean"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "5 Oct, 2026"
+  },
+  {
+    "id": 1438,
+    "appid": 3218230,
+    "name": "ArcheAge Chronicles",
+    "discovered_at": "2026-12-04 08:41:24",
+    "recommendations_total": 6561,
+    "recommendations_updated_at": "2026-11-27T21:58:02Z",
+    "localizations": {
+      "supported": [
+        "English",
+        "Korean",
+        "Simplified Chinese",
+        "Traditional Chinese"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "3 Nov, 2026"
+  },
+  {
+    "id": 1439,
+    "appid": 3187010,
+    "name": "Dinocop",
+    "discovered_at": "2026-12-04 09:44:18",
+    "recommendations_total": 822,
+    "recommendations_updated_at": "2026-11-27T21:37:54Z",
+    "localizations": {
+      "supported": [
+        "English",
+        "French",
+        "German",
+        "Japanese",
+        "Portuguese - Brazil",
+        "Simplified Chinese"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "6 Nov, 2025"
   }
 ]
