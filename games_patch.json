@@ -15737,8 +15737,8 @@
     "appid": 1092790,
     "name": "Inscryption",
     "discovered_at": "2025-10-20 03:31:14",
-    "recommendations_total": 136945,
-    "recommendations_updated_at": "2026-12-06T16:49:14Z",
+    "recommendations_total": 136997,
+    "recommendations_updated_at": "2026-12-09T16:52:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -23499,8 +23499,8 @@
     "appid": 3008130,
     "name": "Dying Light: The Beast",
     "discovered_at": "2025-10-29 09:23:22",
-    "recommendations_total": 62447,
-    "recommendations_updated_at": "2026-12-05T02:06:16Z",
+    "recommendations_total": 62496,
+    "recommendations_updated_at": "2026-12-09T22:44:24Z",
     "localizations": {
       "supported": [
         "English",
@@ -23618,8 +23618,8 @@
     "appid": 3044030,
     "name": "Ten Bells",
     "discovered_at": "2025-10-29 11:32:03",
-    "recommendations_total": 584,
-    "recommendations_updated_at": "2026-12-05T02:06:21Z",
+    "recommendations_total": 586,
+    "recommendations_updated_at": "2026-12-09T23:00:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -38540,8 +38540,8 @@
     "appid": 2713000,
     "name": "Resonance: A Plague Tale Legacy",
     "discovered_at": "2026-09-24 12:06:31",
-    "recommendations_total": 5157,
-    "recommendations_updated_at": "2026-12-06T10:25:53Z",
+    "recommendations_total": 5179,
+    "recommendations_updated_at": "2026-12-09T15:07:44Z",
     "localizations": {
       "supported": [
         "English",
@@ -38607,7 +38607,7 @@
         "Spanish - Spain",
         "Simplified Chinese"
       ],
-      "checked_at": "2026-11-24T01:05:55Z"
+      "checked_at": "2026-12-09T15:07:46Z"
     },
     "type": "game",
     "release_date": "27 Aug, 2026"
@@ -39635,7 +39635,7 @@
     "name": "Dead Rising Deluxe Remaster",
     "discovered_at": "2026-11-05 08:39:48",
     "recommendations_total": 3016,
-    "recommendations_updated_at": "2026-12-07T04:34:43Z",
+    "recommendations_updated_at": "2026-12-09T01:03:21Z",
     "localizations": {
       "supported": [
         "English",
@@ -39656,7 +39656,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-23T01:54:46Z"
+      "checked_at": "2026-12-09T01:03:21Z"
     },
     "type": "game",
     "release_date": "18 Sep, 2024"
@@ -39694,8 +39694,8 @@
     "appid": 2254990,
     "name": "Permafrost",
     "discovered_at": "2026-11-05 18:51:55",
-    "recommendations_total": 2295,
-    "recommendations_updated_at": "2026-12-06T07:03:18Z",
+    "recommendations_total": 2320,
+    "recommendations_updated_at": "2026-12-09T01:03:26Z",
     "localizations": {
       "supported": [
         "English",
@@ -39711,7 +39711,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-23T01:54:53Z"
+      "checked_at": "2026-12-09T01:03:26Z"
     },
     "type": "game",
     "release_date": "9 Oct, 2026"
@@ -39721,8 +39721,8 @@
     "appid": 2169200,
     "name": "Sniper Elite: Resistance",
     "discovered_at": "2026-11-05 22:14:35",
-    "recommendations_total": 5325,
-    "recommendations_updated_at": "2026-12-06T04:03:07Z",
+    "recommendations_total": 5339,
+    "recommendations_updated_at": "2026-12-09T01:03:27Z",
     "localizations": {
       "supported": [
         "English",
@@ -39741,7 +39741,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-23T01:54:57Z"
+      "checked_at": "2026-12-09T01:03:27Z"
     },
     "type": "game",
     "release_date": "30 Jan, 2025"
@@ -41108,7 +41108,7 @@
     "name": "Doctor Who: The Edge of Reality",
     "discovered_at": "2026-11-21 05:42:49",
     "recommendations_total": 277,
-    "recommendations_updated_at": "2026-12-07T23:29:06Z",
+    "recommendations_updated_at": "2026-12-09T01:00:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -41126,7 +41126,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-22T01:08:25Z"
+      "checked_at": "2026-12-09T01:00:09Z"
     },
     "type": "game",
     "release_date": "13 Oct, 2021"
@@ -41184,8 +41184,8 @@
     "appid": 1233570,
     "name": "Mirror's Edge™ Catalyst",
     "discovered_at": "2026-11-22 01:14:12",
-    "recommendations_total": 15156,
-    "recommendations_updated_at": "2026-12-05T11:31:24Z",
+    "recommendations_total": 15172,
+    "recommendations_updated_at": "2026-12-09T01:00:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -41202,7 +41202,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-23T01:00:07Z"
+      "checked_at": "2026-12-09T01:00:11Z"
     },
     "type": "game",
     "release_date": "4 Jun, 2020"
@@ -41243,7 +41243,7 @@
     "name": "Say No! More",
     "discovered_at": "2026-11-22 04:44:28",
     "recommendations_total": 1787,
-    "recommendations_updated_at": "2026-12-06T16:49:19Z",
+    "recommendations_updated_at": "2026-12-09T16:52:53Z",
     "localizations": {
       "supported": [
         "English",
@@ -41260,7 +41260,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-23T01:00:10Z"
+      "checked_at": "2026-12-09T01:00:12Z"
     },
     "type": "game",
     "release_date": "9 Apr, 2021"
@@ -41270,8 +41270,8 @@
     "appid": 1135230,
     "name": "Ember Knights",
     "discovered_at": "2026-11-22 09:27:47",
-    "recommendations_total": 6134,
-    "recommendations_updated_at": "2026-12-03T11:39:47Z",
+    "recommendations_total": 6146,
+    "recommendations_updated_at": "2026-12-09T01:00:14Z",
     "localizations": {
       "supported": [
         "English",
@@ -41290,7 +41290,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-23T01:00:14Z"
+      "checked_at": "2026-12-09T01:00:14Z"
     },
     "type": "game",
     "release_date": "18 Jul, 2023"
@@ -43065,8 +43065,8 @@
     "appid": 4618570,
     "name": "Booster Pack Heroes",
     "discovered_at": "2026-12-08 04:52:10",
-    "recommendations_total": 4123,
-    "recommendations_updated_at": "2026-11-28T23:09:58Z",
+    "recommendations_total": 4619,
+    "recommendations_updated_at": "2026-12-09T01:00:07Z",
     "localizations": {
       "supported": [
         "English",
@@ -43084,9 +43084,98 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": null
+      "checked_at": "2026-12-09T01:00:07Z"
     },
     "type": "game",
     "release_date": "10 Nov, 2026"
+  },
+  {
+    "id": 1452,
+    "appid": 4259360,
+    "name": "Milki Delivery",
+    "discovered_at": "2026-12-09 04:31:36",
+    "recommendations_total": 1107,
+    "recommendations_updated_at": "2026-11-28T16:56:25Z",
+    "localizations": {
+      "supported": [
+        "English"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "17 Nov, 2026"
+  },
+  {
+    "id": 1453,
+    "appid": 4253570,
+    "name": "Reshine",
+    "discovered_at": "2026-12-09 04:59:54",
+    "recommendations_total": 636,
+    "recommendations_updated_at": "2026-11-28T16:51:02Z",
+    "localizations": {
+      "supported": [
+        "English",
+        "French",
+        "German",
+        "Polish",
+        "Simplified Chinese",
+        "Spanish - Spain",
+        "Japanese",
+        "Portuguese - Brazil",
+        "Russian",
+        "Italian",
+        "Korean",
+        "Turkish",
+        "Traditional Chinese"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "26 Nov, 2026"
+  },
+  {
+    "id": 1454,
+    "appid": 4164790,
+    "name": "Survival Log",
+    "discovered_at": "2026-12-09 11:47:32",
+    "recommendations_total": 4260,
+    "recommendations_updated_at": "2026-12-02T00:43:11Z",
+    "localizations": {
+      "supported": [
+        "English",
+        "Simplified Chinese"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "12 Aug, 2026"
+  },
+  {
+    "id": 1455,
+    "appid": 4122860,
+    "name": "Z.A.T.O. // I Love the World and Everything In It",
+    "discovered_at": "2026-12-09 15:08:17",
+    "recommendations_total": 0,
+    "recommendations_updated_at": "2026-12-01T23:24:05Z",
+    "localizations": {
+      "supported": [
+        "English"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "10 Nov, 2025"
   }
 ]
