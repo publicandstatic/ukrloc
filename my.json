@@ -132,7 +132,7 @@
     "name": "Red Dead Redemption 2",
     "release_date": "5 Dec, 2019",
     "release_iso": "2019-12-05",
-    "recommendations_total": 891725,
+    "recommendations_total": 892438,
     "locations": [
       "wishlist"
     ],
@@ -1028,7 +1028,7 @@
     "name": "American Truck Simulator",
     "release_date": "2 Feb, 2016",
     "release_iso": "2016-02-02",
-    "recommendations_total": 170963,
+    "recommendations_total": 171083,
     "locations": [
       "library"
     ],
@@ -1268,7 +1268,7 @@
     "name": "Inscryption",
     "release_date": "19 Oct, 2021",
     "release_iso": "2021-10-19",
-    "recommendations_total": 136997,
+    "recommendations_total": 137124,
     "locations": [
       "wishlist"
     ],
@@ -1892,7 +1892,7 @@
     "name": "Grim Dawn",
     "release_date": "25 Feb, 2016",
     "release_iso": "2016-02-25",
-    "recommendations_total": 94746,
+    "recommendations_total": 94751,
     "locations": [
       "family"
     ],
@@ -2428,6 +2428,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3512242133",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 602960,
+    "name": "Barotrauma",
+    "release_date": "13 Mar, 2023",
+    "release_iso": "2023-03-13",
+    "recommendations_total": 64039,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -3556,7 +3572,7 @@
     "name": "Assassin’s Creed Shadows",
     "release_date": "19 Mar, 2025",
     "release_iso": "2025-03-19",
-    "recommendations_total": 36476,
+    "recommendations_total": 36495,
     "locations": [
       "wishlist"
     ],
@@ -3908,7 +3924,7 @@
     "name": "L.A. Noire",
     "release_date": "8 Nov, 2011",
     "release_iso": "2011-11-08",
-    "recommendations_total": 31561,
+    "recommendations_total": 31569,
     "locations": [
       "wishlist"
     ],
@@ -4468,7 +4484,7 @@
     "name": "Need for Speed™ Most Wanted",
     "release_date": "18 Jun, 2020",
     "release_iso": "2020-06-18",
-    "recommendations_total": 25934,
+    "recommendations_total": 25937,
     "locations": [
       "library"
     ],
@@ -5124,7 +5140,7 @@
     "name": "Red Dead Redemption",
     "release_date": "29 Oct, 2024",
     "release_iso": "2024-10-29",
-    "recommendations_total": 21789,
+    "recommendations_total": 21833,
     "locations": [
       "wishlist"
     ],
@@ -5444,7 +5460,7 @@
     "name": "Roboquest",
     "release_date": "7 Nov, 2023",
     "release_iso": "2023-11-07",
-    "recommendations_total": 19392,
+    "recommendations_total": 19403,
     "locations": [
       "family"
     ],
@@ -5780,7 +5796,7 @@
     "name": "Grand Theft Auto: San Andreas – The Definitive Edition",
     "release_date": "19 Jan, 2023",
     "release_iso": "2023-01-19",
-    "recommendations_total": 17461,
+    "recommendations_total": 17480,
     "locations": [
       "wishlist"
     ],
@@ -6180,7 +6196,7 @@
     "name": "Baldur's Gate: Enhanced Edition",
     "release_date": "16 Jan, 2013",
     "release_iso": "2013-01-16",
-    "recommendations_total": 15570,
+    "recommendations_total": 15584,
     "locations": [
       "family"
     ],
@@ -7844,7 +7860,7 @@
     "name": "Grand Theft Auto: Vice City – The Definitive Edition",
     "release_date": "19 Jan, 2023",
     "release_iso": "2023-01-19",
-    "recommendations_total": 10138,
+    "recommendations_total": 10154,
     "locations": [
       "wishlist"
     ],
@@ -7852,6 +7868,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3602062038",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 3293010,
+    "name": "Easy Delivery Co.",
+    "release_date": "18 Sep, 2025",
+    "release_iso": "2025-09-18",
+    "recommendations_total": 10042,
+    "locations": [
+      "wishlist"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -7883,22 +7915,6 @@
     "has_official": true,
     "has_patch": false,
     "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3293010,
-    "name": "Easy Delivery Co.",
-    "release_date": "18 Sep, 2025",
-    "release_iso": "2025-09-18",
-    "recommendations_total": 9983,
-    "locations": [
-      "wishlist"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
     "patch_url": null,
     "request_url": null,
     "request_topic": null
@@ -7936,6 +7952,22 @@
     "request_topic": null
   },
   {
+    "appid": 3834090,
+    "name": "YAPYAP",
+    "release_date": "3 Feb, 2026",
+    "release_iso": "2026-02-03",
+    "recommendations_total": 9892,
+    "locations": [
+      "library"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1904480,
     "name": "Absolum",
     "release_date": "9 Oct, 2025",
@@ -7964,22 +7996,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2493362572",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3834090,
-    "name": "YAPYAP",
-    "release_date": "3 Feb, 2026",
-    "release_iso": "2026-02-03",
-    "recommendations_total": 9816,
-    "locations": [
-      "library"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -8628,7 +8644,7 @@
     "name": "Grand Theft Auto III – The Definitive Edition",
     "release_date": "19 Jan, 2023",
     "release_iso": "2023-01-19",
-    "recommendations_total": 8332,
+    "recommendations_total": 8344,
     "locations": [
       "wishlist"
     ],
@@ -9200,6 +9216,22 @@
     "request_topic": null
   },
   {
+    "appid": 2133760,
+    "name": "Tiny Bookshop",
+    "release_date": "7 Aug, 2025",
+    "release_iso": "2025-08-07",
+    "recommendations_total": 7455,
+    "locations": [
+      "library"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2333000,
     "name": "Silver Pines",
     "release_date": "8 Oct, 2026",
@@ -9228,22 +9260,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3764850568",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2133760,
-    "name": "Tiny Bookshop",
-    "release_date": "7 Aug, 2025",
-    "release_iso": "2025-08-07",
-    "recommendations_total": 7389,
-    "locations": [
-      "library"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -10224,6 +10240,22 @@
     "request_topic": null
   },
   {
+    "appid": 22000,
+    "name": "World of Goo",
+    "release_date": "13 Oct, 2008",
+    "release_iso": "2008-10-13",
+    "recommendations_total": 4885,
+    "locations": [
+      "library"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 207170,
     "name": "Legend of Grimrock",
     "release_date": "11 Apr, 2012",
@@ -10236,22 +10268,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3657883596",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 22000,
-    "name": "World of Goo",
-    "release_date": "13 Oct, 2008",
-    "release_iso": "2008-10-13",
-    "recommendations_total": 4879,
-    "locations": [
-      "library"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -10308,7 +10324,7 @@
     "name": "Lake",
     "release_date": "1 Sep, 2021",
     "release_iso": "2021-09-01",
-    "recommendations_total": 4588,
+    "recommendations_total": 4592,
     "locations": [
       "library"
     ],
@@ -11056,6 +11072,22 @@
     "request_topic": null
   },
   {
+    "appid": 2569760,
+    "name": "The Mound: Omen of Cthulhu",
+    "release_date": "15 Jul, 2026",
+    "release_iso": "2026-07-15",
+    "recommendations_total": 3468,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853859048",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2427430,
     "name": "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition",
     "release_date": "20 May, 2025",
@@ -11396,7 +11428,7 @@
     "name": "HELLION",
     "release_date": "21 Oct, 2019",
     "release_iso": "2019-10-21",
-    "recommendations_total": 3002,
+    "recommendations_total": 3001,
     "locations": [
       "library"
     ],
@@ -12756,7 +12788,7 @@
     "name": "Say No! More",
     "release_date": "9 Apr, 2021",
     "release_iso": "2021-04-09",
-    "recommendations_total": 1787,
+    "recommendations_total": 1789,
     "locations": [
       "library"
     ],
@@ -13536,6 +13568,22 @@
     "request_topic": null
   },
   {
+    "appid": 4697880,
+    "name": "Rock Band Simulator",
+    "release_date": "20 Nov, 2026",
+    "release_iso": "2026-11-20",
+    "recommendations_total": 1187,
+    "locations": [
+      "wishlist"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 3818020,
     "name": "Evil School",
     "release_date": "13 Aug, 2026",
@@ -13559,22 +13607,6 @@
     "recommendations_total": 1167,
     "locations": [
       "library"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 4697880,
-    "name": "Rock Band Simulator",
-    "release_date": "20 Nov, 2026",
-    "release_iso": "2026-11-20",
-    "recommendations_total": 1129,
-    "locations": [
-      "wishlist"
     ],
     "has_official": true,
     "has_patch": false,
@@ -13892,7 +13924,7 @@
     "name": "Cookie Cutter: Overkill Edition",
     "release_date": "14 Dec, 2023",
     "release_iso": "2023-12-14",
-    "recommendations_total": 895,
+    "recommendations_total": 896,
     "locations": [
       "family"
     ],
@@ -14356,7 +14388,7 @@
     "name": "No Players Online",
     "release_date": "6 Nov, 2025",
     "release_iso": "2025-11-06",
-    "recommendations_total": 652,
+    "recommendations_total": 655,
     "locations": [
       "wishlist"
     ],
