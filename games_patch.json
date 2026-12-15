@@ -11517,8 +11517,8 @@
     "appid": 602960,
     "name": "Barotrauma",
     "discovered_at": "2025-10-18 23:28:22",
-    "recommendations_total": 64039,
-    "recommendations_updated_at": "2026-12-12T20:55:18Z",
+    "recommendations_total": 64115,
+    "recommendations_updated_at": "2026-12-15T21:05:10Z",
     "localizations": {
       "supported": [
         "English",
@@ -15416,8 +15416,8 @@
     "appid": 1049890,
     "name": "Little Witch Nobeta",
     "discovered_at": "2025-10-20 00:59:35",
-    "recommendations_total": 10751,
-    "recommendations_updated_at": "2026-12-05T01:57:22Z",
+    "recommendations_total": 10748,
+    "recommendations_updated_at": "2026-12-15T09:33:40Z",
     "localizations": {
       "supported": [
         "English",
@@ -15714,8 +15714,8 @@
     "appid": 1092660,
     "name": "Blair Witch",
     "discovered_at": "2025-10-20 03:30:33",
-    "recommendations_total": 6656,
-    "recommendations_updated_at": "2026-12-05T01:57:49Z",
+    "recommendations_total": 6677,
+    "recommendations_updated_at": "2026-12-15T09:49:57Z",
     "localizations": {
       "supported": [
         "English",
@@ -15742,8 +15742,8 @@
     "appid": 1092790,
     "name": "Inscryption",
     "discovered_at": "2025-10-20 03:31:14",
-    "recommendations_total": 137124,
-    "recommendations_updated_at": "2026-12-12T17:02:52Z",
+    "recommendations_total": 137354,
+    "recommendations_updated_at": "2026-12-15T17:20:37Z",
     "localizations": {
       "supported": [
         "English",
@@ -16520,8 +16520,8 @@
     "appid": 1173810,
     "name": "FINAL FANTASY V",
     "discovered_at": "2025-10-20 08:22:44",
-    "recommendations_total": 2401,
-    "recommendations_updated_at": "2026-12-05T01:58:47Z",
+    "recommendations_total": 2409,
+    "recommendations_updated_at": "2026-12-15T10:22:26Z",
     "localizations": {
       "supported": [
         "English",
@@ -17823,7 +17823,7 @@
     "name": "The Fabled Woods",
     "discovered_at": "2025-10-25 01:38:06",
     "recommendations_total": 251,
-    "recommendations_updated_at": "2026-12-05T02:00:23Z",
+    "recommendations_updated_at": "2026-12-15T11:09:43Z",
     "localizations": {
       "supported": [
         "English",
@@ -33909,8 +33909,8 @@
     "appid": 431960,
     "name": "Wallpaper Engine",
     "discovered_at": "2026-07-20 06:48:01",
-    "recommendations_total": 961489,
-    "recommendations_updated_at": "2026-12-12T10:54:23Z",
+    "recommendations_total": 962157,
+    "recommendations_updated_at": "2026-12-15T20:00:19Z",
     "localizations": {
       "supported": [
         "English",
@@ -35362,8 +35362,8 @@
     "appid": 500,
     "name": "Left 4 Dead",
     "discovered_at": "2026-07-20 07:20:25",
-    "recommendations_total": 59023,
-    "recommendations_updated_at": "2026-12-13T12:20:21Z",
+    "recommendations_total": 59027,
+    "recommendations_updated_at": "2026-12-15T20:00:23Z",
     "localizations": {
       "supported": [
         "English",
@@ -36030,8 +36030,8 @@
     "appid": 1123050,
     "name": "GRIME",
     "discovered_at": "2026-07-22 18:12:14",
-    "recommendations_total": 4730,
-    "recommendations_updated_at": "2026-12-06T01:21:37Z",
+    "recommendations_total": 4733,
+    "recommendations_updated_at": "2026-12-15T10:01:48Z",
     "localizations": {
       "supported": [
         "English",
@@ -36059,8 +36059,8 @@
     "appid": 976890,
     "name": "Hidden Deep",
     "discovered_at": "2026-07-22 20:08:06",
-    "recommendations_total": 4326,
-    "recommendations_updated_at": "2026-12-06T01:21:41Z",
+    "recommendations_total": 4331,
+    "recommendations_updated_at": "2026-12-15T09:07:40Z",
     "localizations": {
       "supported": [
         "English",
@@ -37428,8 +37428,8 @@
     "appid": 3400650,
     "name": "Creepy Shift: House For Sale",
     "discovered_at": "2026-08-26 02:55:31",
-    "recommendations_total": 308,
-    "recommendations_updated_at": "2026-12-07T01:27:44Z",
+    "recommendations_total": 310,
+    "recommendations_updated_at": "2026-12-15T19:30:51Z",
     "localizations": {
       "supported": [
         "English",
@@ -37645,8 +37645,8 @@
     "appid": 884260,
     "name": "Akane",
     "discovered_at": "2026-08-28 18:08:36",
-    "recommendations_total": 2761,
-    "recommendations_updated_at": "2026-12-06T01:22:59Z",
+    "recommendations_total": 2766,
+    "recommendations_updated_at": "2026-12-15T08:36:24Z",
     "localizations": {
       "supported": [
         "English"
@@ -37802,8 +37802,8 @@
     "appid": 900040,
     "name": "ELEX II",
     "discovered_at": "2026-09-03 16:56:43",
-    "recommendations_total": 4041,
-    "recommendations_updated_at": "2026-12-06T01:23:06Z",
+    "recommendations_total": 4044,
+    "recommendations_updated_at": "2026-12-15T08:41:10Z",
     "localizations": {
       "supported": [
         "English",
@@ -37905,8 +37905,8 @@
     "appid": 3450310,
     "name": "Europa Universalis V",
     "discovered_at": "2026-09-05 22:53:25",
-    "recommendations_total": 29329,
-    "recommendations_updated_at": "2026-12-07T01:28:00Z",
+    "recommendations_total": 29930,
+    "recommendations_updated_at": "2026-12-15T20:06:22Z",
     "localizations": {
       "supported": [
         "English",
@@ -38755,8 +38755,8 @@
     "appid": 2977260,
     "name": "The Guild 1 Remake: Europa 1410",
     "discovered_at": "2026-09-28 21:38:06",
-    "recommendations_total": 912,
-    "recommendations_updated_at": "2026-12-07T01:28:37Z",
+    "recommendations_total": 920,
+    "recommendations_updated_at": "2026-12-15T12:22:25Z",
     "localizations": {
       "supported": [
         "English",
@@ -39288,8 +39288,8 @@
     "appid": 1084160,
     "name": "Jagged Alliance 3",
     "discovered_at": "2026-10-11 03:29:28",
-    "recommendations_total": 11470,
-    "recommendations_updated_at": "2026-12-06T01:42:53Z",
+    "recommendations_total": 11492,
+    "recommendations_updated_at": "2026-12-15T09:47:03Z",
     "localizations": {
       "supported": [
         "English",
@@ -40402,8 +40402,8 @@
     "appid": 2989180,
     "name": "Darwin's Paradox!",
     "discovered_at": "2026-11-13 12:44:46",
-    "recommendations_total": 1003,
-    "recommendations_updated_at": "2026-12-04T06:35:24Z",
+    "recommendations_total": 1027,
+    "recommendations_updated_at": "2026-12-15T01:13:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -40418,7 +40418,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-30T00:02:42Z"
+      "checked_at": "2026-12-15T01:13:08Z"
     },
     "type": "game",
     "release_date": "2 Apr, 2026"
@@ -40428,8 +40428,8 @@
     "appid": 2871520,
     "name": "Deep Dish Dungeon",
     "discovered_at": "2026-11-13 21:54:33",
-    "recommendations_total": 1284,
-    "recommendations_updated_at": "2026-12-04T04:25:37Z",
+    "recommendations_total": 1375,
+    "recommendations_updated_at": "2026-12-15T01:13:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -40447,7 +40447,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-30T00:02:46Z"
+      "checked_at": "2026-12-15T01:13:11Z"
     },
     "type": "game",
     "release_date": "13 Oct, 2026"
@@ -40585,8 +40585,8 @@
     "appid": 1093290,
     "name": "The Wild at Heart",
     "discovered_at": "2026-11-16 08:57:37",
-    "recommendations_total": 745,
-    "recommendations_updated_at": "2026-12-02T19:32:31Z",
+    "recommendations_total": 747,
+    "recommendations_updated_at": "2026-12-15T09:50:08Z",
     "localizations": {
       "supported": [
         "English",
@@ -41271,8 +41271,8 @@
     "appid": 1191900,
     "name": "Say No! More",
     "discovered_at": "2026-11-22 04:44:28",
-    "recommendations_total": 1789,
-    "recommendations_updated_at": "2026-12-12T17:02:57Z",
+    "recommendations_total": 1792,
+    "recommendations_updated_at": "2026-12-15T17:20:42Z",
     "localizations": {
       "supported": [
         "English",
@@ -42322,8 +42322,8 @@
     "appid": 3846830,
     "name": "Total War: SHOGUN 2 - Complete Edition",
     "discovered_at": "2026-11-28 16:02:53",
-    "recommendations_total": 4681,
-    "recommendations_updated_at": "2026-12-11T15:39:47Z",
+    "recommendations_total": 4684,
+    "recommendations_updated_at": "2026-12-15T01:00:11Z",
     "localizations": {
       "supported": [
         "English",
@@ -42345,7 +42345,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-29T01:00:59Z"
+      "checked_at": "2026-12-15T01:00:11Z"
     },
     "type": "game",
     "release_date": "13 Oct, 2026"
@@ -42392,8 +42392,8 @@
     "appid": 2523740,
     "name": "DreamWorks Shrek 2 Remastered",
     "discovered_at": "2026-11-29 23:05:30",
-    "recommendations_total": 1003,
-    "recommendations_updated_at": "2026-12-13T14:43:22Z",
+    "recommendations_total": 1006,
+    "recommendations_updated_at": "2026-12-15T01:13:06Z",
     "localizations": {
       "supported": [
         "English"
@@ -42401,7 +42401,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": "2026-11-30T00:02:38Z"
+      "checked_at": "2026-12-15T01:13:06Z"
     },
     "type": "game",
     "release_date": "10 Nov, 2026"
@@ -43212,8 +43212,8 @@
     "appid": 3580580,
     "name": "Jacksmith: Weapons and Warriors",
     "discovered_at": "2026-12-11 08:06:40",
-    "recommendations_total": 1986,
-    "recommendations_updated_at": "2026-12-12T01:00:05Z",
+    "recommendations_total": 1991,
+    "recommendations_updated_at": "2026-12-15T21:24:17Z",
     "localizations": {
       "supported": [
         "English"
@@ -43296,8 +43296,8 @@
     "appid": 2130460,
     "name": "FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse",
     "discovered_at": "2026-12-14 17:51:21",
-    "recommendations_total": 1645,
-    "recommendations_updated_at": "2026-12-12T20:39:17Z",
+    "recommendations_total": 1646,
+    "recommendations_updated_at": "2026-12-15T01:00:09Z",
     "localizations": {
       "supported": [
         "English",
@@ -43310,7 +43310,7 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": null
+      "checked_at": "2026-12-15T01:00:09Z"
     },
     "type": "game",
     "release_date": "8 Mar, 2023"
@@ -43320,8 +43320,8 @@
     "appid": 4150720,
     "name": "Drunken Goddess Reflux",
     "discovered_at": "2026-12-14 21:21:31",
-    "recommendations_total": 34870,
-    "recommendations_updated_at": "2026-12-13T10:15:21Z",
+    "recommendations_total": 40844,
+    "recommendations_updated_at": "2026-12-15T01:00:07Z",
     "localizations": {
       "supported": [
         "English",
@@ -43343,9 +43343,33 @@
       "interface": [],
       "subtitles": [],
       "audio": [],
-      "checked_at": null
+      "checked_at": "2026-12-15T01:00:08Z"
     },
     "type": "game",
     "release_date": "8 Dec, 2026"
+  },
+  {
+    "id": 1462,
+    "appid": 3058630,
+    "name": "Assetto Corsa EVO",
+    "discovered_at": "2026-12-15 16:36:17",
+    "recommendations_total": 17603,
+    "recommendations_updated_at": "2026-12-15T13:53:16Z",
+    "localizations": {
+      "supported": [
+        "English",
+        "Italian",
+        "Simplified Chinese",
+        "French",
+        "German",
+        "Spanish - Spain"
+      ],
+      "interface": [],
+      "subtitles": [],
+      "audio": [],
+      "checked_at": null
+    },
+    "type": "game",
+    "release_date": "16 Jan, 2025"
   }
 ]

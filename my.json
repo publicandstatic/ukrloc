@@ -1268,7 +1268,7 @@
     "name": "Inscryption",
     "release_date": "19 Oct, 2021",
     "release_iso": "2021-10-19",
-    "recommendations_total": 137124,
+    "recommendations_total": 137354,
     "locations": [
       "wishlist"
     ],
@@ -1348,7 +1348,7 @@
     "name": "Subnautica 2",
     "release_date": "14 May, 2026",
     "release_iso": "2026-05-14",
-    "recommendations_total": 134062,
+    "recommendations_total": 134195,
     "locations": [
       "wishlist"
     ],
@@ -2436,7 +2436,7 @@
     "name": "Barotrauma",
     "release_date": "13 Mar, 2023",
     "release_iso": "2023-03-13",
-    "recommendations_total": 64039,
+    "recommendations_total": 64115,
     "locations": [
       "family"
     ],
@@ -2580,7 +2580,7 @@
     "name": "Left 4 Dead",
     "release_date": "17 Nov, 2008",
     "release_iso": "2008-11-17",
-    "recommendations_total": 59023,
+    "recommendations_total": 59027,
     "locations": [
       "library"
     ],
@@ -6073,9 +6073,9 @@
       "family"
     ],
     "has_official": false,
-    "has_patch": false,
+    "has_patch": true,
     "has_request": true,
-    "patch_url": null,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856352352",
     "request_url": "https://steamcommunity.com/app/2005010/discussions/search/?q=Ukrainian",
     "request_topic": "Add Ukrainian localization 🇺🇦"
   },
@@ -7641,9 +7641,9 @@
       "family"
     ],
     "has_official": false,
-    "has_patch": false,
+    "has_patch": true,
     "has_request": true,
-    "patch_url": null,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856170702",
     "request_url": "https://steamcommunity.com/app/2057760/discussions/search/?q=Ukrainian",
     "request_topic": "Please add Ukrainian language 🙏☺"
   },
@@ -10777,9 +10777,9 @@
       "family"
     ],
     "has_official": false,
-    "has_patch": false,
+    "has_patch": true,
     "has_request": true,
-    "patch_url": null,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855248757",
     "request_url": "https://steamcommunity.com/app/1763250/discussions/search/?q=%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%83",
     "request_topic": "Додайте Українську Мову будь ласка"
   },
@@ -12804,7 +12804,7 @@
     "name": "Say No! More",
     "release_date": "9 Apr, 2021",
     "release_iso": "2021-04-09",
-    "recommendations_total": 1789,
+    "recommendations_total": 1792,
     "locations": [
       "library"
     ],
@@ -13828,7 +13828,7 @@
     "name": "DreamWorks Shrek 2 Remastered",
     "release_date": "10 Nov, 2026",
     "release_iso": "2026-11-10",
-    "recommendations_total": 1003,
+    "recommendations_total": 1006,
     "locations": [
       "wishlist"
     ],
@@ -14084,7 +14084,7 @@
     "name": "Skinwalker Hunt",
     "release_date": "19 Aug, 2022",
     "release_iso": "2022-08-19",
-    "recommendations_total": 808,
+    "recommendations_total": 811,
     "locations": [
       "family"
     ],
