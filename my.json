@@ -84,7 +84,7 @@
     "name": "Garry's Mod",
     "release_date": "29 Nov, 2006",
     "release_iso": "2006-11-29",
-    "recommendations_total": 1104913,
+    "recommendations_total": 1106206,
     "locations": [
       "family"
     ],
@@ -212,7 +212,7 @@
     "name": "Euro Truck Simulator 2",
     "release_date": "12 Oct, 2012",
     "release_iso": "2012-10-12",
-    "recommendations_total": 800494,
+    "recommendations_total": 801669,
     "locations": [
       "family"
     ],
@@ -308,7 +308,7 @@
     "name": "Valheim",
     "release_date": "9 Sep, 2026",
     "release_iso": "2026-09-09",
-    "recommendations_total": 503782,
+    "recommendations_total": 504219,
     "locations": [
       "family"
     ],
@@ -468,7 +468,7 @@
     "name": "Subnautica",
     "release_date": "23 Jan, 2018",
     "release_iso": "2018-01-23",
-    "recommendations_total": 345297,
+    "recommendations_total": 345615,
     "locations": [
       "family"
     ],
@@ -692,7 +692,7 @@
     "name": "Vampire Survivors",
     "release_date": "20 Oct, 2022",
     "release_iso": "2022-10-20",
-    "recommendations_total": 254630,
+    "recommendations_total": 254750,
     "locations": [
       "family"
     ],
@@ -852,7 +852,7 @@
     "name": "Slay the Spire",
     "release_date": "23 Jan, 2019",
     "release_iso": "2019-01-23",
-    "recommendations_total": 195649,
+    "recommendations_total": 195898,
     "locations": [
       "family"
     ],
@@ -900,7 +900,7 @@
     "name": "Clair Obscur: Expedition 33",
     "release_date": "24 Apr, 2025",
     "release_iso": "2025-04-24",
-    "recommendations_total": 186389,
+    "recommendations_total": 186499,
     "locations": [
       "family"
     ],
@@ -932,7 +932,7 @@
     "name": "Dispatch",
     "release_date": "22 Oct, 2025",
     "release_iso": "2025-10-22",
-    "recommendations_total": 178806,
+    "recommendations_total": 178956,
     "locations": [
       "library"
     ],
@@ -1012,7 +1012,7 @@
     "name": "Counter-Strike",
     "release_date": "1 Nov, 2000",
     "release_iso": "2000-11-01",
-    "recommendations_total": 171410,
+    "recommendations_total": 171445,
     "locations": [
       "library"
     ],
@@ -1156,7 +1156,7 @@
     "name": "Kingdom Come: Deliverance II",
     "release_date": "4 Feb, 2025",
     "release_iso": "2025-02-04",
-    "recommendations_total": 151255,
+    "recommendations_total": 151935,
     "locations": [
       "family"
     ],
@@ -1280,27 +1280,11 @@
     "request_topic": null
   },
   {
-    "appid": 240,
-    "name": "Counter-Strike: Source",
-    "release_date": "1 Nov, 2004",
-    "release_iso": "2004-11-01",
-    "recommendations_total": 136595,
-    "locations": [
-      "library"
-    ],
-    "has_official": false,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2549095243",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 362890,
     "name": "Black Mesa",
     "release_date": "6 Mar, 2020",
     "release_iso": "2020-03-06",
-    "recommendations_total": 136435,
+    "recommendations_total": 136664,
     "locations": [
       "family"
     ],
@@ -1308,6 +1292,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 240,
+    "name": "Counter-Strike: Source",
+    "release_date": "1 Nov, 2004",
+    "release_iso": "2004-11-01",
+    "recommendations_total": 136616,
+    "locations": [
+      "library"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2549095243",
     "request_url": null,
     "request_topic": null
   },
@@ -1472,6 +1472,38 @@
     "request_topic": "Ukrainian localization"
   },
   {
+    "appid": 412020,
+    "name": "Metro Exodus",
+    "release_date": "14 Feb, 2020",
+    "release_iso": "2020-02-14",
+    "recommendations_total": 120168,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 1449560,
+    "name": "Metro Exodus",
+    "release_date": "14 Feb, 2020",
+    "release_iso": "2020-02-14",
+    "recommendations_total": 120168,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 632470,
     "name": "Disco Elysium - The Final Cut",
     "release_date": "15 Oct, 2019",
@@ -1488,43 +1520,11 @@
     "request_topic": "Ukrainian localisation"
   },
   {
-    "appid": 1449560,
-    "name": "Metro Exodus",
-    "release_date": "14 Feb, 2020",
-    "release_iso": "2020-02-14",
-    "recommendations_total": 119940,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 412020,
-    "name": "Metro Exodus",
-    "release_date": "14 Feb, 2020",
-    "release_iso": "2020-02-14",
-    "recommendations_total": 119874,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 70,
     "name": "Half-Life",
     "release_date": "19 Nov, 1998",
     "release_iso": "1998-11-19",
-    "recommendations_total": 119249,
+    "recommendations_total": 119281,
     "locations": [
       "library"
     ],
@@ -1620,7 +1620,7 @@
     "name": "The Long Dark",
     "release_date": "1 Aug, 2017",
     "release_iso": "2017-08-01",
-    "recommendations_total": 113838,
+    "recommendations_total": 114073,
     "locations": [
       "family"
     ],
@@ -1684,7 +1684,7 @@
     "name": "V Rising",
     "release_date": "8 May, 2024",
     "release_iso": "2024-05-08",
-    "recommendations_total": 111379,
+    "recommendations_total": 111440,
     "locations": [
       "family"
     ],
@@ -1732,7 +1732,7 @@
     "name": "BioShock Infinite: Legacy Edition",
     "release_date": "26 Mar, 2013",
     "release_iso": "2013-03-26",
-    "recommendations_total": 110349,
+    "recommendations_total": 110459,
     "locations": [
       "family"
     ],
@@ -1812,7 +1812,7 @@
     "name": "Megabonk",
     "release_date": "18 Sep, 2025",
     "release_iso": "2025-09-18",
-    "recommendations_total": 102173,
+    "recommendations_total": 102296,
     "locations": [
       "family"
     ],
@@ -1860,7 +1860,7 @@
     "name": "METRO 2033 Redux",
     "release_date": "27 Aug, 2014",
     "release_iso": "2014-08-27",
-    "recommendations_total": 97384,
+    "recommendations_total": 97571,
     "locations": [
       "family"
     ],
@@ -1908,7 +1908,7 @@
     "name": "Half-Life: Alyx",
     "release_date": "23 Mar, 2020",
     "release_iso": "2020-03-23",
-    "recommendations_total": 94004,
+    "recommendations_total": 94140,
     "locations": [
       "family"
     ],
@@ -2180,7 +2180,7 @@
     "name": "Papers, Please",
     "release_date": "8 Aug, 2013",
     "release_iso": "2013-08-08",
-    "recommendations_total": 73946,
+    "recommendations_total": 74005,
     "locations": [
       "family"
     ],
@@ -2212,7 +2212,7 @@
     "name": "METRO Last Light Redux",
     "release_date": "27 Aug, 2014",
     "release_iso": "2014-08-27",
-    "recommendations_total": 73293,
+    "recommendations_total": 73378,
     "locations": [
       "family"
     ],
@@ -2292,7 +2292,7 @@
     "name": "DEVOUR",
     "release_date": "28 Jan, 2021",
     "release_iso": "2021-01-28",
-    "recommendations_total": 69215,
+    "recommendations_total": 69231,
     "locations": [
       "family"
     ],
@@ -2444,8 +2444,8 @@
     "has_patch": false,
     "has_request": true,
     "patch_url": null,
-    "request_url": null,
-    "request_topic": null
+    "request_url": "https://steamcommunity.com/app/602960/discussions/search/?q=Ukrainian",
+    "request_topic": "Ukrainian localization"
   },
   {
     "appid": 387290,
@@ -3076,7 +3076,7 @@
     "name": "Ghostrunner",
     "release_date": "27 Oct, 2020",
     "release_iso": "2020-10-27",
-    "recommendations_total": 47206,
+    "recommendations_total": 47237,
     "locations": [
       "family"
     ],
@@ -3140,7 +3140,7 @@
     "name": "SILENT HILL 2",
     "release_date": "7 Oct, 2024",
     "release_iso": "2024-10-07",
-    "recommendations_total": 45674,
+    "recommendations_total": 46404,
     "locations": [
       "family"
     ],
@@ -3284,7 +3284,7 @@
     "name": "Timberborn",
     "release_date": "12 Mar, 2026",
     "release_iso": "2026-03-12",
-    "recommendations_total": 40761,
+    "recommendations_total": 40825,
     "locations": [
       "family"
     ],
@@ -3332,7 +3332,7 @@
     "name": "Game Dev Tycoon",
     "release_date": "29 Aug, 2013",
     "release_iso": "2013-08-29",
-    "recommendations_total": 40489,
+    "recommendations_total": 40511,
     "locations": [
       "family"
     ],
@@ -3348,7 +3348,7 @@
     "name": "Killing Floor",
     "release_date": "14 May, 2009",
     "release_iso": "2009-05-14",
-    "recommendations_total": 40275,
+    "recommendations_total": 40280,
     "locations": [
       "family"
     ],
@@ -3492,7 +3492,7 @@
     "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
     "release_date": "20 Mar, 2007",
     "release_iso": "2007-03-20",
-    "recommendations_total": 38180,
+    "recommendations_total": 38206,
     "locations": [
       "family"
     ],
@@ -3636,7 +3636,7 @@
     "name": "Marvel's Spider-Man 2",
     "release_date": "30 Jan, 2025",
     "release_iso": "2025-01-30",
-    "recommendations_total": 36119,
+    "recommendations_total": 36152,
     "locations": [
       "family"
     ],
@@ -3732,7 +3732,7 @@
     "name": "The Stanley Parable: Ultra Deluxe",
     "release_date": "27 Apr, 2022",
     "release_iso": "2022-04-27",
-    "recommendations_total": 34690,
+    "recommendations_total": 34739,
     "locations": [
       "family"
     ],
@@ -3828,7 +3828,7 @@
     "name": "Return of the Obra Dinn",
     "release_date": "18 Oct, 2018",
     "release_iso": "2018-10-18",
-    "recommendations_total": 33152,
+    "recommendations_total": 33198,
     "locations": [
       "family"
     ],
@@ -3972,7 +3972,7 @@
     "name": "Halls of Torment",
     "release_date": "24 Sep, 2024",
     "release_iso": "2024-09-24",
-    "recommendations_total": 31211,
+    "recommendations_total": 31238,
     "locations": [
       "family"
     ],
@@ -4196,7 +4196,7 @@
     "name": "Superliminal",
     "release_date": "5 Nov, 2020",
     "release_iso": "2020-11-05",
-    "recommendations_total": 28886,
+    "recommendations_total": 28944,
     "locations": [
       "family"
     ],
@@ -4436,7 +4436,7 @@
     "name": "BALL x PIT",
     "release_date": "15 Oct, 2025",
     "release_iso": "2025-10-15",
-    "recommendations_total": 26169,
+    "recommendations_total": 26194,
     "locations": [
       "family"
     ],
@@ -4468,7 +4468,7 @@
     "name": "DOOM + DOOM II",
     "release_date": "3 Aug, 2007",
     "release_iso": "2007-08-03",
-    "recommendations_total": 25956,
+    "recommendations_total": 25974,
     "locations": [
       "library"
     ],
@@ -4500,7 +4500,7 @@
     "name": "Half-Life: Opposing Force",
     "release_date": "1 Nov, 1999",
     "release_iso": "1999-11-01",
-    "recommendations_total": 25931,
+    "recommendations_total": 25946,
     "locations": [
       "library"
     ],
@@ -4516,7 +4516,7 @@
     "name": "Who's Your Daddy?!",
     "release_date": "13 May, 2016",
     "release_iso": "2016-05-13",
-    "recommendations_total": 25921,
+    "recommendations_total": 25935,
     "locations": [
       "family"
     ],
@@ -4532,7 +4532,7 @@
     "name": "Sniper Elite 5",
     "release_date": "25 May, 2022",
     "release_iso": "2022-05-25",
-    "recommendations_total": 25916,
+    "recommendations_total": 25932,
     "locations": [
       "family"
     ],
@@ -4612,7 +4612,7 @@
     "name": "BioShock™ (2007)",
     "release_date": "21 Aug, 2007",
     "release_iso": "2007-08-21",
-    "recommendations_total": 25365,
+    "recommendations_total": 25410,
     "locations": [
       "family"
     ],
@@ -4644,7 +4644,7 @@
     "name": "S.T.A.L.K.E.R.: Call of Pripyat",
     "release_date": "11 Feb, 2010",
     "release_iso": "2010-02-11",
-    "recommendations_total": 25064,
+    "recommendations_total": 25069,
     "locations": [
       "family"
     ],
@@ -4660,7 +4660,7 @@
     "name": "Darkest Dungeon® II",
     "release_date": "8 May, 2023",
     "release_iso": "2023-05-08",
-    "recommendations_total": 24845,
+    "recommendations_total": 24899,
     "locations": [
       "family"
     ],
@@ -4848,6 +4848,22 @@
     "request_topic": null
   },
   {
+    "appid": 813230,
+    "name": "ANIMAL WELL",
+    "release_date": "9 May, 2024",
+    "release_iso": "2024-05-09",
+    "recommendations_total": 23237,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2661300,
     "name": "Grounded 2",
     "release_date": "29 Jul, 2025",
@@ -4862,22 +4878,6 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3770407319",
     "request_url": "https://steamcommunity.com/app/2661300/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian language"
-  },
-  {
-    "appid": 813230,
-    "name": "ANIMAL WELL",
-    "release_date": "9 May, 2024",
-    "release_iso": "2024-05-09",
-    "recommendations_total": 23205,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 17470,
@@ -4932,7 +4932,7 @@
     "name": "SpeedRunners",
     "release_date": "19 Apr, 2016",
     "release_iso": "2016-04-19",
-    "recommendations_total": 22867,
+    "recommendations_total": 22877,
     "locations": [
       "family"
     ],
@@ -5028,7 +5028,7 @@
     "name": "DUSK",
     "release_date": "10 Dec, 2018",
     "release_iso": "2018-12-10",
-    "recommendations_total": 22256,
+    "recommendations_total": 22281,
     "locations": [
       "family"
     ],
@@ -5044,7 +5044,7 @@
     "name": "Pacific Drive",
     "release_date": "21 Feb, 2024",
     "release_iso": "2024-02-21",
-    "recommendations_total": 22053,
+    "recommendations_total": 22105,
     "locations": [
       "family"
     ],
@@ -5084,6 +5084,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2969320197",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 1182900,
+    "name": "A Plague Tale: Requiem",
+    "release_date": "17 Oct, 2022",
+    "release_iso": "2022-10-17",
+    "recommendations_total": 21978,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -5136,22 +5152,6 @@
     "request_topic": null
   },
   {
-    "appid": 1182900,
-    "name": "A Plague Tale: Requiem",
-    "release_date": "17 Oct, 2022",
-    "release_iso": "2022-10-17",
-    "recommendations_total": 21881,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 1941540,
     "name": "Mafia: The Old Country",
     "release_date": "7 Aug, 2025",
@@ -5172,7 +5172,7 @@
     "name": "Counter-Strike: Condition Zero",
     "release_date": "1 Mar, 2004",
     "release_iso": "2004-03-01",
-    "recommendations_total": 21658,
+    "recommendations_total": 21660,
     "locations": [
       "library"
     ],
@@ -5184,13 +5184,13 @@
     "request_topic": null
   },
   {
-    "appid": 410900,
-    "name": "Forts",
-    "release_date": "19 Apr, 2017",
-    "release_iso": "2017-04-19",
-    "recommendations_total": 21505,
+    "appid": 1601580,
+    "name": "Frostpunk 2",
+    "release_date": "20 Sep, 2024",
+    "release_iso": "2024-09-20",
+    "recommendations_total": 21514,
     "locations": [
-      "library"
+      "family"
     ],
     "has_official": true,
     "has_patch": false,
@@ -5200,13 +5200,13 @@
     "request_topic": null
   },
   {
-    "appid": 1601580,
-    "name": "Frostpunk 2",
-    "release_date": "20 Sep, 2024",
-    "release_iso": "2024-09-20",
-    "recommendations_total": 21437,
+    "appid": 410900,
+    "name": "Forts",
+    "release_date": "19 Apr, 2017",
+    "release_iso": "2017-04-19",
+    "recommendations_total": 21505,
     "locations": [
-      "family"
+      "library"
     ],
     "has_official": true,
     "has_patch": false,
@@ -5380,7 +5380,7 @@
     "name": "Townscaper",
     "release_date": "26 Aug, 2021",
     "release_iso": "2021-08-26",
-    "recommendations_total": 20151,
+    "recommendations_total": 20154,
     "locations": [
       "family"
     ],
@@ -5412,7 +5412,7 @@
     "name": "FlatOut 2",
     "release_date": "21 Dec, 2006",
     "release_iso": "2006-12-21",
-    "recommendations_total": 19905,
+    "recommendations_total": 19922,
     "locations": [
       "family"
     ],
@@ -5460,7 +5460,7 @@
     "name": "Roboquest",
     "release_date": "7 Nov, 2023",
     "release_iso": "2023-11-07",
-    "recommendations_total": 19403,
+    "recommendations_total": 19405,
     "locations": [
       "family"
     ],
@@ -5476,7 +5476,7 @@
     "name": "Demonologist",
     "release_date": "25 Sep, 2023",
     "release_iso": "2023-09-25",
-    "recommendations_total": 19323,
+    "recommendations_total": 19338,
     "locations": [
       "family"
     ],
@@ -5492,7 +5492,7 @@
     "name": "CONTROL Resonant",
     "release_date": "24 Sep, 2026",
     "release_iso": "2026-09-24",
-    "recommendations_total": 19201,
+    "recommendations_total": 19283,
     "locations": [
       "family"
     ],
@@ -5540,7 +5540,7 @@
     "name": "Half-Life: Blue Shift",
     "release_date": "1 Jun, 2001",
     "release_iso": "2001-06-01",
-    "recommendations_total": 18993,
+    "recommendations_total": 19008,
     "locations": [
       "library"
     ],
@@ -5588,7 +5588,7 @@
     "name": "Nubby's Number Factory",
     "release_date": "7 Mar, 2025",
     "release_iso": "2025-03-07",
-    "recommendations_total": 18630,
+    "recommendations_total": 18638,
     "locations": [
       "family"
     ],
@@ -5648,6 +5648,22 @@
     "request_topic": null
   },
   {
+    "appid": 3156770,
+    "name": "Witchfire",
+    "release_date": "23 Sep, 2024",
+    "release_iso": "2024-09-23",
+    "recommendations_total": 18164,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1154030,
     "name": "Titan Quest II",
     "release_date": "1 Aug, 2025",
@@ -5680,27 +5696,11 @@
     "request_topic": null
   },
   {
-    "appid": 3156770,
-    "name": "Witchfire",
-    "release_date": "23 Sep, 2024",
-    "release_iso": "2024-09-23",
-    "recommendations_total": 17877,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 20510,
     "name": "S.T.A.L.K.E.R.: Clear Sky",
     "release_date": "15 Sep, 2008",
     "release_iso": "2008-09-15",
-    "recommendations_total": 17784,
+    "recommendations_total": 17785,
     "locations": [
       "family"
     ],
@@ -5776,6 +5776,22 @@
     "request_topic": null
   },
   {
+    "appid": 985890,
+    "name": "Streets of Rage 4",
+    "release_date": "30 Apr, 2020",
+    "release_iso": "2020-04-30",
+    "recommendations_total": 17508,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 239160,
     "name": "Thief",
     "release_date": "27 Feb, 2014",
@@ -5788,22 +5804,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3212908966",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 985890,
-    "name": "Streets of Rage 4",
-    "release_date": "30 Apr, 2020",
-    "release_iso": "2020-04-30",
-    "recommendations_total": 17491,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -5828,7 +5828,7 @@
     "name": "MOUSE: P.I. For Hire",
     "release_date": "16 Apr, 2026",
     "release_iso": "2026-04-16",
-    "recommendations_total": 17378,
+    "recommendations_total": 17451,
     "locations": [
       "family"
     ],
@@ -5892,7 +5892,7 @@
     "name": "TUNIC",
     "release_date": "16 Mar, 2022",
     "release_iso": "2022-03-16",
-    "recommendations_total": 17140,
+    "recommendations_total": 17151,
     "locations": [
       "family"
     ],
@@ -5956,7 +5956,7 @@
     "name": "Choo-Choo Charles",
     "release_date": "9 Dec, 2022",
     "release_iso": "2022-12-09",
-    "recommendations_total": 16686,
+    "recommendations_total": 16708,
     "locations": [
       "family"
     ],
@@ -6032,6 +6032,22 @@
     "request_topic": null
   },
   {
+    "appid": 3404260,
+    "name": "Dead as Disco",
+    "release_date": "5 May, 2026",
+    "release_iso": "2026-05-05",
+    "recommendations_total": 16495,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 323850,
     "name": "Move or Die",
     "release_date": "21 Jan, 2016",
@@ -6043,22 +6059,6 @@
     "has_official": true,
     "has_patch": false,
     "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3404260,
-    "name": "Dead as Disco",
-    "release_date": "5 May, 2026",
-    "release_iso": "2026-05-05",
-    "recommendations_total": 16458,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
     "patch_url": null,
     "request_url": null,
     "request_topic": null
@@ -6084,7 +6084,7 @@
     "name": "The Alters",
     "release_date": "13 Jun, 2025",
     "release_iso": "2025-06-13",
-    "recommendations_total": 16093,
+    "recommendations_total": 16144,
     "locations": [
       "family"
     ],
@@ -6196,7 +6196,23 @@
     "name": "Baldur's Gate: Enhanced Edition",
     "release_date": "16 Jan, 2013",
     "release_iso": "2013-01-16",
-    "recommendations_total": 15584,
+    "recommendations_total": 15596,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 698670,
+    "name": "Scorn",
+    "release_date": "14 Oct, 2022",
+    "release_iso": "2022-10-14",
+    "recommendations_total": 15336,
     "locations": [
       "family"
     ],
@@ -6240,16 +6256,16 @@
     "request_topic": null
   },
   {
-    "appid": 698670,
-    "name": "Scorn",
-    "release_date": "14 Oct, 2022",
-    "release_iso": "2022-10-14",
-    "recommendations_total": 15213,
+    "appid": 1063660,
+    "name": "Bendy and the Dark Revival",
+    "release_date": "15 Nov, 2022",
+    "release_iso": "2022-11-15",
+    "recommendations_total": 15040,
     "locations": [
       "family"
     ],
     "has_official": true,
-    "has_patch": false,
+    "has_patch": true,
     "has_request": false,
     "patch_url": null,
     "request_url": null,
@@ -6268,22 +6284,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2856831697",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 1063660,
-    "name": "Bendy and the Dark Revival",
-    "release_date": "15 Nov, 2022",
-    "release_iso": "2022-11-15",
-    "recommendations_total": 15001,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -6324,7 +6324,7 @@
     "name": "The Past Within",
     "release_date": "2 Nov, 2022",
     "release_iso": "2022-11-02",
-    "recommendations_total": 14854,
+    "recommendations_total": 14867,
     "locations": [
       "family"
     ],
@@ -6340,7 +6340,7 @@
     "name": "STAR WARS™ Republic Commando™",
     "release_date": "8 Jul, 2009",
     "release_iso": "2009-07-08",
-    "recommendations_total": 14806,
+    "recommendations_total": 14809,
     "locations": [
       "family"
     ],
@@ -6356,7 +6356,7 @@
     "name": "Half-Life: Source",
     "release_date": "1 Jun, 2004",
     "release_iso": "2004-06-01",
-    "recommendations_total": 14722,
+    "recommendations_total": 14718,
     "locations": [
       "library"
     ],
@@ -6388,7 +6388,7 @@
     "name": "Witch It",
     "release_date": "22 Oct, 2020",
     "release_iso": "2020-10-22",
-    "recommendations_total": 14559,
+    "recommendations_total": 14555,
     "locations": [
       "family"
     ],
@@ -6548,7 +6548,7 @@
     "name": "Quake",
     "release_date": "3 Aug, 2007",
     "release_iso": "2007-08-03",
-    "recommendations_total": 14220,
+    "recommendations_total": 14232,
     "locations": [
       "family"
     ],
@@ -6564,7 +6564,7 @@
     "name": "Metal: Hellsinger",
     "release_date": "15 Sep, 2022",
     "release_iso": "2022-09-15",
-    "recommendations_total": 14083,
+    "recommendations_total": 14086,
     "locations": [
       "family"
     ],
@@ -6628,7 +6628,7 @@
     "name": "Deus Ex: Game of the Year Edition",
     "release_date": "29 Mar, 2007",
     "release_iso": "2007-03-29",
-    "recommendations_total": 13923,
+    "recommendations_total": 13926,
     "locations": [
       "family"
     ],
@@ -6644,7 +6644,7 @@
     "name": "Hitman: Blood Money",
     "release_date": "15 Mar, 2007",
     "release_iso": "2007-03-15",
-    "recommendations_total": 13923,
+    "recommendations_total": 13926,
     "locations": [
       "family"
     ],
@@ -6688,6 +6688,22 @@
     "request_topic": null
   },
   {
+    "appid": 2432860,
+    "name": "MENACE",
+    "release_date": "5 Feb, 2026",
+    "release_iso": "2026-02-05",
+    "recommendations_total": 13633,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2677660,
     "name": "Indiana Jones and the Great Circle",
     "release_date": "8 Dec, 2024",
@@ -6718,22 +6734,6 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/237990/discussions/search/?q=Ukrainian",
     "request_topic": "Localization game The Banner Saga on Ukrainian language"
-  },
-  {
-    "appid": 2432860,
-    "name": "MENACE",
-    "release_date": "5 Feb, 2026",
-    "release_iso": "2026-02-05",
-    "recommendations_total": 13500,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 391720,
@@ -6976,6 +6976,22 @@
     "request_topic": null
   },
   {
+    "appid": 1016800,
+    "name": "Chernobylite Complete Edition",
+    "release_date": "28 Jul, 2021",
+    "release_iso": "2021-07-28",
+    "recommendations_total": 12683,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 493900,
     "name": "Dungeons 3",
     "release_date": "13 Oct, 2017",
@@ -6988,22 +7004,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522560800",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 1016800,
-    "name": "Chernobylite Complete Edition",
-    "release_date": "28 Jul, 2021",
-    "release_iso": "2021-07-28",
-    "recommendations_total": 12673,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -7056,6 +7056,22 @@
     "request_topic": null
   },
   {
+    "appid": 333420,
+    "name": "Cossacks 3",
+    "release_date": "20 Sep, 2016",
+    "release_iso": "2016-09-20",
+    "recommendations_total": 12559,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 12150,
     "name": "Max Payne 2: The Fall of Max Payne",
     "release_date": "6 Jan, 2011",
@@ -7070,22 +7086,6 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3039137067",
     "request_url": "https://steamcommunity.com/app/12150/discussions/search/?q=%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0",
     "request_topic": "Українська локалізація"
-  },
-  {
-    "appid": 333420,
-    "name": "Cossacks 3",
-    "release_date": "20 Sep, 2016",
-    "release_iso": "2016-09-20",
-    "recommendations_total": 12541,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 3830,
@@ -7428,7 +7428,7 @@
     "name": "STAR WARS™ Jedi Knight - Jedi Academy™",
     "release_date": "16 Sep, 2009",
     "release_iso": "2009-09-16",
-    "recommendations_total": 11333,
+    "recommendations_total": 11335,
     "locations": [
       "family"
     ],
@@ -7588,7 +7588,7 @@
     "name": "Friends vs Friends",
     "release_date": "30 May, 2023",
     "release_iso": "2023-05-30",
-    "recommendations_total": 10942,
+    "recommendations_total": 10952,
     "locations": [
       "family"
     ],
@@ -7648,6 +7648,22 @@
     "request_topic": "Please add Ukrainian language 🙏☺"
   },
   {
+    "appid": 731040,
+    "name": "The Invincible",
+    "release_date": "6 Nov, 2023",
+    "release_iso": "2023-11-06",
+    "recommendations_total": 10884,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 764790,
     "name": "The Messenger",
     "release_date": "30 Aug, 2018",
@@ -7660,22 +7676,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3163361640",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 731040,
-    "name": "The Invincible",
-    "release_date": "6 Nov, 2023",
-    "release_iso": "2023-11-06",
-    "recommendations_total": 10822,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -7796,7 +7796,7 @@
     "name": "RUINER",
     "release_date": "26 Sep, 2017",
     "release_iso": "2017-09-26",
-    "recommendations_total": 10466,
+    "recommendations_total": 10479,
     "locations": [
       "family"
     ],
@@ -7872,6 +7872,22 @@
     "request_topic": null
   },
   {
+    "appid": 1608230,
+    "name": "Planet of Lana",
+    "release_date": "23 May, 2023",
+    "release_iso": "2023-05-23",
+    "recommendations_total": 10093,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 3293010,
     "name": "Easy Delivery Co.",
     "release_date": "18 Sep, 2025",
@@ -7904,27 +7920,11 @@
     "request_topic": null
   },
   {
-    "appid": 1608230,
-    "name": "Planet of Lana",
-    "release_date": "23 May, 2023",
-    "release_iso": "2023-05-23",
-    "recommendations_total": 10030,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 2140020,
     "name": "Stronghold: Definitive Edition",
     "release_date": "7 Nov, 2023",
     "release_iso": "2023-11-07",
-    "recommendations_total": 9921,
+    "recommendations_total": 9926,
     "locations": [
       "family"
     ],
@@ -8036,7 +8036,23 @@
     "name": "Hellblade II: Senua’s Saga",
     "release_date": "21 May, 2024",
     "release_iso": "2024-05-21",
-    "recommendations_total": 9705,
+    "recommendations_total": 9719,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 257350,
+    "name": "Baldur's Gate II: Enhanced Edition",
+    "release_date": "15 Nov, 2013",
+    "release_iso": "2013-11-15",
+    "recommendations_total": 9629,
     "locations": [
       "family"
     ],
@@ -8096,22 +8112,6 @@
     "request_topic": null
   },
   {
-    "appid": 257350,
-    "name": "Baldur's Gate II: Enhanced Edition",
-    "release_date": "15 Nov, 2013",
-    "release_iso": "2013-11-15",
-    "recommendations_total": 9617,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 1205520,
     "name": "Pentiment",
     "release_date": "14 Nov, 2022",
@@ -8148,7 +8148,7 @@
     "name": "Dark Messiah of Might & Magic",
     "release_date": "25 Oct, 2006",
     "release_iso": "2006-10-25",
-    "recommendations_total": 9471,
+    "recommendations_total": 9474,
     "locations": [
       "family"
     ],
@@ -8164,7 +8164,7 @@
     "name": "Call of Duty® 2",
     "release_date": "13 Oct, 2006",
     "release_iso": "2006-10-13",
-    "recommendations_total": 9425,
+    "recommendations_total": 9430,
     "locations": [
       "family"
     ],
@@ -8206,6 +8206,22 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3732645359",
     "request_url": "https://steamcommunity.com/app/939850/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian language?"
+  },
+  {
+    "appid": 3636770,
+    "name": "Servant of the Lake",
+    "release_date": "13 Aug, 2026",
+    "release_iso": "2026-08-13",
+    "recommendations_total": 9322,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
   },
   {
     "appid": 2096600,
@@ -8252,22 +8268,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2910562917",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3636770,
-    "name": "Servant of the Lake",
-    "release_date": "13 Aug, 2026",
-    "release_iso": "2026-08-13",
-    "recommendations_total": 9296,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -8388,7 +8388,7 @@
     "name": "Warhammer 40,000: Dawn of War - Anniversary Edition (Classic)",
     "release_date": "7 Aug, 2007",
     "release_iso": "2007-08-07",
-    "recommendations_total": 8881,
+    "recommendations_total": 8886,
     "locations": [
       "family"
     ],
@@ -8436,7 +8436,7 @@
     "name": "Manhunt",
     "release_date": "6 Jan, 2011",
     "release_iso": "2011-01-06",
-    "recommendations_total": 8672,
+    "recommendations_total": 8690,
     "locations": [
       "family"
     ],
@@ -8452,7 +8452,7 @@
     "name": "Quake II",
     "release_date": "3 Aug, 2007",
     "release_iso": "2007-08-03",
-    "recommendations_total": 8644,
+    "recommendations_total": 8647,
     "locations": [
       "family"
     ],
@@ -8496,6 +8496,22 @@
     "request_topic": null
   },
   {
+    "appid": 2101960,
+    "name": "Cronos: The New Dawn",
+    "release_date": "5 Sep, 2025",
+    "release_iso": "2025-09-05",
+    "recommendations_total": 8601,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 397740,
     "name": "Hylics",
     "release_date": "2 Oct, 2015",
@@ -8532,7 +8548,7 @@
     "name": "MULLET MADJACK",
     "release_date": "15 May, 2024",
     "release_iso": "2024-05-15",
-    "recommendations_total": 8451,
+    "recommendations_total": 8457,
     "locations": [
       "family"
     ],
@@ -8558,22 +8574,6 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3691277471",
     "request_url": "https://steamcommunity.com/app/606160/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian Language Support Request"
-  },
-  {
-    "appid": 2101960,
-    "name": "Cronos: The New Dawn",
-    "release_date": "5 Sep, 2025",
-    "release_iso": "2025-09-05",
-    "recommendations_total": 8417,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 67370,
@@ -8660,7 +8660,23 @@
     "name": "Zup!",
     "release_date": "4 Oct, 2016",
     "release_iso": "2016-10-04",
-    "recommendations_total": 8330,
+    "recommendations_total": 8331,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 1641960,
+    "name": "Forever Skies",
+    "release_date": "14 Apr, 2025",
+    "release_iso": "2025-04-14",
+    "recommendations_total": 8279,
     "locations": [
       "family"
     ],
@@ -8688,22 +8704,6 @@
     "request_topic": "Is the Ukrainian language unnecessary?"
   },
   {
-    "appid": 1641960,
-    "name": "Forever Skies",
-    "release_date": "14 Apr, 2025",
-    "release_iso": "2025-04-14",
-    "recommendations_total": 8264,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 1000360,
     "name": "Hellish Quart",
     "release_date": "16 Feb, 2021",
@@ -8718,6 +8718,22 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/1000360/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian language please."
+  },
+  {
+    "appid": 2144740,
+    "name": "Ghostrunner 2",
+    "release_date": "26 Oct, 2023",
+    "release_iso": "2023-10-26",
+    "recommendations_total": 8239,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
   },
   {
     "appid": 15620,
@@ -8750,22 +8766,6 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3533271487",
     "request_url": "https://steamcommunity.com/app/489630/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian Localization Please"
-  },
-  {
-    "appid": 2144740,
-    "name": "Ghostrunner 2",
-    "release_date": "26 Oct, 2023",
-    "release_iso": "2023-10-26",
-    "recommendations_total": 8221,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 230230,
@@ -8816,6 +8816,22 @@
     "request_topic": null
   },
   {
+    "appid": 597760,
+    "name": "Yuppie Psycho: Executive Edition",
+    "release_date": "25 Apr, 2019",
+    "release_iso": "2019-04-25",
+    "recommendations_total": 8132,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1996010,
     "name": "Crow Country",
     "release_date": "9 May, 2024",
@@ -8830,22 +8846,6 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/1996010/discussions/search/?q=Ukrainian",
     "request_topic": "Can you add Ukrainian Localization?"
-  },
-  {
-    "appid": 597760,
-    "name": "Yuppie Psycho: Executive Edition",
-    "release_date": "25 Apr, 2019",
-    "release_iso": "2019-04-25",
-    "recommendations_total": 8126,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 501590,
@@ -8980,7 +8980,7 @@
     "name": "Late Shift",
     "release_date": "18 Apr, 2017",
     "release_iso": "2017-04-18",
-    "recommendations_total": 7850,
+    "recommendations_total": 7855,
     "locations": [
       "family"
     ],
@@ -9044,7 +9044,7 @@
     "name": "Warhammer® 40,000: Dawn of War® - Dark Crusade",
     "release_date": "7 Aug, 2007",
     "release_iso": "2007-08-07",
-    "recommendations_total": 7709,
+    "recommendations_total": 7712,
     "locations": [
       "family"
     ],
@@ -9348,7 +9348,7 @@
     "name": "Team Fortress Classic",
     "release_date": "1 Apr, 1999",
     "release_iso": "1999-04-01",
-    "recommendations_total": 7110,
+    "recommendations_total": 7111,
     "locations": [
       "library"
     ],
@@ -9396,7 +9396,7 @@
     "name": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
     "release_date": "20 May, 2025",
     "release_iso": "2025-05-20",
-    "recommendations_total": 6935,
+    "recommendations_total": 6968,
     "locations": [
       "family"
     ],
@@ -9412,13 +9412,29 @@
     "name": "Underground Blossom",
     "release_date": "27 Sep, 2023",
     "release_iso": "2023-09-27",
-    "recommendations_total": 6858,
+    "recommendations_total": 6861,
     "locations": [
       "family"
     ],
     "has_official": true,
     "has_patch": false,
     "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 1623940,
+    "name": "Bramble: The Mountain King",
+    "release_date": "27 Apr, 2023",
+    "release_iso": "2023-04-27",
+    "recommendations_total": 6785,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
     "patch_url": null,
     "request_url": null,
     "request_topic": null
@@ -9440,11 +9456,11 @@
     "request_topic": "Ukrainian language"
   },
   {
-    "appid": 1623940,
-    "name": "Bramble: The Mountain King",
-    "release_date": "27 Apr, 2023",
-    "release_iso": "2023-04-27",
-    "recommendations_total": 6769,
+    "appid": 684410,
+    "name": "Bridge Constructor Portal",
+    "release_date": "20 Dec, 2017",
+    "release_iso": "2017-12-20",
+    "recommendations_total": 6762,
     "locations": [
       "family"
     ],
@@ -9472,27 +9488,11 @@
     "request_topic": null
   },
   {
-    "appid": 684410,
-    "name": "Bridge Constructor Portal",
-    "release_date": "20 Dec, 2017",
-    "release_iso": "2017-12-20",
-    "recommendations_total": 6746,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 70300,
     "name": "VVVVVV",
     "release_date": "7 Sep, 2010",
     "release_iso": "2010-09-07",
-    "recommendations_total": 6731,
+    "recommendations_total": 6732,
     "locations": [
       "family"
     ],
@@ -9632,6 +9632,22 @@
     "request_topic": null
   },
   {
+    "appid": 2756920,
+    "name": "Keep Driving",
+    "release_date": "6 Feb, 2025",
+    "release_iso": "2025-02-06",
+    "recommendations_total": 6544,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1328350,
     "name": "Turbo Overkill",
     "release_date": "11 Aug, 2023",
@@ -9646,22 +9662,6 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/1328350/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian language"
-  },
-  {
-    "appid": 2756920,
-    "name": "Keep Driving",
-    "release_date": "6 Feb, 2025",
-    "release_iso": "2025-02-06",
-    "recommendations_total": 6515,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 1010750,
@@ -9748,7 +9748,7 @@
     "name": "Sid Meier's Pirates!",
     "release_date": "11 Jul, 2005",
     "release_iso": "2005-07-11",
-    "recommendations_total": 6304,
+    "recommendations_total": 6307,
     "locations": [
       "family"
     ],
@@ -9812,7 +9812,7 @@
     "name": "FlatOut",
     "release_date": "2 Feb, 2007",
     "release_iso": "2007-02-02",
-    "recommendations_total": 6024,
+    "recommendations_total": 6029,
     "locations": [
       "family"
     ],
@@ -9888,6 +9888,22 @@
     "request_topic": null
   },
   {
+    "appid": 2299900,
+    "name": "Felvidek",
+    "release_date": "29 Mar, 2024",
+    "release_iso": "2024-03-29",
+    "recommendations_total": 5790,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 571310,
     "name": "SteamWorld Dig 2",
     "release_date": "22 Sep, 2017",
@@ -9900,22 +9916,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3547853919",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2299900,
-    "name": "Felvidek",
-    "release_date": "29 Mar, 2024",
-    "release_iso": "2024-03-29",
-    "recommendations_total": 5781,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": true,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -9956,7 +9956,7 @@
     "name": "FlipWitch - Forbidden Sex Hex",
     "release_date": "17 Nov, 2023",
     "release_iso": "2023-11-17",
-    "recommendations_total": 5641,
+    "recommendations_total": 5652,
     "locations": [
       "family"
     ],
@@ -10036,7 +10036,7 @@
     "name": "Creaks",
     "release_date": "22 Jul, 2020",
     "release_iso": "2020-07-22",
-    "recommendations_total": 5495,
+    "recommendations_total": 5510,
     "locations": [
       "family"
     ],
@@ -10068,7 +10068,7 @@
     "name": "Becastled",
     "release_date": "22 Oct, 2025",
     "release_iso": "2025-10-22",
-    "recommendations_total": 5403,
+    "recommendations_total": 5404,
     "locations": [
       "family"
     ],
@@ -10108,6 +10108,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3692102137",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 2713000,
+    "name": "Resonance: A Plague Tale Legacy",
+    "release_date": "27 Aug, 2026",
+    "release_iso": "2026-08-27",
+    "recommendations_total": 5217,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -10160,27 +10176,11 @@
     "request_topic": null
   },
   {
-    "appid": 2713000,
-    "name": "Resonance: A Plague Tale Legacy",
-    "release_date": "27 Aug, 2026",
-    "release_iso": "2026-08-27",
-    "recommendations_total": 5179,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 11450,
     "name": "Overlord™",
     "release_date": "26 Oct, 2007",
     "release_iso": "2007-10-26",
-    "recommendations_total": 5068,
+    "recommendations_total": 5069,
     "locations": [
       "family"
     ],
@@ -10404,7 +10404,7 @@
     "name": "CHUCHEL",
     "release_date": "7 Mar, 2018",
     "release_iso": "2018-03-07",
-    "recommendations_total": 4422,
+    "recommendations_total": 4430,
     "locations": [
       "family"
     ],
@@ -10436,7 +10436,7 @@
     "name": "Hitman: Codename 47",
     "release_date": "15 Mar, 2007",
     "release_iso": "2007-03-15",
-    "recommendations_total": 4338,
+    "recommendations_total": 4336,
     "locations": [
       "family"
     ],
@@ -10532,7 +10532,7 @@
     "name": "En Garde!",
     "release_date": "16 Aug, 2023",
     "release_iso": "2023-08-16",
-    "recommendations_total": 4255,
+    "recommendations_total": 4263,
     "locations": [
       "family"
     ],
@@ -10852,7 +10852,7 @@
     "name": "Hitman 2: Silent Assassin",
     "release_date": "15 Mar, 2007",
     "release_iso": "2007-03-15",
-    "recommendations_total": 3818,
+    "recommendations_total": 3821,
     "locations": [
       "family"
     ],
@@ -10928,6 +10928,22 @@
     "request_topic": null
   },
   {
+    "appid": 2208570,
+    "name": "Dark Hours",
+    "release_date": "23 Oct, 2025",
+    "release_iso": "2025-10-23",
+    "recommendations_total": 3662,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 203750,
     "name": "Binary Domain",
     "release_date": "26 Apr, 2012",
@@ -10944,27 +10960,11 @@
     "request_topic": null
   },
   {
-    "appid": 2208570,
-    "name": "Dark Hours",
-    "release_date": "23 Oct, 2025",
-    "release_iso": "2025-10-23",
-    "recommendations_total": 3646,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 259550,
     "name": "Hero of the Kingdom",
     "release_date": "14 Nov, 2013",
     "release_iso": "2013-11-14",
-    "recommendations_total": 3598,
+    "recommendations_total": 3599,
     "locations": [
       "family"
     ],
@@ -11008,6 +11008,22 @@
     "request_topic": null
   },
   {
+    "appid": 2828710,
+    "name": "Valor Mortis",
+    "release_date": "13 Oct, 2026",
+    "release_iso": "2026-10-13",
+    "recommendations_total": 3591,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 4015530,
     "name": "MyVoiceZoo",
     "release_date": "26 Sep, 2025",
@@ -11028,28 +11044,12 @@
     "name": "Progressbar95",
     "release_date": "8 Sep, 2020",
     "release_iso": "2020-09-08",
-    "recommendations_total": 3519,
+    "recommendations_total": 3522,
     "locations": [
       "family"
     ],
     "has_official": true,
     "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2828710,
-    "name": "Valor Mortis",
-    "release_date": "13 Oct, 2026",
-    "release_iso": "2026-10-13",
-    "recommendations_total": 3502,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
     "has_request": false,
     "patch_url": null,
     "request_url": null,
@@ -11068,6 +11068,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3183486679",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 2427430,
+    "name": "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition",
+    "release_date": "20 May, 2025",
+    "release_iso": "2025-05-20",
+    "recommendations_total": 3477,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -11102,22 +11118,6 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3196237061",
     "request_url": "https://steamcommunity.com/app/1310410/discussions/search/?q=Ukrainian",
     "request_topic": "Please we want Ukrainian language"
-  },
-  {
-    "appid": 2427430,
-    "name": "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition",
-    "release_date": "20 May, 2025",
-    "release_iso": "2025-05-20",
-    "recommendations_total": 3459,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 405820,
@@ -11204,7 +11204,7 @@
     "name": "STONKS-9800: Stock Market Simulator",
     "release_date": "17 Jul, 2023",
     "release_iso": "2023-07-17",
-    "recommendations_total": 3288,
+    "recommendations_total": 3299,
     "locations": [
       "family"
     ],
@@ -11392,27 +11392,11 @@
     "request_topic": null
   },
   {
-    "appid": 4720,
-    "name": "Condemned: Criminal Origins",
-    "release_date": "11 Apr, 2006",
-    "release_iso": "2006-04-11",
-    "recommendations_total": 3015,
-    "locations": [
-      "family"
-    ],
-    "has_official": false,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3039955922",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 1920430,
     "name": "FUMES",
     "release_date": "28 Jul, 2025",
     "release_iso": "2025-07-28",
-    "recommendations_total": 3014,
+    "recommendations_total": 3032,
     "locations": [
       "family"
     ],
@@ -11420,6 +11404,22 @@
     "has_patch": false,
     "has_request": false,
     "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 4720,
+    "name": "Condemned: Criminal Origins",
+    "release_date": "11 Apr, 2006",
+    "release_iso": "2006-04-11",
+    "recommendations_total": 3016,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3039955922",
     "request_url": null,
     "request_topic": null
   },
@@ -11460,7 +11460,7 @@
     "name": "and Roger",
     "release_date": "23 Jul, 2025",
     "release_iso": "2025-07-23",
-    "recommendations_total": 2971,
+    "recommendations_total": 2974,
     "locations": [
       "wishlist"
     ],
@@ -11540,7 +11540,7 @@
     "name": "QUICKERFLAK",
     "release_date": "12 Jan, 2022",
     "release_iso": "2022-01-12",
-    "recommendations_total": 2891,
+    "recommendations_total": 2897,
     "locations": [
       "family"
     ],
@@ -11559,6 +11559,22 @@
     "recommendations_total": 2888,
     "locations": [
       "library"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 2427420,
+    "name": "S.T.A.L.K.E.R.: Clear Sky - Enhanced Edition",
+    "release_date": "20 May, 2025",
+    "release_iso": "2025-05-20",
+    "recommendations_total": 2886,
+    "locations": [
+      "family"
     ],
     "has_official": true,
     "has_patch": false,
@@ -11588,23 +11604,7 @@
     "name": "Deadlink",
     "release_date": "27 Jul, 2023",
     "release_iso": "2023-07-27",
-    "recommendations_total": 2879,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2427420,
-    "name": "S.T.A.L.K.E.R.: Clear Sky - Enhanced Edition",
-    "release_date": "20 May, 2025",
-    "release_iso": "2025-05-20",
-    "recommendations_total": 2873,
+    "recommendations_total": 2880,
     "locations": [
       "family"
     ],
@@ -11684,7 +11684,7 @@
     "name": "Cossacks: Back to War",
     "release_date": "2 Sep, 2010",
     "release_iso": "2010-09-02",
-    "recommendations_total": 2692,
+    "recommendations_total": 2693,
     "locations": [
       "family"
     ],
@@ -11776,6 +11776,22 @@
     "request_topic": null
   },
   {
+    "appid": 2644610,
+    "name": "Menace from the Deep",
+    "release_date": "11 Nov, 2024",
+    "release_iso": "2024-11-11",
+    "recommendations_total": 2579,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 674750,
     "name": "Yet Another Zombie Defense HD",
     "release_date": "25 Aug, 2017",
@@ -11796,23 +11812,7 @@
     "name": "Samorost 2",
     "release_date": "10 Dec, 2009",
     "release_iso": "2009-12-10",
-    "recommendations_total": 2557,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2644610,
-    "name": "Menace from the Deep",
-    "release_date": "11 Nov, 2024",
-    "release_iso": "2024-11-11",
-    "recommendations_total": 2556,
+    "recommendations_total": 2564,
     "locations": [
       "family"
     ],
@@ -11860,7 +11860,7 @@
     "name": "Last Report",
     "release_date": "11 Jul, 2025",
     "release_iso": "2025-07-11",
-    "recommendations_total": 2518,
+    "recommendations_total": 2530,
     "locations": [
       "family"
     ],
@@ -11908,7 +11908,7 @@
     "name": "Arx Fatalis",
     "release_date": "3 Apr, 2007",
     "release_iso": "2007-04-03",
-    "recommendations_total": 2493,
+    "recommendations_total": 2494,
     "locations": [
       "family"
     ],
@@ -11924,7 +11924,7 @@
     "name": "Deathmatch Classic",
     "release_date": "1 Jun, 2001",
     "release_iso": "2001-06-01",
-    "recommendations_total": 2453,
+    "recommendations_total": 2455,
     "locations": [
       "library"
     ],
@@ -12052,7 +12052,7 @@
     "name": "No one lives under the lighthouse Director's cut",
     "release_date": "21 Apr, 2020",
     "release_iso": "2020-04-21",
-    "recommendations_total": 2397,
+    "recommendations_total": 2400,
     "locations": [
       "family"
     ],
@@ -12240,6 +12240,22 @@
     "request_topic": "We also need Ukrainian localization."
   },
   {
+    "appid": 1549690,
+    "name": "SPRAWL",
+    "release_date": "23 Aug, 2023",
+    "release_iso": "2023-08-23",
+    "recommendations_total": 2199,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 22200,
     "name": "Zeno Clash",
     "release_date": "21 Apr, 2009",
@@ -12268,22 +12284,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3197997231",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 1549690,
-    "name": "SPRAWL",
-    "release_date": "23 Aug, 2023",
-    "release_iso": "2023-08-23",
-    "recommendations_total": 2189,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -12384,11 +12384,27 @@
     "request_topic": null
   },
   {
+    "appid": 1206070,
+    "name": "Phonopolis",
+    "release_date": "20 May, 2026",
+    "release_iso": "2026-05-20",
+    "recommendations_total": 2065,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2477090,
     "name": "Mosa Lina",
     "release_date": "17 Oct, 2023",
     "release_iso": "2023-10-17",
-    "recommendations_total": 2060,
+    "recommendations_total": 2063,
     "locations": [
       "family"
     ],
@@ -12432,22 +12448,6 @@
     "request_topic": null
   },
   {
-    "appid": 1206070,
-    "name": "Phonopolis",
-    "release_date": "20 May, 2026",
-    "release_iso": "2026-05-20",
-    "recommendations_total": 2035,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 12710,
     "name": "Overlord™: Raising Hell",
     "release_date": "28 Feb, 2008",
@@ -12468,7 +12468,7 @@
     "name": "FBC: Firebreak",
     "release_date": "17 Jun, 2025",
     "release_iso": "2025-06-17",
-    "recommendations_total": 2018,
+    "recommendations_total": 2020,
     "locations": [
       "family"
     ],
@@ -12532,7 +12532,7 @@
     "name": "Warhammer® 40,000: Dawn of War® – Winter Assault",
     "release_date": "7 Aug, 2007",
     "release_iso": "2007-08-07",
-    "recommendations_total": 1985,
+    "recommendations_total": 1986,
     "locations": [
       "family"
     ],
@@ -12644,7 +12644,7 @@
     "name": "Cradle",
     "release_date": "24 Jul, 2015",
     "release_iso": "2015-07-24",
-    "recommendations_total": 1868,
+    "recommendations_total": 1869,
     "locations": [
       "family"
     ],
@@ -12768,6 +12768,22 @@
     "request_topic": null
   },
   {
+    "appid": 3133060,
+    "name": "Gnomes",
+    "release_date": "4 Apr, 2025",
+    "release_iso": "2025-04-04",
+    "recommendations_total": 1813,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2821610,
     "name": "Echoes of the End: Enhanced Edition",
     "release_date": "12 Aug, 2025",
@@ -12782,22 +12798,6 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/2821610/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian Localization"
-  },
-  {
-    "appid": 3133060,
-    "name": "Gnomes",
-    "release_date": "4 Apr, 2025",
-    "release_iso": "2025-04-04",
-    "recommendations_total": 1810,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 1191900,
@@ -12864,6 +12864,22 @@
     "request_topic": null
   },
   {
+    "appid": 1456760,
+    "name": "ROBOBEAT",
+    "release_date": "14 May, 2024",
+    "release_iso": "2024-05-14",
+    "recommendations_total": 1719,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1433340,
     "name": "Happy's Humble Burger Farm",
     "release_date": "3 Dec, 2021",
@@ -12880,27 +12896,11 @@
     "request_topic": null
   },
   {
-    "appid": 1456760,
-    "name": "ROBOBEAT",
-    "release_date": "14 May, 2024",
-    "release_iso": "2024-05-14",
-    "recommendations_total": 1718,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 1155330,
     "name": "Showgunners",
     "release_date": "2 May, 2023",
     "release_iso": "2023-05-02",
-    "recommendations_total": 1673,
+    "recommendations_total": 1675,
     "locations": [
       "family"
     ],
@@ -12992,13 +12992,13 @@
     "request_topic": "Ukrainian localization"
   },
   {
-    "appid": 696370,
-    "name": "BROKE PROTOCOL",
-    "release_date": "26 Jun, 2024",
-    "release_iso": "2024-06-26",
-    "recommendations_total": 1602,
+    "appid": 1592290,
+    "name": "Paranoia Place: Escape Together",
+    "release_date": "9 Apr, 2025",
+    "release_iso": "2025-04-09",
+    "recommendations_total": 1609,
     "locations": [
-      "library"
+      "family"
     ],
     "has_official": true,
     "has_patch": false,
@@ -13008,13 +13008,13 @@
     "request_topic": null
   },
   {
-    "appid": 1592290,
-    "name": "Paranoia Place: Escape Together",
-    "release_date": "9 Apr, 2025",
-    "release_iso": "2025-04-09",
+    "appid": 696370,
+    "name": "BROKE PROTOCOL",
+    "release_date": "26 Jun, 2024",
+    "release_iso": "2024-06-26",
     "recommendations_total": 1602,
     "locations": [
-      "family"
+      "library"
     ],
     "has_official": true,
     "has_patch": false,
@@ -13044,7 +13044,23 @@
     "name": "Isles of Sea and Sky",
     "release_date": "22 May, 2024",
     "release_iso": "2024-05-22",
-    "recommendations_total": 1584,
+    "recommendations_total": 1586,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 1718460,
+    "name": "Terminator 2D: NO FATE",
+    "release_date": "12 Dec, 2025",
+    "release_iso": "2025-12-12",
+    "recommendations_total": 1573,
     "locations": [
       "family"
     ],
@@ -13070,22 +13086,6 @@
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2859976454",
     "request_url": "https://steamcommunity.com/app/489520/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian Localization"
-  },
-  {
-    "appid": 1718460,
-    "name": "Terminator 2D: NO FATE",
-    "release_date": "12 Dec, 2025",
-    "release_iso": "2025-12-12",
-    "recommendations_total": 1570,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 1373090,
@@ -13200,6 +13200,22 @@
     "request_topic": "Ukrainian Localization?"
   },
   {
+    "appid": 3816930,
+    "name": "Grind Survivors",
+    "release_date": "16 Mar, 2026",
+    "release_iso": "2026-03-16",
+    "recommendations_total": 1448,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1430680,
     "name": "Clash: Artifacts of Chaos",
     "release_date": "9 Mar, 2023",
@@ -13228,22 +13244,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3120030916",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3816930,
-    "name": "Grind Survivors",
-    "release_date": "16 Mar, 2026",
-    "release_iso": "2026-03-16",
-    "recommendations_total": 1442,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -13380,7 +13380,7 @@
     "name": "Figment",
     "release_date": "22 Sep, 2017",
     "release_iso": "2017-09-22",
-    "recommendations_total": 1360,
+    "recommendations_total": 1367,
     "locations": [
       "family"
     ],
@@ -13524,7 +13524,7 @@
     "name": "Hero of the Kingdom III",
     "release_date": "30 Aug, 2018",
     "release_iso": "2018-08-30",
-    "recommendations_total": 1251,
+    "recommendations_total": 1252,
     "locations": [
       "family"
     ],
@@ -13652,7 +13652,7 @@
     "name": "Cossacks II: Battle for Europe",
     "release_date": "26 Aug, 2011",
     "release_iso": "2011-08-26",
-    "recommendations_total": 1082,
+    "recommendations_total": 1083,
     "locations": [
       "family"
     ],
@@ -13668,7 +13668,7 @@
     "name": "PUSS!",
     "release_date": "2 Aug, 2018",
     "release_iso": "2018-08-02",
-    "recommendations_total": 1063,
+    "recommendations_total": 1065,
     "locations": [
       "family"
     ],
@@ -13732,7 +13732,7 @@
     "name": "Hero of the Kingdom: The Lost Tales 1",
     "release_date": "17 Apr, 2020",
     "release_iso": "2020-04-17",
-    "recommendations_total": 1053,
+    "recommendations_total": 1054,
     "locations": [
       "family"
     ],
@@ -13764,7 +13764,7 @@
     "name": "The Many Pieces of Mr. Coo",
     "release_date": "6 Sep, 2023",
     "release_iso": "2023-09-06",
-    "recommendations_total": 1039,
+    "recommendations_total": 1041,
     "locations": [
       "family"
     ],
@@ -13828,7 +13828,7 @@
     "name": "DreamWorks Shrek 2 Remastered",
     "release_date": "10 Nov, 2026",
     "release_iso": "2026-11-10",
-    "recommendations_total": 1006,
+    "recommendations_total": 1009,
     "locations": [
       "wishlist"
     ],
@@ -13860,7 +13860,7 @@
     "name": "Painkiller Overdose",
     "release_date": "30 Oct, 2007",
     "release_iso": "2007-10-30",
-    "recommendations_total": 958,
+    "recommendations_total": 957,
     "locations": [
       "family"
     ],
@@ -13876,7 +13876,7 @@
     "name": "Figment 2: Creed Valley",
     "release_date": "9 Mar, 2023",
     "release_iso": "2023-03-09",
-    "recommendations_total": 931,
+    "recommendations_total": 932,
     "locations": [
       "family"
     ],
@@ -13908,7 +13908,7 @@
     "name": "Fork Road",
     "release_date": "11 Jun, 2024",
     "release_iso": "2024-06-11",
-    "recommendations_total": 924,
+    "recommendations_total": 925,
     "locations": [
       "family"
     ],
@@ -14004,7 +14004,7 @@
     "name": "Gray Dawn",
     "release_date": "7 Jun, 2018",
     "release_iso": "2018-06-07",
-    "recommendations_total": 850,
+    "recommendations_total": 851,
     "locations": [
       "family"
     ],
@@ -14164,7 +14164,7 @@
     "name": "Pirates Outlaws",
     "release_date": "13 Apr, 2020",
     "release_iso": "2020-04-13",
-    "recommendations_total": 729,
+    "recommendations_total": 732,
     "locations": [
       "family"
     ],
@@ -14288,6 +14288,22 @@
     "request_topic": null
   },
   {
+    "appid": 1784780,
+    "name": "Hero of the Kingdom: The Lost Tales 2",
+    "release_date": "19 Nov, 2021",
+    "release_iso": "2021-11-19",
+    "recommendations_total": 695,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 2160480,
     "name": "Hellboy Web of Wyrd",
     "release_date": "18 Oct, 2023",
@@ -14318,22 +14334,6 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/3598130/discussions/search/?q=Ukrainian",
     "request_topic": "Ukrainian localization?"
-  },
-  {
-    "appid": 1784780,
-    "name": "Hero of the Kingdom: The Lost Tales 2",
-    "release_date": "19 Nov, 2021",
-    "release_iso": "2021-11-19",
-    "recommendations_total": 693,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 29900,
@@ -14436,7 +14436,7 @@
     "name": "Dread Fields",
     "release_date": "28 May, 2026",
     "release_iso": "2026-05-28",
-    "recommendations_total": 639,
+    "recommendations_total": 642,
     "locations": [
       "family"
     ],
@@ -14452,7 +14452,7 @@
     "name": "Forest Escape: Last Train",
     "release_date": "10 Jul, 2026",
     "release_iso": "2026-07-10",
-    "recommendations_total": 635,
+    "recommendations_total": 636,
     "locations": [
       "family"
     ],
@@ -14468,7 +14468,7 @@
     "name": "Death From Above: A Ukrainian Drone Warstory",
     "release_date": "22 Feb, 2024",
     "release_iso": "2024-02-22",
-    "recommendations_total": 630,
+    "recommendations_total": 633,
     "locations": [
       "family"
     ],
@@ -14548,7 +14548,7 @@
     "name": "Heroes of Annihilated Empires",
     "release_date": "22 Nov, 2006",
     "release_iso": "2006-11-22",
-    "recommendations_total": 596,
+    "recommendations_total": 597,
     "locations": [
       "family"
     ],
@@ -14564,7 +14564,7 @@
     "name": "The Trolley Solution",
     "release_date": "12 Sep, 2025",
     "release_iso": "2025-09-12",
-    "recommendations_total": 596,
+    "recommendations_total": 597,
     "locations": [
       "family"
     ],
@@ -14596,7 +14596,7 @@
     "name": "A Love Letter in Snowfall",
     "release_date": "23 Jul, 2026",
     "release_iso": "2026-07-23",
-    "recommendations_total": 582,
+    "recommendations_total": 583,
     "locations": [
       "wishlist"
     ],
@@ -14692,7 +14692,7 @@
     "name": "Fear The Timeloop",
     "release_date": "30 Jan, 2026",
     "release_iso": "2026-01-30",
-    "recommendations_total": 537,
+    "recommendations_total": 539,
     "locations": [
       "family"
     ],
@@ -14788,12 +14788,28 @@
     "name": "Hero of the Kingdom: The Lost Tales 3",
     "release_date": "26 Nov, 2024",
     "release_iso": "2024-11-26",
-    "recommendations_total": 499,
+    "recommendations_total": 503,
     "locations": [
       "family"
     ],
     "has_official": true,
     "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 2061230,
+    "name": "Chasm: The Rift",
+    "release_date": "10 Oct, 2022",
+    "release_iso": "2022-10-10",
+    "recommendations_total": 486,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": true,
     "has_request": false,
     "patch_url": null,
     "request_url": null,
@@ -14814,22 +14830,6 @@
     "patch_url": null,
     "request_url": "https://steamcommunity.com/app/2096510/discussions/search/?q=Ukrainian",
     "request_topic": "Missing Ukrainian language from language selection"
-  },
-  {
-    "appid": 2061230,
-    "name": "Chasm: The Rift",
-    "release_date": "10 Oct, 2022",
-    "release_iso": "2022-10-10",
-    "recommendations_total": 484,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
   },
   {
     "appid": 21030,
@@ -14884,7 +14884,7 @@
     "name": "BrokenLore: DON'T WATCH",
     "release_date": "24 Apr, 2025",
     "release_iso": "2025-04-24",
-    "recommendations_total": 444,
+    "recommendations_total": 445,
     "locations": [
       "family"
     ],
@@ -14980,7 +14980,7 @@
     "name": "Back to Hearth",
     "release_date": "25 Sep, 2025",
     "release_iso": "2025-09-25",
-    "recommendations_total": 364,
+    "recommendations_total": 365,
     "locations": [
       "family"
     ],
@@ -15136,6 +15136,22 @@
     "request_topic": "Is there a Ukrainian localization or a mod that adds it?"
   },
   {
+    "appid": 3232610,
+    "name": "Bendy: Lone Wolf",
+    "release_date": "15 Aug, 2025",
+    "release_iso": "2025-08-15",
+    "recommendations_total": 279,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1444920,
     "name": "Doctor Who: The Edge of Reality",
     "release_date": "13 Oct, 2021",
@@ -15152,27 +15168,11 @@
     "request_topic": null
   },
   {
-    "appid": 3232610,
-    "name": "Bendy: Lone Wolf",
-    "release_date": "15 Aug, 2025",
-    "release_iso": "2025-08-15",
-    "recommendations_total": 274,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
     "appid": 1478970,
     "name": "Olympius",
     "release_date": "18 Oct, 2026",
     "release_iso": "2026-10-18",
-    "recommendations_total": 274,
+    "recommendations_total": 275,
     "locations": [
       "family"
     ],
@@ -15252,7 +15252,7 @@
     "name": "Tribal Pass",
     "release_date": "26 Aug, 2016",
     "release_iso": "2016-08-26",
-    "recommendations_total": 265,
+    "recommendations_total": 266,
     "locations": [
       "family"
     ],
@@ -15428,7 +15428,7 @@
     "name": "AccrO",
     "release_date": "24 May, 2022",
     "release_iso": "2022-05-24",
-    "recommendations_total": 208,
+    "recommendations_total": 210,
     "locations": [
       "family"
     ],
@@ -15444,7 +15444,39 @@
     "name": "Arcadia Cafe",
     "release_date": "30 Apr, 2026",
     "release_iso": "2026-04-30",
-    "recommendations_total": 198,
+    "recommendations_total": 200,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 2113770,
+    "name": "In Woods",
+    "release_date": "19 Aug, 2024",
+    "release_iso": "2024-08-19",
+    "recommendations_total": 196,
+    "locations": [
+      "family"
+    ],
+    "has_official": true,
+    "has_patch": false,
+    "has_request": false,
+    "patch_url": null,
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 3963490,
+    "name": "LYSA HORA: The Haunted Hill",
+    "release_date": "23 Apr, 2026",
+    "release_iso": "2026-04-23",
+    "recommendations_total": 196,
     "locations": [
       "family"
     ],
@@ -15463,38 +15495,6 @@
     "recommendations_total": 196,
     "locations": [
       "library"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 2113770,
-    "name": "In Woods",
-    "release_date": "19 Aug, 2024",
-    "release_iso": "2024-08-19",
-    "recommendations_total": 195,
-    "locations": [
-      "family"
-    ],
-    "has_official": true,
-    "has_patch": false,
-    "has_request": false,
-    "patch_url": null,
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3963490,
-    "name": "LYSA HORA: The Haunted Hill",
-    "release_date": "23 Apr, 2026",
-    "release_iso": "2026-04-23",
-    "recommendations_total": 195,
-    "locations": [
-      "family"
     ],
     "has_official": true,
     "has_patch": false,
@@ -16274,8 +16274,8 @@
   {
     "appid": 4534960,
     "name": "Dear Passengers",
-    "release_date": "2026",
-    "release_iso": "2026",
+    "release_date": "Q1 2027",
+    "release_iso": null,
     "recommendations_total": 0,
     "locations": [
       "wishlist"
