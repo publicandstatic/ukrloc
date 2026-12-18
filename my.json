@@ -452,7 +452,7 @@
     "name": "R.E.P.O.",
     "release_date": "26 Feb, 2025",
     "release_iso": "2025-02-26",
-    "recommendations_total": 360652,
+    "recommendations_total": 360797,
     "locations": [
       "family"
     ],
@@ -884,7 +884,7 @@
     "name": "Grand Theft Auto IV: The Complete Edition",
     "release_date": "24 Mar, 2020",
     "release_iso": "2020-03-24",
-    "recommendations_total": 189847,
+    "recommendations_total": 189919,
     "locations": [
       "library"
     ],
@@ -1012,7 +1012,7 @@
     "name": "Counter-Strike",
     "release_date": "1 Nov, 2000",
     "release_iso": "2000-11-01",
-    "recommendations_total": 171445,
+    "recommendations_total": 171457,
     "locations": [
       "library"
     ],
@@ -1268,9 +1268,9 @@
     "name": "Inscryption",
     "release_date": "19 Oct, 2021",
     "release_iso": "2021-10-19",
-    "recommendations_total": 137354,
+    "recommendations_total": 137566,
     "locations": [
-      "wishlist"
+      "library"
     ],
     "has_official": false,
     "has_patch": true,
@@ -1404,6 +1404,22 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2804827521",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
+    "appid": 3321460,
+    "name": "Crimson Desert Enhanced",
+    "release_date": "19 Mar, 2026",
+    "release_iso": "2026-03-19",
+    "recommendations_total": 129062,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -2324,7 +2340,7 @@
     "name": "SPORE™",
     "release_date": "19 Dec, 2008",
     "release_iso": "2008-12-19",
-    "recommendations_total": 67819,
+    "recommendations_total": 67826,
     "locations": [
       "family"
     ],
@@ -2436,7 +2452,7 @@
     "name": "Barotrauma",
     "release_date": "13 Mar, 2023",
     "release_iso": "2023-03-13",
-    "recommendations_total": 64115,
+    "recommendations_total": 64184,
     "locations": [
       "family"
     ],
@@ -2468,7 +2484,7 @@
     "name": "Batman: Arkham Asylum Game of the Year Edition",
     "release_date": "26 Mar, 2010",
     "release_iso": "2010-03-26",
-    "recommendations_total": 63957,
+    "recommendations_total": 63973,
     "locations": [
       "library"
     ],
@@ -2612,7 +2628,7 @@
     "name": "Assassin's Creed 2",
     "release_date": "4 Mar, 2010",
     "release_iso": "2010-03-04",
-    "recommendations_total": 58932,
+    "recommendations_total": 58942,
     "locations": [
       "library"
     ],
@@ -3156,7 +3172,7 @@
     "name": "Fallout 3: Game of the Year Edition",
     "release_date": "17 Dec, 2009",
     "release_iso": "2009-12-17",
-    "recommendations_total": 44416,
+    "recommendations_total": 44421,
     "locations": [
       "family"
     ],
@@ -3188,7 +3204,7 @@
     "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
     "release_date": "16 Jun, 2009",
     "release_iso": "2009-06-16",
-    "recommendations_total": 43260,
+    "recommendations_total": 43262,
     "locations": [
       "family"
     ],
@@ -3476,7 +3492,7 @@
     "name": "Bully: Scholarship Edition",
     "release_date": "23 Dec, 2010",
     "release_iso": "2010-12-23",
-    "recommendations_total": 38532,
+    "recommendations_total": 38544,
     "locations": [
       "library"
     ],
@@ -3926,7 +3942,7 @@
     "release_iso": "2011-11-08",
     "recommendations_total": 31597,
     "locations": [
-      "wishlist"
+      "library"
     ],
     "has_official": false,
     "has_patch": true,
@@ -3940,7 +3956,7 @@
     "name": "Mirror's Edge™",
     "release_date": "14 Jan, 2009",
     "release_iso": "2009-01-14",
-    "recommendations_total": 31471,
+    "recommendations_total": 31474,
     "locations": [
       "library"
     ],
@@ -4212,7 +4228,7 @@
     "name": "STAR WARS™ Knights of the Old Republic™",
     "release_date": "5 Sep, 2009",
     "release_iso": "2009-09-05",
-    "recommendations_total": 28837,
+    "recommendations_total": 28843,
     "locations": [
       "family"
     ],
@@ -4228,7 +4244,7 @@
     "name": "Alice: Madness Returns",
     "release_date": "17 Jun, 2011",
     "release_iso": "2011-06-17",
-    "recommendations_total": 28826,
+    "recommendations_total": 28831,
     "locations": [
       "library"
     ],
@@ -4500,7 +4516,7 @@
     "name": "Half-Life: Opposing Force",
     "release_date": "1 Nov, 1999",
     "release_iso": "1999-11-01",
-    "recommendations_total": 25946,
+    "recommendations_total": 25949,
     "locations": [
       "library"
     ],
@@ -4884,7 +4900,7 @@
     "name": "Dead Space (2008)",
     "release_date": "9 Jan, 2009",
     "release_iso": "2009-01-09",
-    "recommendations_total": 23188,
+    "recommendations_total": 23189,
     "locations": [
       "family"
     ],
@@ -4980,7 +4996,7 @@
     "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
     "release_date": "16 Jun, 2009",
     "release_iso": "2009-06-16",
-    "recommendations_total": 22625,
+    "recommendations_total": 22628,
     "locations": [
       "family"
     ],
@@ -5028,7 +5044,7 @@
     "name": "DUSK",
     "release_date": "10 Dec, 2018",
     "release_iso": "2018-12-10",
-    "recommendations_total": 22281,
+    "recommendations_total": 22288,
     "locations": [
       "family"
     ],
@@ -5670,7 +5686,7 @@
     "release_iso": "2025-08-01",
     "recommendations_total": 18056,
     "locations": [
-      "wishlist"
+      "family"
     ],
     "has_official": true,
     "has_patch": true,
@@ -5716,7 +5732,7 @@
     "name": "Far Cry® 2",
     "release_date": "22 Oct, 2008",
     "release_iso": "2008-10-22",
-    "recommendations_total": 17722,
+    "recommendations_total": 17726,
     "locations": [
       "family"
     ],
@@ -5924,7 +5940,7 @@
     "name": "Fallout: A Post Nuclear Role Playing Game",
     "release_date": "1 Nov, 2015",
     "release_iso": "2015-11-01",
-    "recommendations_total": 16985,
+    "recommendations_total": 16987,
     "locations": [
       "family"
     ],
@@ -6468,7 +6484,7 @@
     "name": "F.E.A.R.",
     "release_date": "21 May, 2010",
     "release_iso": "2010-05-21",
-    "recommendations_total": 14353,
+    "recommendations_total": 14358,
     "locations": [
       "family"
     ],
@@ -6484,7 +6500,7 @@
     "name": "F.E.A.R.",
     "release_date": "21 May, 2010",
     "release_iso": "2010-05-21",
-    "recommendations_total": 14353,
+    "recommendations_total": 14358,
     "locations": [
       "family"
     ],
@@ -6500,7 +6516,7 @@
     "name": "F.E.A.R.",
     "release_date": "21 May, 2010",
     "release_iso": "2010-05-21",
-    "recommendations_total": 14353,
+    "recommendations_total": 14358,
     "locations": [
       "family"
     ],
@@ -6580,7 +6596,7 @@
     "name": "Fallout 2: A Post Nuclear Role Playing Game",
     "release_date": "19 Aug, 2009",
     "release_iso": "2009-08-19",
-    "recommendations_total": 14067,
+    "recommendations_total": 14068,
     "locations": [
       "family"
     ],
@@ -6784,6 +6800,22 @@
     "request_topic": null
   },
   {
+    "appid": 21000,
+    "name": "LEGO® Batman™: The Videogame",
+    "release_date": "29 Sep, 2008",
+    "release_iso": "2008-09-29",
+    "recommendations_total": 13212,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3125899016",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 597820,
     "name": "BIOMUTANT",
     "release_date": "25 May, 2021",
@@ -6796,22 +6828,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3391664133",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 21000,
-    "name": "LEGO® Batman™: The Videogame",
-    "release_date": "29 Sep, 2008",
-    "release_iso": "2008-09-29",
-    "recommendations_total": 13207,
-    "locations": [
-      "family"
-    ],
-    "has_official": false,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3125899016",
     "request_url": null,
     "request_topic": null
   },
@@ -6836,7 +6852,7 @@
     "name": "Fallout: New Vegas",
     "release_date": "21 Oct, 2010",
     "release_iso": "2010-10-21",
-    "recommendations_total": 13042,
+    "recommendations_total": 13047,
     "locations": [
       "family"
     ],
@@ -7060,7 +7076,7 @@
     "name": "Max Payne 2: The Fall of Max Payne",
     "release_date": "6 Jan, 2011",
     "release_iso": "2011-01-06",
-    "recommendations_total": 12570,
+    "recommendations_total": 12572,
     "locations": [
       "family"
     ],
@@ -7444,7 +7460,7 @@
     "name": "Far Cry®",
     "release_date": "1 Apr, 2008",
     "release_iso": "2008-04-01",
-    "recommendations_total": 11328,
+    "recommendations_total": 11330,
     "locations": [
       "family"
     ],
@@ -8308,7 +8324,7 @@
     "name": "Gothic 3 Classic",
     "release_date": "2 Dec, 2009",
     "release_iso": "2009-12-02",
-    "recommendations_total": 9224,
+    "recommendations_total": 9225,
     "locations": [
       "family"
     ],
@@ -9364,7 +9380,7 @@
     "name": "FlatOut: Ultimate Carnage Collector's Edition",
     "release_date": "26 Aug, 2008",
     "release_iso": "2008-08-26",
-    "recommendations_total": 7054,
+    "recommendations_total": 7057,
     "locations": [
       "family"
     ],
@@ -9940,7 +9956,7 @@
     "name": "F.E.A.R. 2: Project Origin",
     "release_date": "12 Feb, 2009",
     "release_iso": "2009-02-12",
-    "recommendations_total": 5739,
+    "recommendations_total": 5740,
     "locations": [
       "family"
     ],
@@ -10820,7 +10836,7 @@
     "name": "Penumbra Overture",
     "release_date": "6 Mar, 2009",
     "release_iso": "2009-03-06",
-    "recommendations_total": 3878,
+    "recommendations_total": 3879,
     "locations": [
       "family"
     ],
@@ -10900,7 +10916,7 @@
     "name": "Mini Ninjas",
     "release_date": "14 Sep, 2009",
     "release_iso": "2009-09-14",
-    "recommendations_total": 3713,
+    "recommendations_total": 3714,
     "locations": [
       "family"
     ],
@@ -11460,7 +11476,7 @@
     "name": "The Saboteur™",
     "release_date": "7 Mar, 2024",
     "release_iso": "2024-03-07",
-    "recommendations_total": 2994,
+    "recommendations_total": 2997,
     "locations": [
       "family"
     ],
@@ -11680,6 +11696,22 @@
     "request_topic": null
   },
   {
+    "appid": 219910,
+    "name": "Edna & Harvey: Harvey's New Eyes",
+    "release_date": "16 Oct, 2012",
+    "release_iso": "2012-10-16",
+    "recommendations_total": 2791,
+    "locations": [
+      "family"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856611206",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1949030,
     "name": "Sherlock Holmes The Awakened",
     "release_date": "11 Apr, 2023",
@@ -11706,10 +11738,10 @@
     ],
     "has_official": false,
     "has_patch": true,
-    "has_request": true,
+    "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2985721146",
-    "request_url": "https://steamcommunity.com/app/4850/discussions/search/?q=%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0",
-    "request_topic": "Українська локалізація \\ гра на великих дисплеях"
+    "request_url": null,
+    "request_topic": null
   },
   {
     "appid": 39200,
@@ -12820,7 +12852,7 @@
     "name": "Say No! More",
     "release_date": "9 Apr, 2021",
     "release_iso": "2021-04-09",
-    "recommendations_total": 1792,
+    "recommendations_total": 1794,
     "locations": [
       "library"
     ],
@@ -16848,6 +16880,22 @@
     "request_topic": "♡ Please add Ukrainian localization ♡"
   },
   {
+    "appid": 2494670,
+    "name": "Marvel's Iron Man",
+    "release_date": "Coming soon",
+    "release_iso": null,
+    "recommendations_total": 0,
+    "locations": [
+      "wishlist"
+    ],
+    "has_official": false,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": "https://steamcommunity.com/app/2494670/discussions/search/?q=Ukrainian",
+    "request_topic": "Please add Ukrainian localization to Marvel’s Iron Man 🇺🇦"
+  },
+  {
     "appid": 3492150,
     "name": "Ministry of Truth: False Memory",
     "release_date": "19 Aug, 2026",
@@ -17278,6 +17326,22 @@
     "patch_url": null,
     "request_url": null,
     "request_topic": null
+  },
+  {
+    "appid": 4231510,
+    "name": "The Simpsons™: Hit & Run",
+    "release_date": "To be announced",
+    "release_iso": null,
+    "recommendations_total": 0,
+    "locations": [
+      "wishlist"
+    ],
+    "has_official": false,
+    "has_patch": false,
+    "has_request": true,
+    "patch_url": null,
+    "request_url": "https://steamcommunity.com/app/4231510/discussions/search/?q=Ukrainian",
+    "request_topic": "Please add Ukrainian localization to the game."
   },
   {
     "appid": 5660540,
