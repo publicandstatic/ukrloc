@@ -132,7 +132,7 @@
     "name": "Red Dead Redemption 2",
     "release_date": "5 Dec, 2019",
     "release_iso": "2019-12-05",
-    "recommendations_total": 894557,
+    "recommendations_total": 895588,
     "locations": [
       "wishlist"
     ],
@@ -1012,7 +1012,7 @@
     "name": "Counter-Strike",
     "release_date": "1 Nov, 2000",
     "release_iso": "2000-11-01",
-    "recommendations_total": 171457,
+    "recommendations_total": 171517,
     "locations": [
       "library"
     ],
@@ -1404,22 +1404,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2804827521",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 3321460,
-    "name": "Crimson Desert Enhanced",
-    "release_date": "19 Mar, 2026",
-    "release_iso": "2026-03-19",
-    "recommendations_total": 129062,
-    "locations": [
-      "family"
-    ],
-    "has_official": false,
-    "has_patch": false,
-    "has_request": true,
-    "patch_url": null,
     "request_url": null,
     "request_topic": null
   },
@@ -3588,7 +3572,7 @@
     "name": "Assassin’s Creed Shadows",
     "release_date": "19 Mar, 2025",
     "release_iso": "2025-03-19",
-    "recommendations_total": 36559,
+    "recommendations_total": 36601,
     "locations": [
       "wishlist"
     ],
@@ -4180,7 +4164,7 @@
     "name": "ShellShock Live",
     "release_date": "22 May, 2020",
     "release_iso": "2020-05-22",
-    "recommendations_total": 29363,
+    "recommendations_total": 29361,
     "locations": [
       "library"
     ],
@@ -4496,6 +4480,22 @@
     "request_topic": null
   },
   {
+    "appid": 50,
+    "name": "Half-Life: Opposing Force",
+    "release_date": "1 Nov, 1999",
+    "release_iso": "1999-11-01",
+    "recommendations_total": 25970,
+    "locations": [
+      "library"
+    ],
+    "has_official": false,
+    "has_patch": true,
+    "has_request": false,
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3104412496",
+    "request_url": null,
+    "request_topic": null
+  },
+  {
     "appid": 1262560,
     "name": "Need for Speed™ Most Wanted",
     "release_date": "18 Jun, 2020",
@@ -4508,22 +4508,6 @@
     "has_patch": true,
     "has_request": false,
     "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817869352",
-    "request_url": null,
-    "request_topic": null
-  },
-  {
-    "appid": 50,
-    "name": "Half-Life: Opposing Force",
-    "release_date": "1 Nov, 1999",
-    "release_iso": "1999-11-01",
-    "recommendations_total": 25949,
-    "locations": [
-      "library"
-    ],
-    "has_official": false,
-    "has_patch": true,
-    "has_request": false,
-    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3104412496",
     "request_url": null,
     "request_topic": null
   },
@@ -5092,7 +5076,7 @@
     "name": "Red Dead Redemption",
     "release_date": "29 Oct, 2024",
     "release_iso": "2024-10-29",
-    "recommendations_total": 22009,
+    "recommendations_total": 22098,
     "locations": [
       "wishlist"
     ],
@@ -5686,7 +5670,7 @@
     "release_iso": "2025-08-01",
     "recommendations_total": 18056,
     "locations": [
-      "family"
+      "wishlist"
     ],
     "has_official": true,
     "has_patch": true,
@@ -5748,7 +5732,7 @@
     "name": "Grand Theft Auto: San Andreas – The Definitive Edition",
     "release_date": "19 Jan, 2023",
     "release_iso": "2023-01-19",
-    "recommendations_total": 17554,
+    "recommendations_total": 17580,
     "locations": [
       "wishlist"
     ],
@@ -7876,7 +7860,7 @@
     "name": "Grand Theft Auto: Vice City – The Definitive Edition",
     "release_date": "19 Jan, 2023",
     "release_iso": "2023-01-19",
-    "recommendations_total": 10196,
+    "recommendations_total": 10226,
     "locations": [
       "wishlist"
     ],
@@ -8100,7 +8084,7 @@
     "name": "Baldur's Gate II: Enhanced Edition",
     "release_date": "15 Nov, 2013",
     "release_iso": "2013-11-15",
-    "recommendations_total": 9629,
+    "recommendations_total": 9630,
     "locations": [
       "family"
     ],
@@ -8596,7 +8580,7 @@
     "name": "Grand Theft Auto III – The Definitive Edition",
     "release_date": "19 Jan, 2023",
     "release_iso": "2023-01-19",
-    "recommendations_total": 8382,
+    "recommendations_total": 8401,
     "locations": [
       "wishlist"
     ],
@@ -8939,7 +8923,7 @@
     "has_official": false,
     "has_patch": true,
     "has_request": false,
-    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3813965461",
+    "patch_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807918833",
     "request_url": null,
     "request_topic": null
   },
@@ -9364,7 +9348,7 @@
     "name": "Team Fortress Classic",
     "release_date": "1 Apr, 1999",
     "release_iso": "1999-04-01",
-    "recommendations_total": 7111,
+    "recommendations_total": 7112,
     "locations": [
       "library"
     ],
@@ -10292,7 +10276,7 @@
     "name": "The Bureau: XCOM Declassified",
     "release_date": "22 Aug, 2013",
     "release_iso": "2013-08-22",
-    "recommendations_total": 4875,
+    "recommendations_total": 4876,
     "locations": [
       "library"
     ],
@@ -10364,8 +10348,8 @@
     "has_patch": false,
     "has_request": true,
     "patch_url": null,
-    "request_url": null,
-    "request_topic": null
+    "request_url": "https://steamcommunity.com/app/553540/discussions/search/?q=Ukrainian",
+    "request_topic": "Authors, please add Ukrainian language"
   },
   {
     "appid": 366250,
@@ -11748,7 +11732,7 @@
     "name": "Dungeon Siege II",
     "release_date": "16 Aug, 2005",
     "release_iso": "2005-08-16",
-    "recommendations_total": 2683,
+    "recommendations_total": 2685,
     "locations": [
       "family"
     ],
@@ -11972,7 +11956,7 @@
     "name": "Deathmatch Classic",
     "release_date": "1 Jun, 2001",
     "release_iso": "2001-06-01",
-    "recommendations_total": 2455,
+    "recommendations_total": 2459,
     "locations": [
       "library"
     ],
@@ -13876,7 +13860,7 @@
     "name": "DreamWorks Shrek 2 Remastered",
     "release_date": "10 Nov, 2026",
     "release_iso": "2026-11-10",
-    "recommendations_total": 1009,
+    "recommendations_total": 1013,
     "locations": [
       "wishlist"
     ],
